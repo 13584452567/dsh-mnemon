@@ -50,7 +50,7 @@
       ],
       "createdAt": "2026-10-23T17:23:36.866Z",
       "updatedAt": "2026-10-23T17:23:36.866Z",
-      "lastAccessedAt": "2026-11-08T14:52:49.158Z",
+      "lastAccessedAt": "2026-11-24T10:13:06.748Z",
       "revision": 1,
       "contentHash": "30d46f7e4d2f22ed117cb02c0d346099c9a799ad84596eccefa46ab0e6454824",
       "sizeBytes": 7082,
@@ -86,7 +86,7 @@
       ],
       "createdAt": "2026-10-23T17:48:50.391Z",
       "updatedAt": "2026-10-23T17:48:50.391Z",
-      "lastAccessedAt": "2026-11-08T17:10:46.952Z",
+      "lastAccessedAt": "2026-11-22T06:47:57.285Z",
       "revision": 1,
       "contentHash": "992bf9cf92356f155c18854e1e73e7bdacc101b8c93797b56811f6892b7fb251",
       "sizeBytes": 7966,
@@ -113,7 +113,7 @@
       ],
       "createdAt": "2026-10-23T18:18:57.412Z",
       "updatedAt": "2026-10-23T18:18:57.412Z",
-      "lastAccessedAt": "2026-10-28T13:36:22.478Z",
+      "lastAccessedAt": "2026-11-26T15:21:02.165Z",
       "revision": 1,
       "contentHash": "00f80cdd6bfed822de0bba60a28e077a70dc7c2e32731a49b4334df814f15415",
       "sizeBytes": 11047,
@@ -169,7 +169,7 @@
       ],
       "createdAt": "2026-10-23T18:41:19.745Z",
       "updatedAt": "2026-10-23T18:41:19.745Z",
-      "lastAccessedAt": "2026-10-28T12:51:09.017Z",
+      "lastAccessedAt": "2026-11-18T19:39:25.570Z",
       "revision": 1,
       "contentHash": "a36df3ad206fe492d8eb694669b0b16dfb598c868fae9d9042f667d4de451042",
       "sizeBytes": 4827,
@@ -203,7 +203,7 @@
       ],
       "createdAt": "2026-10-23T19:41:48.094Z",
       "updatedAt": "2026-10-23T19:41:48.094Z",
-      "lastAccessedAt": "2026-11-02T01:41:28.795Z",
+      "lastAccessedAt": "2026-11-18T19:26:15.675Z",
       "revision": 1,
       "contentHash": "4d6ef7df6a58074f57407f77b2117d6e8ec3908f456b383a93268e3bb7554b7b",
       "sizeBytes": 6595,
@@ -233,7 +233,7 @@
       ],
       "createdAt": "2026-10-23T20:07:15.095Z",
       "updatedAt": "2026-10-23T20:07:15.095Z",
-      "lastAccessedAt": "2026-10-26T21:43:23.213Z",
+      "lastAccessedAt": "2026-11-24T13:47:25.363Z",
       "revision": 1,
       "contentHash": "d4b4194d7cd3e5bde3e030ebf8531f60a24bd109d17637e02d8576069f5fb0f2",
       "sizeBytes": 5697,
@@ -262,7 +262,7 @@
       ],
       "createdAt": "2026-10-23T20:16:07.390Z",
       "updatedAt": "2026-10-23T20:16:07.390Z",
-      "lastAccessedAt": "2026-10-26T18:15:21.494Z",
+      "lastAccessedAt": "2026-11-25T23:49:33.841Z",
       "revision": 1,
       "contentHash": "ed5d38202673a93b43890cf6859fc309b9d18014d7490aece84be915b96a94a6",
       "sizeBytes": 7011,
@@ -289,7 +289,7 @@
       ],
       "createdAt": "2026-10-24T16:29:26.629Z",
       "updatedAt": "2026-10-24T16:29:26.629Z",
-      "lastAccessedAt": "2026-11-04T01:31:40.473Z",
+      "lastAccessedAt": "2026-11-29T17:34:03.722Z",
       "revision": 1,
       "contentHash": "f21f6b5bb6f59e3474be00a7050935d80575f18b07173140bcbfe0b880d628e9",
       "sizeBytes": 6245,
@@ -373,7 +373,7 @@
       ],
       "createdAt": "2026-10-24T19:07:56.032Z",
       "updatedAt": "2026-10-24T19:07:56.032Z",
-      "lastAccessedAt": "2026-11-02T00:56:06.060Z",
+      "lastAccessedAt": "2026-11-24T11:33:23.768Z",
       "revision": 1,
       "contentHash": "82ae75d857aba1fa254047cb530fac08ce4882993d53d051d26d9c8229244aa9",
       "sizeBytes": 7289,
@@ -426,7 +426,7 @@
       ],
       "createdAt": "2026-10-24T19:36:32.162Z",
       "updatedAt": "2026-10-24T19:36:32.162Z",
-      "lastAccessedAt": "2026-10-26T20:15:02.090Z",
+      "lastAccessedAt": "2026-11-29T07:58:38.184Z",
       "revision": 1,
       "contentHash": "a074477ff71b4c8f09015af7203d2cbc073b9656f0dbd05e68c0d6cc9f5e4e4a",
       "sizeBytes": 6408,
@@ -452,7 +452,7 @@
       ],
       "createdAt": "2026-10-24T19:38:02.815Z",
       "updatedAt": "2026-10-24T19:38:02.815Z",
-      "lastAccessedAt": "2026-11-08T17:10:46.952Z",
+      "lastAccessedAt": "2026-11-29T17:34:03.722Z",
       "revision": 1,
       "contentHash": "7b39e2729cb8a729104feb2490ac06cbe57faada903bd38285d60a011da7e101",
       "sizeBytes": 5551,
@@ -478,7 +478,7 @@
       ],
       "createdAt": "2026-10-24T20:02:38.416Z",
       "updatedAt": "2026-10-24T20:02:38.416Z",
-      "lastAccessedAt": "2026-11-02T01:12:35.482Z",
+      "lastAccessedAt": "2026-11-25T23:32:21.266Z",
       "revision": 1,
       "contentHash": "5e8ce47ad48f0206fef98b54f88857b3c08793159945ce4c46af6e582cf4f21e",
       "sizeBytes": 6885,
@@ -505,7 +505,7 @@
       ],
       "createdAt": "2026-10-24T20:20:39.699Z",
       "updatedAt": "2026-10-24T20:20:39.699Z",
-      "lastAccessedAt": "2026-11-02T00:56:06.060Z",
+      "lastAccessedAt": "2026-11-15T14:46:28.846Z",
       "revision": 1,
       "contentHash": "40285054e8a6643f0974a3a4181840bce9f95db789156793adedc580609a35d6",
       "sizeBytes": 6839,
@@ -531,7 +531,7 @@
       ],
       "createdAt": "2026-10-24T20:40:22.731Z",
       "updatedAt": "2026-10-24T20:40:22.731Z",
-      "lastAccessedAt": "2026-10-24T22:32:52.145Z",
+      "lastAccessedAt": "2026-11-29T17:34:03.722Z",
       "revision": 1,
       "contentHash": "3bbf430625d2583a31fd2ddc7cbcbc4f9cfbf47470ddf38e82f6faad49ab2f37",
       "sizeBytes": 6097,
@@ -560,7 +560,7 @@
       ],
       "createdAt": "2026-10-24T21:32:47.835Z",
       "updatedAt": "2026-10-24T21:32:47.835Z",
-      "lastAccessedAt": "2026-11-08T14:52:49.158Z",
+      "lastAccessedAt": "2026-11-18T19:26:15.675Z",
       "revision": 1,
       "contentHash": "f814072dc3e877ef15612248c7d08451118b237fe372748792af7266e3acdcf9",
       "sizeBytes": 6205,
@@ -585,7 +585,7 @@
       ],
       "createdAt": "2026-10-24T22:33:08.096Z",
       "updatedAt": "2026-10-24T22:33:08.096Z",
-      "lastAccessedAt": "2026-10-25T00:01:14.670Z",
+      "lastAccessedAt": "2026-11-18T19:39:25.570Z",
       "revision": 1,
       "contentHash": "5436775ae0b8b8a6b13290280da4ee83324d977811d25525706141d186352b22",
       "sizeBytes": 6083,
@@ -606,7 +606,7 @@
       ],
       "createdAt": "2026-10-24T23:11:13.103Z",
       "updatedAt": "2026-10-24T23:11:13.103Z",
-      "lastAccessedAt": "2026-10-24T23:49:39.399Z",
+      "lastAccessedAt": "2026-11-23T02:36:35.349Z",
       "revision": 1,
       "contentHash": "e259417d97770eb62474386863ec028935c9e1fd5eab9e699d3a63500118b184",
       "sizeBytes": 6376,
@@ -629,7 +629,7 @@
       ],
       "createdAt": "2026-10-24T23:38:07.546Z",
       "updatedAt": "2026-10-24T23:38:07.546Z",
-      "lastAccessedAt": "2026-11-08T17:10:46.952Z",
+      "lastAccessedAt": "2026-11-24T12:32:46.606Z",
       "revision": 1,
       "contentHash": "a2e2c9f47fdb5e717dde8ea07d7acf3e1a2d80a35dcc42889bc6bbd1e286cfc1",
       "sizeBytes": 5850,
@@ -651,7 +651,7 @@
       ],
       "createdAt": "2026-10-25T00:01:25.418Z",
       "updatedAt": "2026-10-25T00:01:25.418Z",
-      "lastAccessedAt": "2026-10-27T00:27:31.364Z",
+      "lastAccessedAt": "2026-11-30T07:45:19.175Z",
       "revision": 1,
       "contentHash": "7b19a8e4b6ad666252353acf50132cbf9e77eac237c5b956cb5d4c54462cf141",
       "sizeBytes": 4188,
@@ -681,7 +681,7 @@
       ],
       "createdAt": "2026-10-25T02:09:08.921Z",
       "updatedAt": "2026-10-25T02:09:08.921Z",
-      "lastAccessedAt": "2026-11-02T01:12:35.482Z",
+      "lastAccessedAt": "2026-11-26T13:53:28.102Z",
       "revision": 1,
       "contentHash": "9822d2d61153537ca984822b8289790fca8c2f4d38449b4ab304db5cea1abc2c",
       "sizeBytes": 7019,
@@ -706,7 +706,7 @@
       ],
       "createdAt": "2026-10-25T02:50:30.702Z",
       "updatedAt": "2026-10-25T02:50:30.702Z",
-      "lastAccessedAt": "2026-11-04T01:31:40.473Z",
+      "lastAccessedAt": "2026-11-28T12:17:32.834Z",
       "revision": 1,
       "contentHash": "7b9d3f95a43fb9cea21384ce748efc13b9b607f463a476f40d306fcb7bed082b",
       "sizeBytes": 5399,
@@ -844,7 +844,7 @@
       ],
       "createdAt": "2026-10-25T20:56:30.955Z",
       "updatedAt": "2026-10-25T20:56:30.955Z",
-      "lastAccessedAt": "2026-10-26T20:15:02.090Z",
+      "lastAccessedAt": "2026-11-17T10:01:03.836Z",
       "revision": 1,
       "contentHash": "c92a9d13cf7effa5711de02a1faa2e40823c17fb8732834fed8c0ce7da6f8988",
       "sizeBytes": 6036,
@@ -868,7 +868,7 @@
       ],
       "createdAt": "2026-10-26T04:29:46.350Z",
       "updatedAt": "2026-10-26T04:29:46.350Z",
-      "lastAccessedAt": "2026-10-27T13:24:25.057Z",
+      "lastAccessedAt": "2026-11-18T21:41:16.655Z",
       "revision": 1,
       "contentHash": "b36a5a6ab966da48b7eff5bc2bc1d0f51a3c297845881e0de331400ba991312a",
       "sizeBytes": 4709,
@@ -895,7 +895,7 @@
       ],
       "createdAt": "2026-10-26T05:58:58.010Z",
       "updatedAt": "2026-10-26T05:58:58.010Z",
-      "lastAccessedAt": "2026-10-26T20:15:02.090Z",
+      "lastAccessedAt": "2026-11-17T17:18:07.059Z",
       "revision": 1,
       "contentHash": "5d918b95d29ff956dae7f932b5ebcee554206b3651c7a2349823387f241a960b",
       "sizeBytes": 5922,
@@ -924,7 +924,7 @@
       ],
       "createdAt": "2026-10-26T07:53:17.356Z",
       "updatedAt": "2026-10-26T07:53:17.356Z",
-      "lastAccessedAt": "2026-10-27T13:24:25.057Z",
+      "lastAccessedAt": "2026-11-26T10:07:04.868Z",
       "revision": 1,
       "contentHash": "05f161f11cce45ec2346cec18aac54d43b22e0812350ce941c56e1bb88c2c4cd",
       "sizeBytes": 8313,
@@ -954,7 +954,7 @@
       ],
       "createdAt": "2026-10-26T16:59:32.044Z",
       "updatedAt": "2026-10-26T16:59:32.044Z",
-      "lastAccessedAt": "2026-10-28T05:22:29.653Z",
+      "lastAccessedAt": "2026-11-17T12:53:46.463Z",
       "revision": 1,
       "contentHash": "6af9f8bff6c3341090323cc4f5f788e05d728d4504cebc631ccd176b721951ea",
       "sizeBytes": 6119,
@@ -984,7 +984,7 @@
       ],
       "createdAt": "2026-10-26T18:15:45.668Z",
       "updatedAt": "2026-10-26T18:15:45.668Z",
-      "lastAccessedAt": "2026-11-05T09:03:51.485Z",
+      "lastAccessedAt": "2026-11-17T12:53:46.463Z",
       "revision": 1,
       "contentHash": "da60426434cc261d0da06c1636f1c27f1e80d9c18188d5ce64ddc70cc155de17",
       "sizeBytes": 6328,
@@ -1010,7 +1010,7 @@
       ],
       "createdAt": "2026-10-26T18:59:59.006Z",
       "updatedAt": "2026-10-26T18:59:59.006Z",
-      "lastAccessedAt": "2026-10-26T19:16:39.467Z",
+      "lastAccessedAt": "2026-11-24T08:55:30.669Z",
       "revision": 1,
       "contentHash": "0334e346faae5ee9d27bd059e8844edc4e195223c5999b82f49357aaee6ac731",
       "sizeBytes": 5181,
@@ -1111,7 +1111,7 @@
       ],
       "createdAt": "2026-10-26T21:39:09.961Z",
       "updatedAt": "2026-10-26T21:39:09.961Z",
-      "lastAccessedAt": "2026-11-01T06:10:18.628Z",
+      "lastAccessedAt": "2026-11-21T21:34:47.392Z",
       "revision": 1,
       "contentHash": "28cf882febb9fe05c6d07b9c17cae177b8176b5ff0c5266425cddb5cd5137272",
       "sizeBytes": 6283,
@@ -1139,7 +1139,7 @@
       ],
       "createdAt": "2026-10-26T21:43:35.560Z",
       "updatedAt": "2026-10-26T21:43:35.560Z",
-      "lastAccessedAt": "2026-10-31T16:10:45.257Z",
+      "lastAccessedAt": "2026-11-29T06:22:36.158Z",
       "revision": 1,
       "contentHash": "4d8624fdb08c6218aaa18d304f7cd9ff10c57c620839e3346a1b927886bf8fe1",
       "sizeBytes": 7091,
@@ -1168,7 +1168,7 @@
       ],
       "createdAt": "2026-10-26T22:43:03.182Z",
       "updatedAt": "2026-10-26T22:43:03.182Z",
-      "lastAccessedAt": "2026-10-28T18:23:49.613Z",
+      "lastAccessedAt": "2026-11-29T06:22:36.158Z",
       "revision": 1,
       "contentHash": "e20744d93bf6d1e6e300570a3bd648abe8668e9e9545fa14d6f7de587735a49c",
       "sizeBytes": 6145,
@@ -1206,7 +1206,7 @@
       ],
       "createdAt": "2026-10-26T23:37:04.667Z",
       "updatedAt": "2026-10-26T23:37:04.667Z",
-      "lastAccessedAt": "2026-10-30T05:00:24.279Z",
+      "lastAccessedAt": "2026-11-24T11:34:24.699Z",
       "revision": 1,
       "contentHash": "e546fbe7a0eee7f26f1a4afcb4069e99d2f611e3360d3213cdcfafc47f9fa7ac",
       "sizeBytes": 6682,
@@ -1233,7 +1233,7 @@
       ],
       "createdAt": "2026-10-27T00:27:45.076Z",
       "updatedAt": "2026-10-27T00:27:45.076Z",
-      "lastAccessedAt": "2026-10-27T01:19:11.988Z",
+      "lastAccessedAt": "2026-11-24T13:56:39.383Z",
       "revision": 1,
       "contentHash": "51d2be8d10af9486b2265200f7e00eeedea9eaab547aec001ee4df6ffb4c59bd",
       "sizeBytes": 5586,
@@ -1257,7 +1257,7 @@
       ],
       "createdAt": "2026-10-27T01:20:00.254Z",
       "updatedAt": "2026-10-27T01:20:00.254Z",
-      "lastAccessedAt": "2026-11-02T05:28:07.185Z",
+      "lastAccessedAt": "2026-11-26T16:56:47.998Z",
       "revision": 1,
       "contentHash": "23e629b49df523bc5b98d1afad04d03c4c0bad0b015a10ec5bb8cb9bf76aed4f",
       "sizeBytes": 4689,
@@ -1287,7 +1287,7 @@
       ],
       "createdAt": "2026-10-27T12:41:55.108Z",
       "updatedAt": "2026-10-27T12:41:55.108Z",
-      "lastAccessedAt": "2026-10-28T16:09:40.973Z",
+      "lastAccessedAt": "2026-11-29T03:11:41.646Z",
       "revision": 1,
       "contentHash": "f4d91959f9a5493d0105b90d775ba706de431d8bf9696eebe1dbb6df59df67de",
       "sizeBytes": 5005,
@@ -1314,7 +1314,7 @@
       ],
       "createdAt": "2026-10-27T13:43:01.813Z",
       "updatedAt": "2026-10-27T13:43:01.813Z",
-      "lastAccessedAt": "2026-11-02T00:56:06.060Z",
+      "lastAccessedAt": "2026-11-29T03:11:41.646Z",
       "revision": 1,
       "contentHash": "a19e39d8e19abcf29c890c9ff95ce39ee20adbb6495092fd96c4604490e93b42",
       "sizeBytes": 5291,
@@ -1342,7 +1342,7 @@
       ],
       "createdAt": "2026-10-28T05:22:53.019Z",
       "updatedAt": "2026-10-28T05:22:53.019Z",
-      "lastAccessedAt": "2026-10-28T12:51:09.017Z",
+      "lastAccessedAt": "2026-11-29T13:36:34.964Z",
       "revision": 1,
       "contentHash": "b8f3703f8b4de768ac16a6a27b5de28a60b03c0ea469ae33c7264e6f7506567d",
       "sizeBytes": 6980,
@@ -1372,7 +1372,7 @@
       ],
       "createdAt": "2026-10-28T12:51:38.478Z",
       "updatedAt": "2026-10-28T12:51:38.478Z",
-      "lastAccessedAt": "2026-11-02T01:10:36.184Z",
+      "lastAccessedAt": "2026-11-29T13:36:34.964Z",
       "revision": 1,
       "contentHash": "997ab1031e0cae1553ede1c8e4ed3429c80ea9feb24575d5dc0bfb5c9285764a",
       "sizeBytes": 6527,
@@ -1399,7 +1399,7 @@
       ],
       "createdAt": "2026-10-28T12:55:13.941Z",
       "updatedAt": "2026-10-28T12:55:13.941Z",
-      "lastAccessedAt": "2026-11-01T06:38:44.668Z",
+      "lastAccessedAt": "2026-11-17T21:36:55.624Z",
       "revision": 1,
       "contentHash": "1c364f92f1f00366822ae916e8d1bb4e51619d23b1a033be2df000912aa481f8",
       "sizeBytes": 6694,
@@ -1426,7 +1426,7 @@
       ],
       "createdAt": "2026-10-28T12:55:26.956Z",
       "updatedAt": "2026-10-28T12:55:26.956Z",
-      "lastAccessedAt": "2026-10-30T05:00:24.279Z",
+      "lastAccessedAt": "2026-11-26T15:38:48.428Z",
       "revision": 1,
       "contentHash": "096b146d187972db01687dcd73b6565b5f8e360efa086c4eed608368ebbf43c5",
       "sizeBytes": 7040,
@@ -1530,7 +1530,7 @@
       ],
       "createdAt": "2026-10-28T14:11:35.317Z",
       "updatedAt": "2026-10-28T14:11:35.317Z",
-      "lastAccessedAt": "2026-10-31T18:49:18.171Z",
+      "lastAccessedAt": "2026-11-27T05:09:48.627Z",
       "revision": 1,
       "contentHash": "cd8d0d116d51083620a862ff24e27b236cf497816d521758f10bd5c3d155032a",
       "sizeBytes": 4890,
@@ -1554,7 +1554,7 @@
       ],
       "createdAt": "2026-10-28T15:37:27.316Z",
       "updatedAt": "2026-10-28T15:37:27.316Z",
-      "lastAccessedAt": "2026-11-08T17:10:46.952Z",
+      "lastAccessedAt": "2026-11-29T17:34:03.722Z",
       "revision": 1,
       "contentHash": "5854630c0b79aba1c98c0e98dc92875cc65e4de8a6364599b512f8b3f7072947",
       "sizeBytes": 4867,
@@ -1579,7 +1579,7 @@
       ],
       "createdAt": "2026-10-28T16:10:00.266Z",
       "updatedAt": "2026-10-28T16:10:00.266Z",
-      "lastAccessedAt": "2026-10-30T17:16:39.349Z",
+      "lastAccessedAt": "2026-11-09T14:38:50.023Z",
       "revision": 1,
       "contentHash": "e701d360ac97e1df841c9a562dc59896030fa284c6b2947f0293a63c99d3770a",
       "sizeBytes": 5793,
@@ -1607,7 +1607,7 @@
       ],
       "createdAt": "2026-10-28T17:09:07.689Z",
       "updatedAt": "2026-10-28T17:09:07.689Z",
-      "lastAccessedAt": "2026-11-08T14:52:49.158Z",
+      "lastAccessedAt": "2026-11-17T21:36:55.624Z",
       "revision": 1,
       "contentHash": "8481c1991927b982d7f8403a05f7519a4347eeef734850fbbbd1aa419c8646ac",
       "sizeBytes": 6333,
@@ -1635,7 +1635,7 @@
       ],
       "createdAt": "2026-10-28T18:24:06.310Z",
       "updatedAt": "2026-10-28T18:24:06.310Z",
-      "lastAccessedAt": "2026-10-29T05:04:31.262Z",
+      "lastAccessedAt": "2026-11-27T09:22:52.587Z",
       "revision": 1,
       "contentHash": "4c160e8f48b4b98e3345e09a7de6dc4af2aeebb25df39f5e73280fc877330513",
       "sizeBytes": 5206,
@@ -1712,7 +1712,7 @@
       ],
       "createdAt": "2026-10-29T00:53:35.590Z",
       "updatedAt": "2026-10-29T00:53:35.590Z",
-      "lastAccessedAt": "2026-11-01T06:38:44.668Z",
+      "lastAccessedAt": "2026-11-28T15:23:18.655Z",
       "revision": 1,
       "contentHash": "66684beb3a8fe1c98198b2f94a8594f5c64030707c2ffd5a264793a5669320e0",
       "sizeBytes": 5912,
@@ -1783,7 +1783,7 @@
       ],
       "createdAt": "2026-10-29T02:48:47.837Z",
       "updatedAt": "2026-10-29T02:48:47.837Z",
-      "lastAccessedAt": "2026-11-01T06:38:44.668Z",
+      "lastAccessedAt": "2026-11-28T15:23:18.655Z",
       "revision": 1,
       "contentHash": "9722a0fcbc763c48fd91a114a8356d50881f9180113e19621bb98083125066a9",
       "sizeBytes": 6726,
@@ -1810,7 +1810,7 @@
       ],
       "createdAt": "2026-10-29T03:58:20.647Z",
       "updatedAt": "2026-10-29T03:58:20.647Z",
-      "lastAccessedAt": "2026-11-02T01:50:00.917Z",
+      "lastAccessedAt": "2026-11-29T14:53:42.091Z",
       "revision": 1,
       "contentHash": "0fed1702ab2a77063a08c81910c475a966c26e0d3f033003475244bf7c7bb5ec",
       "sizeBytes": 6926,
@@ -1834,7 +1834,7 @@
       ],
       "createdAt": "2026-10-29T05:05:08.641Z",
       "updatedAt": "2026-10-29T05:05:08.641Z",
-      "lastAccessedAt": "2026-11-01T23:52:28.646Z",
+      "lastAccessedAt": "2026-11-19T03:55:42.516Z",
       "revision": 1,
       "contentHash": "865b3e38264d425a416d1e566187d4fdc777c7aa8a0d0f20a457b917657036e9",
       "sizeBytes": 6573,
@@ -1859,7 +1859,7 @@
       ],
       "createdAt": "2026-10-30T05:00:35.472Z",
       "updatedAt": "2026-10-30T05:00:35.472Z",
-      "lastAccessedAt": "2026-10-31T18:49:18.171Z",
+      "lastAccessedAt": "2026-11-26T15:38:48.428Z",
       "revision": 1,
       "contentHash": "baf3babd67ba92ebbad10fec64fdfa6900d3a945460027d0eb81782c2bda0b25",
       "sizeBytes": 5518,
@@ -1885,7 +1885,7 @@
       ],
       "createdAt": "2026-10-30T17:16:59.382Z",
       "updatedAt": "2026-10-30T17:16:59.382Z",
-      "lastAccessedAt": "2026-11-02T01:41:28.795Z",
+      "lastAccessedAt": "2026-11-21T21:47:03.177Z",
       "revision": 1,
       "contentHash": "3eeaa89fea26432ff08b54883bd07429493485a2770d991a6211bd12b6f667d4",
       "sizeBytes": 6074,
@@ -1910,7 +1910,7 @@
       ],
       "createdAt": "2026-10-30T18:59:02.667Z",
       "updatedAt": "2026-10-30T18:59:02.667Z",
-      "lastAccessedAt": "2026-11-08T14:52:49.158Z",
+      "lastAccessedAt": "2026-11-24T11:34:24.699Z",
       "revision": 1,
       "contentHash": "a28b801724164d831a88c9d985f58d4aa8d86e6fdfd0cdd56e7e190f27c18123",
       "sizeBytes": 5520,
@@ -1964,7 +1964,7 @@
       ],
       "createdAt": "2026-10-31T18:49:38.941Z",
       "updatedAt": "2026-10-31T18:49:38.941Z",
-      "lastAccessedAt": "2026-10-31T18:49:38.941Z",
+      "lastAccessedAt": "2026-11-29T07:58:38.184Z",
       "revision": 1,
       "contentHash": "66b5ab7f3f0382e1f5f9ea8347ea58f8f8163ce6139678cab2bbad71821ead5a",
       "sizeBytes": 6202,
@@ -1991,7 +1991,7 @@
       ],
       "createdAt": "2026-11-01T03:29:40.034Z",
       "updatedAt": "2026-11-01T03:29:40.034Z",
-      "lastAccessedAt": "2026-11-02T05:28:07.185Z",
+      "lastAccessedAt": "2026-11-22T06:36:11.360Z",
       "revision": 1,
       "contentHash": "10336445a8c82744630eefedea662cd41db2f6d5b73fdfde6477e93d74ada48a",
       "sizeBytes": 5115,
@@ -2015,7 +2015,7 @@
       ],
       "createdAt": "2026-11-01T06:10:39.762Z",
       "updatedAt": "2026-11-01T06:10:39.762Z",
-      "lastAccessedAt": "2026-11-01T06:10:39.762Z",
+      "lastAccessedAt": "2026-11-24T13:47:25.363Z",
       "revision": 1,
       "contentHash": "dc28ec1c9b926761dc9757653522955f6a1456e2d178cecdcff08ee0f396ac97",
       "sizeBytes": 8782,
@@ -2063,7 +2063,7 @@
       ],
       "createdAt": "2026-11-01T06:39:08.621Z",
       "updatedAt": "2026-11-01T06:39:08.621Z",
-      "lastAccessedAt": "2026-11-01T06:39:08.621Z",
+      "lastAccessedAt": "2026-11-21T20:07:55.113Z",
       "revision": 1,
       "contentHash": "593c64d01a70b141ea24a3de8ec1928da62974c68e9b098acc7e0b8125db25fc",
       "sizeBytes": 7678,
@@ -2088,7 +2088,7 @@
       ],
       "createdAt": "2026-11-02T00:56:28.019Z",
       "updatedAt": "2026-11-02T00:56:28.019Z",
-      "lastAccessedAt": "2026-11-04T01:31:40.473Z",
+      "lastAccessedAt": "2026-11-21T21:56:26.552Z",
       "revision": 1,
       "contentHash": "5294bb8deab9ab259e4a6bac8b118588d4ab30aef027e96b56e63dda22df7413",
       "sizeBytes": 6223,
@@ -2114,7 +2114,7 @@
       ],
       "createdAt": "2026-11-02T01:10:57.416Z",
       "updatedAt": "2026-11-02T01:10:57.416Z",
-      "lastAccessedAt": "2026-11-02T01:41:28.795Z",
+      "lastAccessedAt": "2026-11-09T13:50:36.705Z",
       "revision": 1,
       "contentHash": "baf0c950dc9f442fde3896970c59046f6f764117dde8d0d2e09858efe5f2b95f",
       "sizeBytes": 4877,
@@ -2140,7 +2140,7 @@
       ],
       "createdAt": "2026-11-02T01:12:55.783Z",
       "updatedAt": "2026-11-02T01:12:55.783Z",
-      "lastAccessedAt": "2026-11-05T09:03:51.485Z",
+      "lastAccessedAt": "2026-11-27T13:28:19.838Z",
       "revision": 1,
       "contentHash": "de6900d4a35c56fa01832a09986b2053002223d0041c1ba4e778d3949705211d",
       "sizeBytes": 5700,
@@ -2166,7 +2166,7 @@
       ],
       "createdAt": "2026-11-02T01:41:59.855Z",
       "updatedAt": "2026-11-02T01:41:59.855Z",
-      "lastAccessedAt": "2026-11-02T01:41:59.855Z",
+      "lastAccessedAt": "2026-11-21T21:14:24.765Z",
       "revision": 1,
       "contentHash": "0f6c8f21ef4bc3f9f1a1666aba6f670741c2686a875bce287323b6fbe412c064",
       "sizeBytes": 6994,
@@ -2193,7 +2193,7 @@
       ],
       "createdAt": "2026-11-04T01:31:57.408Z",
       "updatedAt": "2026-11-04T01:31:57.408Z",
-      "lastAccessedAt": "2026-11-04T01:31:57.408Z",
+      "lastAccessedAt": "2026-11-15T15:07:18.017Z",
       "revision": 1,
       "contentHash": "9327b393ef7a13829dcf72f3c2ad8c62b5e6909538131e283efc5d0f42b0558b",
       "sizeBytes": 7823,
@@ -2219,7 +2219,7 @@
       ],
       "createdAt": "2026-11-08T14:53:22.846Z",
       "updatedAt": "2026-11-08T14:53:22.846Z",
-      "lastAccessedAt": "2026-11-08T14:53:22.846Z",
+      "lastAccessedAt": "2026-11-29T03:11:41.646Z",
       "revision": 1,
       "contentHash": "a2567af363d39e9b45f1878b4b47281b36d97241297056c1a0e5b882f01af7b0",
       "sizeBytes": 5275,
@@ -2245,6 +2245,2380 @@
       "revision": 1,
       "contentHash": "e21baae5ce37e4cc53e0ba8ca733c45c4a61380173dabddabff8950745f0523e",
       "sizeBytes": 4713,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "019aaac8-1475-42a8-b3e8-8483abfaa626",
+      "title": "顶栏设备标识改为仅型号与危险操作确认标识（UotanStudio）",
+      "description": "DeviceInfo.DisplayIdentity 新优先级（型号 → 序列号 → 地址/缩短实例名）、新增 ConfirmationIdentity 供 Sunxi/SpacemiT 危险操作确认框保留序列号，以及本轮测试/构建/format/NativeAOT 验证结果与未验证边界。",
+      "status": "active",
+      "filename": "uotanstudio-019aaac8.md",
+      "relativePath": "documents/active/uotanstudio-019aaac8.md",
+      "sourcePaths": [
+        "UotanStudio/ViewModels/Devices/DeviceInfo.cs",
+        "UotanStudio/ViewModels/Flash/FlashViewModel.Sunxi.cs",
+        "UotanStudio/ViewModels/Flash/FlashViewModel.SpacemiT.cs",
+        "UotanStudio.Tests/Devices/DeviceLinkDisplayTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-18772121-a69e-468d-8669-ad81cec8b7eb"
+      ],
+      "createdAt": "2026-11-09T13:29:38.084Z",
+      "updatedAt": "2026-11-09T13:29:38.084Z",
+      "lastAccessedAt": "2026-11-29T14:53:42.091Z",
+      "revision": 1,
+      "contentHash": "86107225913cb1d6cb826c818734f46b51184f683bbee07ac0b43af460c036c1",
+      "sizeBytes": 4276,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5fb7ea03-0d9c-4f00-917a-784d1e10d643",
+      "title": "Flash 侧边操作区 2×4 矩阵与读取信息/读取分区表拆分（UotanStudio）",
+      "description": "FlashView 通用动作区改固定 2×4 Grid 的排布与取舍；ReadFactsAsync/ReadAsync 拆分、PartitionTableAvailable 与 ShouldReplacePartitionRows 语义、PartitionTableRead 门控范围、本地化键、构建/格式化/测试实测结果与未做界面走查的边界。",
+      "status": "active",
+      "filename": "flash-2-4-uotanstudio-5fb7ea03.md",
+      "relativePath": "documents/active/flash-2-4-uotanstudio-5fb7ea03.md",
+      "sourcePaths": [
+        "UotanStudio/Views/Shell/FlashView.axaml",
+        "UotanStudio/Views/Shell/FlashView.axaml.cs",
+        "UotanStudio/Services/Flash/FastbootDeviceInfoService.cs",
+        "UotanStudio/ViewModels/Flash/FlashControlGate.cs",
+        "UotanStudio/ViewModels/Flash/FlashViewModel.Gating.cs",
+        "UotanStudio/ViewModels/Flash/FlashViewModel.Operations.cs",
+        "UotanStudio/Locale/Common.resx",
+        "UotanStudio/Locale/Common.zh-CN.resx",
+        "UotanStudio/Locale/LocaleKeySets.cs",
+        "UotanStudio.Tests/Flash/FlashControlGateTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-abacc7e2-06ea-4cee-8151-319345e7d759"
+      ],
+      "createdAt": "2026-11-09T13:50:55.368Z",
+      "updatedAt": "2026-11-09T13:50:55.368Z",
+      "lastAccessedAt": "2026-11-26T16:56:47.998Z",
+      "revision": 1,
+      "contentHash": "af66d295de59a91da67bd885d84067fe59254622dd40ece43806c2641f399b92",
+      "sizeBytes": 5639,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "4805b050-cc45-4c94-8339-923d5f71bcc7",
+      "title": "Sahara 握手恢复：HELLO 预算被单次读切片截断的修复与日志自锁循环诊断（2026-11-10）",
+      "description": "Sahara TryResetTargetAndAwaitHelloAsync 首次 500ms 读超时就 return null、丢弃 3000ms 总预算导致真机 END_OF_IMAGE status 1；修复为 continue + 回归用例 stash 验证；另含日志中 DONE-after-rejection 自锁循环的字节级归因（已由 b33692f8 修）、HandshakeAsync 首包 HELLO 无 Sahara 唤醒重试的未决缺口与真机/NativeAOT 未验证边界。",
+      "status": "active",
+      "filename": "sahara-hello-2026-11-10-4805b050.md",
+      "relativePath": "documents/active/sahara-hello-2026-11-10-4805b050.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Protocols/Edl/SaharaProtocol.Handshake.cs",
+        "UotanStudio.Tests/Protocols/SaharaRecoveryWindowTests.cs",
+        "UotanStudio/Services/Devices/EdlInfoCollector.cs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-bd4522f0-2bb9-4d49-ab44-2560ece01f4b"
+      ],
+      "createdAt": "2026-11-10T13:18:56.107Z",
+      "updatedAt": "2026-11-10T13:18:56.107Z",
+      "lastAccessedAt": "2026-11-21T21:34:47.392Z",
+      "revision": 1,
+      "contentHash": "370c729fce5abd340461f5238ab7eaa78413917a6ab1732edf74bdb770c619f4",
+      "sizeBytes": 7771,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f3639649-0789-4987-bebc-5bc417bcf9f7",
+      "title": "Sahara 握手唤醒修复与按缺陷拆分提交（8196ce4a / 4fbd184d）",
+      "description": "承接 Sahara 恢复文档的未决缺口：首包 HELLO 无唤醒改为 Firehose 探测后写 RESET_STATE_MACHINE 并分片重读；含同一文件两缺陷按提交拆分的重建流程、CRLF/LF 与匹配串坑、521 项测试与逐提交构建验证、真机与 NativeAOT 未验证边界。",
+      "status": "active",
+      "filename": "sahara-8196ce4a-4fbd184d-f3639649.md",
+      "relativePath": "documents/active/sahara-8196ce4a-4fbd184d-f3639649.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Protocols/Edl/SaharaProtocol.Handshake.cs",
+        "UotanStudio.Tests/Protocols/SaharaRecoveryWindowTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-b445344a-2895-4818-87a4-97ad2c1ec164"
+      ],
+      "createdAt": "2026-11-10T13:48:07.976Z",
+      "updatedAt": "2026-11-10T13:48:07.976Z",
+      "lastAccessedAt": "2026-11-30T07:45:19.175Z",
+      "revision": 1,
+      "contentHash": "0d1c20286c08963ce90bf649194980566dc57fd4b87c7df96a205f03bb6ab430",
+      "sizeBytes": 4628,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2360a528-6550-4d66-85e1-d053068e1241",
+      "title": "EDL 三提交拆分：过期 HELLO 回放、USB STALL 误映射为超时、诊断日志未订阅（2026-11-11）",
+      "description": "按关注点拆成 1e727263/7d3ffb76/4546649d 三个提交：探测层缓冲 HELLO 无时效导致目标已放弃仍回放、usbfs STALL→零长读→Timeout 的误映射链、Sahara 渲染 32 步协议但宿主从未订阅 LogMessage；含逐提交构建暴露的 CS0219/CS0169 真实警告、523 项回归与无真机未验证边界。",
+      "status": "active",
+      "filename": "edl-hello-usb-stall-2026-11-11-2360a528.md",
+      "relativePath": "documents/active/edl-hello-usb-stall-2026-11-11-2360a528.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Protocols/Edl/EdlProbeTransport.cs",
+        "UotanStudio.Comm/Protocols/Edl/SaharaProtocol.Packets.cs",
+        "UotanStudio.Comm/Protocols/Edl/SaharaProtocol.Handshake.cs",
+        "UotanStudio.Comm/Protocols/Edl/EdlSession.cs",
+        "UotanStudio.Comm/Transports/Usb/Backend/Linux/LinuxUsbDevice.cs",
+        "UotanStudio.Tests/Protocols/SaharaStaleEvidenceTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-4852cb4e-01aa-40bb-9109-88876bc35240"
+      ],
+      "createdAt": "2026-11-10T17:09:19.735Z",
+      "updatedAt": "2026-11-10T17:09:19.735Z",
+      "lastAccessedAt": "2026-11-29T17:03:57.824Z",
+      "revision": 1,
+      "contentHash": "f712688cc7c2eae3f73ad1a1cb81267b03ecdd099e127eb3b624111f035e670c",
+      "sizeBytes": 6050,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "17302609-c8ef-4133-ba61-97d170da82c9",
+      "title": "Sahara 静默链路回归：预算耗尽误报为协议违规绕过唤醒逻辑（2026-11-11，bff79911）",
+      "description": "日志 UotanStudio_Log_20261111_012742 取证：零长度读消耗预算后抛 SaharaException(SaharaProtocolError)，不匹配 ReadPortTimeout 恢复判据导致 TryWakeSaharaHelloAsync 被跳过；修复为以 ReadPortTimeout 上报并带已收字节/零长读计数，配 SilentUntilWokenTransport 回归用例（回退生产代码可复现失败）、524 项测试与提交 bff79911 未推送状态、真机未验证边界。",
+      "status": "active",
+      "filename": "sahara-2026-11-11-bff79911-17302609.md",
+      "relativePath": "documents/active/sahara-2026-11-11-bff79911-17302609.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Protocols/Edl/SaharaProtocol.Packets.cs",
+        "UotanStudio.Comm/Protocols/Edl/EdlExceptions.cs",
+        "UotanStudio.Tests/Protocols/SaharaStaleEvidenceTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-94d20add-c5aa-48c2-9a78-b31453878660"
+      ],
+      "createdAt": "2026-11-10T17:50:33.063Z",
+      "updatedAt": "2026-11-10T17:50:33.063Z",
+      "lastAccessedAt": "2026-11-11T06:27:32.077Z",
+      "revision": 1,
+      "contentHash": "1c9e8263468e72073578eb3c7f718a6354a49c242892867836b04892f57518f9",
+      "sizeBytes": 5984,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "dd6e8d27-6fe5-429d-a0a8-c0434b5500d7",
+      "title": "C 盘整零/头清零文件损坏的判定方法与实测结论（2026-11）",
+      "description": "按文件格式做结构校验以区分真实损坏与合法零数据（BOM/PDB/BMP/稀疏镜像）的判定口径、verdict 分类、该机 3,413 个确认损坏文件的分布，以及未全量校验的大镜像边界。",
+      "status": "active",
+      "filename": "c-2026-11-dd6e8d27.md",
+      "relativePath": "documents/active/c-2026-11-dd6e8d27.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-9659814c-8bd9-401c-ae0e-b3b84640fbaa"
+      ],
+      "createdAt": "2026-11-15T14:47:14.746Z",
+      "updatedAt": "2026-11-15T14:47:14.746Z",
+      "lastAccessedAt": "2026-11-24T14:14:44.063Z",
+      "revision": 1,
+      "contentHash": "b29228f5b24abd16e2c3edf5396dcefd54465a59e520b83292eef112e523b5ec",
+      "sizeBytes": 5141,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "821790fd-eb1e-4b6f-9435-bca50ab5a19e",
+      "title": "Visual Studio 安装修复：1612 / 1603 / 1618 的根因、处置与验证（2026-11）",
+      "description": "本机 VS 18 安装包损坏的完整处置：安装源指向失效目录(1612)、SourceHash 损坏(1603)、滞留言 winget 事务占用 MSI 全局锁(1618)；含 KB5132061 抢占 MSI 通道的时间线、复验证据、VS Installer 提权与 installPath 引号陷阱、未验证边界。",
+      "status": "active",
+      "filename": "visual-studio-1612-1603-1618-2026-11-821790fd.md",
+      "relativePath": "documents/active/visual-studio-1612-1603-1618-2026-11-821790fd.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-862ea8b7-f185-48da-8cef-794fe8bd6270"
+      ],
+      "createdAt": "2026-11-15T15:07:43.166Z",
+      "updatedAt": "2026-11-15T15:07:43.166Z",
+      "lastAccessedAt": "2026-11-17T17:18:07.059Z",
+      "revision": 1,
+      "contentHash": "cabcb4caa8b5048536bf6d9f2ca91f42ff1e087d801aee58db4e762d981db197",
+      "sizeBytes": 5125,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fd43303c-33b1-4b48-a3ed-3ba7d9f6fc38",
+      "title": "UotanStudio riscv64 原生资产覆盖评估（2026-11-16 修正）",
+      "description": "riscv64 AOT 发布原生资产盘点修正：SkiaSharp 与 HarfBuzzSharp 钉定版本已含 linux-riscv64（ELF 实测），Onigwrap 1.0.10 为唯一功能性缺口，Porta.Pty、Tmds.LibC、System.IO.Ports 为特性级缺口；riscv-publish.yml、VERIFICATION.md、Desktop 的 AGENTS.md 三处过时记录待更新。",
+      "status": "active",
+      "filename": "uotanstudio-riscv64-2026-11-16-fd43303c.md",
+      "relativePath": "documents/active/uotanstudio-riscv64-2026-11-16-fd43303c.md",
+      "sourcePaths": [
+        ".github/workflows/riscv-publish.yml",
+        "VERIFICATION.md",
+        "UotanStudio.Desktop/AGENTS.md",
+        "Directory.Packages.props",
+        "UotanStudio.Desktop/UotanStudio.Desktop.csproj"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-fedeb3e9-7e52-40a2-b6f7-055243f85ce7"
+      ],
+      "createdAt": "2026-11-16T08:56:03.994Z",
+      "updatedAt": "2026-11-16T08:56:03.994Z",
+      "lastAccessedAt": "2026-11-26T10:29:55.568Z",
+      "revision": 1,
+      "contentHash": "91fd1c27293ddc6729e5405a6f2abef636da4e32da794bdeb9106b144e3e5add",
+      "sizeBytes": 5427,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "77dcc49f-cc66-4ac0-8c2f-7ce2bd645a7d",
+      "title": "U30 蜂窝出口链路中断排查与恢复（cix-acpi，2026-11-17）",
+      "description": "ZTE U30 USB 蜂窝猫重枚举后 CDC-Ether 网卡掉出 isolated-cellular netns/br-u30 桥导致出口中断：根因、拓扑、证据链、已执行的桥重建与 USB 关 autosuspend、验证结果及自动恢复待修边界。",
+      "status": "active",
+      "filename": "u30-cix-acpi-2026-11-17-77dcc49f.md",
+      "relativePath": "documents/active/u30-cix-acpi-2026-11-17-77dcc49f.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-run-v1-1505f801-407d-4163-b463-129e0f99da2e"
+      ],
+      "createdAt": "2026-11-17T09:11:30.591Z",
+      "updatedAt": "2026-11-17T09:11:30.591Z",
+      "lastAccessedAt": "2026-11-17T09:11:30.591Z",
+      "revision": 1,
+      "contentHash": "1eaaf45cbbbfcfe641cf7e5f245790181508a4534b9f82077ef8584b823f31d9",
+      "sizeBytes": 6259,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b0d26a11-54d6-45e5-8af6-80139df146e4",
+      "title": "旧版 adbd 拒绝 logcat -v year 引发反复授权与掉线：证据链、回退修复与提交（UotanStudio）",
+      "description": "小米 MI 3（Android 4.4.4）连接后反复要求 ADB 授权并掉线的根因定位：不是授权握手失败，而是 logcat -v year 被旧 adbd 拒绝后 usage 文本被当日志、5 秒退避反复重开 shell 冲击 USB 端点；含完整日志证据链、AdbLogcatReader 回退修复、7 例测试、验证数字与未验证边界，以及单提交落盘（未推送）。",
+      "status": "active",
+      "filename": "adbd-logcat-v-year-uotanstudio-b0d26a11.md",
+      "relativePath": "documents/active/adbd-logcat-v-year-uotanstudio-b0d26a11.md",
+      "sourcePaths": [
+        "UotanStudio/Services/Devices/AdbLogcatReader.cs",
+        "UotanStudio.Tests/Devices/AdbLogcatReaderTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-309a6378-8385-405a-ab7b-83b43969b9d1"
+      ],
+      "createdAt": "2026-11-17T12:54:11.433Z",
+      "updatedAt": "2026-11-17T12:54:11.433Z",
+      "lastAccessedAt": "2026-11-24T12:32:46.606Z",
+      "revision": 1,
+      "contentHash": "a64846528a6109933c1e1bbc71d96c5ebc73ee442dfd8d664737732175e1e0e3",
+      "sizeBytes": 4983,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "7bed2f9f-9b5f-4069-83f4-7373b9abd693",
+      "title": "package.yml prepare 无 checkout 时 gh 取不到 release 资产：根因与修复（UotanStudio）",
+      "description": "package.yml 的 prepare job 无 actions/checkout，gh run list 无法推断仓库导致三个 workflow 全被跳过并 exit 1；修复方式（GH_REPO/--repo、不再吞错、收紧产物名正则、去 \\r、错误信息带 run id）、本地端到端与边界验证结果、jq 依赖与未触发真实 Actions 的边界，以及 CRLF/演练脚本相关的排障经验。",
+      "status": "active",
+      "filename": "package-yml-prepare-checkout-gh-release-uotanstu-7bed2f9f.md",
+      "relativePath": "documents/active/package-yml-prepare-checkout-gh-release-uotanstu-7bed2f9f.md",
+      "sourcePaths": [
+        ".github/workflows/package.yml"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-4332129f-8b63-4bbe-b9d9-a9d1d194ae45"
+      ],
+      "createdAt": "2026-11-17T16:49:58.329Z",
+      "updatedAt": "2026-11-17T16:49:58.329Z",
+      "lastAccessedAt": "2026-11-26T15:21:02.165Z",
+      "revision": 1,
+      "contentHash": "d466aa93f1e81410f6e0a9f938ae3e99f21af271881868e65f8f25d64bf75b8a",
+      "sizeBytes": 5255,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ebb62658-5d3c-45f7-a9d7-2944d8e52a67",
+      "title": "全志卡镜像（卡启动盘）识别与只读解包接入（UotanStudio）",
+      "description": "全志卡镜像的逐字节布局（MBR/GPT/eGON.BT0/sunxi-package/7 分区）、sunxi_gpt.fex 非分区与 env 整槽保留等易错结论、SunxiCardImage 处理器检测条件与注册顺序、与厂商 .fex 的「前缀相同 + 尾部全零」等价性断言、FindMatch 缓冲区修正，以及 4808 项测试/AOT 实测与真机未验证边界。",
+      "status": "active",
+      "filename": "uotanstudio-ebb62658.md",
+      "relativePath": "documents/active/uotanstudio-ebb62658.md",
+      "sourcePaths": [
+        "UotanStudio.Firmware/VendorFirmware/Allwinner/CardImage/SunxiCardImage.cs",
+        "UotanStudio.Firmware/VendorFirmware/Allwinner/CardImage/SunxiCardParser.cs",
+        "UotanStudio.Firmware/VendorFirmware/Allwinner/CardImage/SunxiCardImageFormat.cs",
+        "UotanStudio.Firmware/VendorFirmware/Allwinner/CardImage/SunxiCardImageFormatHandler.cs",
+        "UotanStudio.Firmware/Application/Formats/FirmwareFormatRegistry.cs",
+        "UotanStudio.Tests/Firmware/SunxiCardImageTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-7c483bc2-6204-4d87-8c0e-f7f30b826a8f"
+      ],
+      "createdAt": "2026-11-17T16:51:14.485Z",
+      "updatedAt": "2026-11-17T16:51:14.485Z",
+      "lastAccessedAt": "2026-11-21T22:26:15.246Z",
+      "revision": 1,
+      "contentHash": "f54bedab20b2734b97d57c2d9fedf1d34f2338ab7a4a81661c7ee30126ad7c55",
+      "sizeBytes": 5174,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3f821642-7c96-4e65-a4a2-148973f18d56",
+      "title": "rpm 跨架构打包：BuildArch 才是报错根因，--target 足够（2026-11）",
+      "description": "rpmbuild 报 'No compatible architectures found for build' 的根因是 spec 的 BuildArch 与构建架构不匹配，而非缺 rpm/platform 目录；含最小 spec 判定矩阵、四架构端到端实测与 makepkg --nodeps 的未验证边界。",
+      "status": "active",
+      "filename": "rpm-buildarch-target-2026-11-3f821642.md",
+      "relativePath": "documents/active/rpm-buildarch-target-2026-11-3f821642.md",
+      "sourcePaths": [
+        ".github/workflows/package.yml"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-facee562-76a1-4d13-aa37-7e67337e76fe"
+      ],
+      "createdAt": "2026-11-17T17:32:22.456Z",
+      "updatedAt": "2026-11-17T17:32:22.456Z",
+      "lastAccessedAt": "2026-11-22T02:00:35.740Z",
+      "revision": 1,
+      "contentHash": "bb6ab138d741626c97da0271bac3ced2e53ae33dfe6d6444c7bf466bc619732f",
+      "sizeBytes": 4941,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c2511625-6108-4ce9-9626-36b51532bfdc",
+      "title": "AWUSB 老驱动（USBDrv_AMD64.sys / usbUDisc）导致拔出设备蓝屏：转储定位与驱动移除记录（2026-11）",
+      "description": "三份 minidump 定位：0x50 与 0x0A 均由 USB\\VID_1F3A&PID_EFE8 设备及其 2014 年闭源驱动 USBDrv_AMD64.sys/usbUDisc 在移除路径上引发（!blackboxpnp 直接证据、栈与 IP_IN_PAGED_CODE 细节），0x119 属 amdkmdag 显卡问题；含已执行的驱动二进制删除与备份/残留项、WinUSB 回退路径、未验证边界与 kd.exe 版本错配等环境经验。",
+      "status": "active",
+      "filename": "awusb-usbdrv-amd64-sys-usbudisc-2026-11-c2511625.md",
+      "relativePath": "documents/active/awusb-usbdrv-amd64-sys-usbudisc-2026-11-c2511625.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Devices/Services/CommDeviceTransportOpener.cs",
+        "UotanStudio.Comm/Transports/Usb/Backend/Windows/AwUsbDevice.cs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-a794ec9a-551f-4660-a367-c1b4cad6206b"
+      ],
+      "createdAt": "2026-11-17T19:14:33.746Z",
+      "updatedAt": "2026-11-17T19:14:33.746Z",
+      "lastAccessedAt": "2026-11-18T21:53:50.420Z",
+      "revision": 1,
+      "contentHash": "5fbd0dc9474a1a0dff5c0c651a945494e2169e34c49062ddfaa7c1e91b3fbb72",
+      "sizeBytes": 6649,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "4936f23f-22de-4005-88b3-781359392dd7",
+      "title": "全志（Sunxi）卡镜像接入烧录链路与 FEL→FES 真机实跑：5 个缺陷与 NAND 容量为 0 的证据链",
+      "description": "Sunxi 卡镜像接入烧录页/设备层后在 D1 板上的端到端实跑记录：修掉的 5 个阻断级缺陷（uboot 魔数、FES 租约释放、旧 FEL 身份、硬编码存储字、只认 IMAGEWTY）、storage=0/sectors=0 导致 0xFF 拒绝写入的判断依据、worktree 隔离验证法，以及未验证边界。",
+      "status": "active",
+      "filename": "sunxi-fel-fes-5-nand-0-4936f23f.md",
+      "relativePath": "documents/active/sunxi-fel-fes-5-nand-0-4936f23f.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Protocols/Sunxi/SunxiFesHandoff.cs",
+        "UotanStudio.Comm/Protocols/Sunxi/SunxiFlashPlan.cs",
+        "UotanStudio.Comm/Protocols/Sunxi/SunxiFlasher.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Sunxi.cs",
+        "UotanStudio/ViewModels/Flash/FlashViewModel.Sunxi.cs",
+        "UotanStudio.Tests/Devices/SunxiCardImageLiveTests.cs",
+        "UotanStudio.Tests/Flash/FlashSunxiCardImageTests.cs",
+        "UotanStudio.Tests/TestInfrastructure/SunxiCardImageBuilder.cs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-876c75cf-26c9-4c15-8bb1-a83bd2409c3b"
+      ],
+      "createdAt": "2026-11-17T20:53:52.404Z",
+      "updatedAt": "2026-11-17T20:53:52.404Z",
+      "lastAccessedAt": "2026-11-21T22:26:15.246Z",
+      "revision": 1,
+      "contentHash": "cf0aba4ba0de15a95dd9a80f2f155696ba8bcd9d4cd45d5d28f4a40ac371fea0",
+      "sizeBytes": 6674,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "cc91e596-9f24-4061-9689-f48505420690",
+      "title": "Sunxi FES 线协议校正与官方 libefex 交叉验证（提交 792ac034）",
+      "description": "厂商头文件逐字校正的 FES 命令字与帧语义、erase 标志、卡镜像一等接入、官方 libefex/OpenixCLI 参照结论（storage=0 非接入层缺陷）、提交 792ac034 事实与未验证边界。",
+      "status": "active",
+      "filename": "sunxi-fes-libefex-792ac034-cc91e596.md",
+      "relativePath": "documents/active/sunxi-fes-libefex-792ac034-cc91e596.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Protocols/Sunxi/SunxiEfexProtocol.cs",
+        "UotanStudio.Comm/Protocols/Sunxi/SunxiFesHandoff.cs",
+        "UotanStudio.Comm/Protocols/Sunxi/SunxiFesSession.cs",
+        "UotanStudio.Comm/Protocols/Sunxi/SunxiFlashPlan.cs",
+        "UotanStudio.Comm/Protocols/Sunxi/SunxiFlasher.cs",
+        "UotanStudio.Firmware/VendorFirmware/Allwinner/CardImage/SunxiCardImageFormat.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Sunxi.cs",
+        "UotanStudio/ViewModels/Flash/FlashViewModel.Sunxi.cs",
+        "UotanStudio.Tests/Protocols/SunxiEfexProtocolTests.cs",
+        "UotanStudio.Tests/Protocols/SunxiFlashTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-run-v1-6b95167f-a11b-4506-a3bc-20253b91fc1a"
+      ],
+      "createdAt": "2026-11-17T21:42:17.090Z",
+      "updatedAt": "2026-11-17T21:42:17.090Z",
+      "lastAccessedAt": "2026-11-26T10:07:04.868Z",
+      "revision": 1,
+      "contentHash": "2b30622fc94c379d96875f4352fabdc3c9ec133ebe8aaa943bf3596ff493f899",
+      "sizeBytes": 6660,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "0a20b1c5-ceec-4ff6-8364-211276b3d82f",
+      "title": "ADB AUTH 签名构造根因：挑战原文即 SHA-1 DigestInfo（UotanStudio 修复与真机验证）",
+      "description": "UotanStudio 直连 USB 每次弹「允许USB调试？」的根因：SignToken 先对 token 做 SHA-1 再签名，而 ADB 协议要求把 20 字节挑战原文直接放进 PKCS#1 v1.5 DigestInfo；含假 adbd 抓包取证、修复、回归测试、真机验证矩阵与两个提交（未推送）。",
+      "status": "active",
+      "filename": "adb-auth-sha-1-digestinfo-uotanstudio-0a20b1c5.md",
+      "relativePath": "documents/active/adb-auth-sha-1-digestinfo-uotanstudio-0a20b1c5.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Protocols/Adb/AdbAuthentication.cs",
+        "UotanStudio.Tests/Protocols/AdbTokenSigningTests.cs",
+        "UotanStudio/ViewModels/Editors/MirrorExportStallWatcher.cs",
+        "UotanStudio/ViewModels/Editors/ScreenMirrorViewModel.cs",
+        "UotanStudio/Views/Editors/ScreenMirrorGpuPresenter.cs",
+        "UotanStudio.Tests/Media/MirrorExportStallWatcherTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-6415f10d-0046-42d6-b5c0-ec71d3c7232a"
+      ],
+      "createdAt": "2026-11-18T17:44:41.769Z",
+      "updatedAt": "2026-11-18T17:44:41.769Z",
+      "lastAccessedAt": "2026-11-18T19:39:25.570Z",
+      "revision": 1,
+      "contentHash": "8656b98f3f5a1fd231519c6524d402697df84c3b307c90cb9236c1f596177fcb",
+      "sizeBytes": 5470,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e83ab625-ab23-4607-bdfc-1d83d0357265",
+      "title": "Delivery 交付面板审查 13 项修复：sparse 校验进契约层、状态恢复补全、交互语义与验证（2026-11-19）",
+      "description": "Delivery 面板审查全量修复交接：SPARSE×卡刷包互斥 fail-loud 校验进 Pipeline Validate.cs、宿主恢复链路(压缩包名/脚本读回/签名密钥失效清理)、设备类型与 sparse 记忆、AutoZero 关闭确认、侧栏分组解锁、日志降噪、重新打开脚本按钮、6 个新 locale key;含实测构建/测试/format 结果与未验证边界。",
+      "status": "active",
+      "filename": "delivery-13-sparse-2026-11-19-e83ab625.md",
+      "relativePath": "documents/active/delivery-13-sparse-2026-11-19-e83ab625.md",
+      "sourcePaths": [
+        "UotanStudio.Pipeline/Delivery/Build/Validate.cs",
+        "UotanStudio/Views/Shell/DeliveryView.axaml.cs",
+        "UotanStudio/Views/Shell/DeliveryView.Operations.cs",
+        "UotanStudio/Views/Shell/DeliveryView.SigningKeys.cs",
+        "UotanStudio/Views/Controls/DeliveryCompositionView.axaml.cs",
+        "UotanStudio/Views/Controls/DeliveryOutputView.axaml.cs",
+        "UotanStudio/Views/Shell/DeliveryView.axaml",
+        "UotanStudio/Assets/Locales/Common.resx",
+        "UotanStudio/Assets/Locales/Common.zh-CN.resx",
+        "UotanStudio.Tests (Delivery 194 tests, LocaleDictionaryTests 6 tests)"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-de05ed27-6ca8-4ff4-ac81-e232dab65fc6"
+      ],
+      "createdAt": "2026-11-18T18:17:43.118Z",
+      "updatedAt": "2026-11-18T18:17:43.118Z",
+      "lastAccessedAt": "2026-11-27T05:09:48.627Z",
+      "revision": 1,
+      "contentHash": "c6a1137f755e9c42745589ee40ae09533502aafee808d43c32c4e06173c7b3cb",
+      "sizeBytes": 6569,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "9ff08665-7ea9-45b0-8483-32c701dcf0e2",
+      "title": "投屏切页黑屏与关闭窗口卡死：同 TopLevel 表面复用 + 解码停滞看门狗（2026-11-19）",
+      "description": "UotanStudio 投屏在页面切换后黑屏、关闭窗口整程序挂死的根因（页面切换销毁重建投屏视图触发全量表面重建、切换窗口期断 GOP 且 IDR 请求被 SendControl 空 catch 静默吞掉；重画旧帧机制在并发拆面时竞态锁死 IDXGIKeyedMutex，UI 线程同步等待合成批次挂死）、修复（同窗口宿主重建复用表面、整体移除重画机制、3s 解码停滞看门狗 decoder.Reset+IDR、SendControl 失败不再静默）与手动验证边界。",
+      "status": "active",
+      "filename": "toplevel-2026-11-19-9ff08665.md",
+      "relativePath": "documents/active/toplevel-2026-11-19-9ff08665.md",
+      "sourcePaths": [
+        "UotanStudio/Views/Editors/ScreenMirrorGpuPresenter.cs",
+        "UotanStudio/ViewModels/Editors/ScreenMirrorViewModel.cs",
+        "UotanStudio/ViewModels/Editors/MirrorExportStallWatcher.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-61b6c8fb-2fb0-4263-8995-37ee5bb77205"
+      ],
+      "createdAt": "2026-11-18T19:28:01.926Z",
+      "updatedAt": "2026-11-18T19:28:01.926Z",
+      "lastAccessedAt": "2026-11-18T19:39:25.570Z",
+      "revision": 1,
+      "contentHash": "0b2e573c250f7b643d69651f05992e97c2a42d03927e69108fdc44e1b4f4db5f",
+      "sizeBytes": 6081,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "64f3cc38-f6a7-41c1-a7c5-a6d9406aa7cf",
+      "title": "投屏切页黑屏真因：BindPresentationHost 空.DataContext 真拆表面（2026-11-19 追踪轮）",
+      "description": "对 9ff08665 修复的追踪：用户复测问题依旧，UOTAN_MIRROR_TRACE 真机 trace 证实页面切换走 `bind next=null` → DetachCompositionVisual 真拆路径，使同 TopLevel 表面复用永远不命中；修复为 ScreenMirrorVideoControl.BindPresentationHost 在 DataContext=null 时改走 ScheduleDetachCompositionVisual（保留表面），真拆仅限换 VM 绑定与文档关闭。构建/测试全绿，待用户手动复验。",
+      "status": "active",
+      "filename": "bindpresentationhost-datacontext-2026-11-19-64f3cc38.md",
+      "relativePath": "documents/active/bindpresentationhost-datacontext-2026-11-19-64f3cc38.md",
+      "sourcePaths": [
+        "UotanStudio/Views/Editors/ScreenMirrorVideoControl.cs",
+        "UotanStudio/Views/Editors/ScreenMirrorGpuPresenter.cs",
+        "UotanStudio/ViewModels/Editors/ScreenMirrorViewModel.cs",
+        "UotanStudio/ViewModels/Editors/MirrorExportStallWatcher.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-55c4b7f4-524e-4a26-90a0-32ee947ce2b4"
+      ],
+      "createdAt": "2026-11-18T19:39:55.767Z",
+      "updatedAt": "2026-11-18T19:39:55.767Z",
+      "lastAccessedAt": "2026-11-18T19:39:55.767Z",
+      "revision": 1,
+      "contentHash": "57998bf0a77a026d5c35cc8188d4505964f136f495e2179836de139cec4ddc1d",
+      "sizeBytes": 5056,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "8f0f9aa4-fdbe-4528-80db-f059c76e3fed",
+      "title": "UotanStudio CI 门禁稳定性修复与 AOT 裁剪警告基线（2026-11-19）",
+      "description": "DisplaySettingsTests Tegra 第6协议断言修复、AdbShellClient shell v2 CloseStdin 竞态产品级修复、AOT 发布裁剪警告基线对比方法与实测数字（27 trim + 11 库 IL2104），以及未提交改动、worktree 残留与人工验证边界。",
+      "status": "active",
+      "filename": "uotanstudio-ci-aot-2026-11-19-8f0f9aa4.md",
+      "relativePath": "documents/active/uotanstudio-ci-aot-2026-11-19-8f0f9aa4.md",
+      "sourcePaths": [
+        "UotanStudio.Tests/Services/DisplaySettingsTests.cs",
+        "UotanStudio.Comm/Protocols/Adb/AdbShellClient.cs",
+        "UotanStudio.Tests/Services/LocaleDictionaryTests.cs",
+        "UotanStudio.Desktop/UotanStudio.Desktop.csproj",
+        "AGENTS.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-c704a2ca-88e9-4e11-8607-a8a8c9d7c69d"
+      ],
+      "createdAt": "2026-11-18T19:44:34.431Z",
+      "updatedAt": "2026-11-18T19:44:34.431Z",
+      "lastAccessedAt": "2026-11-27T13:28:19.838Z",
+      "revision": 1,
+      "contentHash": "62733ca38d885c3501cedc0ece7566369f9cd092dd44d6ebb63a60b7ed8eb190",
+      "sizeBytes": 5705,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "74d8ddd4-359e-440b-ac85-406ab8364d99",
+      "title": "打开解决方案掉帧排查：编辑器 ViewModel 解析移入后台线程（UotanStudio）",
+      "description": "恢复已打开文档时 UI 线程被编辑器解析占满导致掉帧的根因，6 个宿主文件的 Task.Run 后台化修复、已排查无需改动的路径、构建/格式/测试验证数字与待人工确认的渲染边界。",
+      "status": "active",
+      "filename": "viewmodel-uotanstudio-74d8ddd4.md",
+      "relativePath": "documents/active/viewmodel-uotanstudio-74d8ddd4.md",
+      "sourcePaths": [
+        "UotanStudio/ViewModels/Editors/DtbEditorViewModel.cs",
+        "UotanStudio/ViewModels/Editors/FileManagerEditorViewModel.cs",
+        "UotanStudio/ViewModels/Editors/ArscEditorViewModel.cs",
+        "UotanStudio/ViewModels/Editors/ManifestEditorViewModel.cs",
+        "UotanStudio/ViewModels/Editors/QcnEditorViewModel.cs",
+        "UotanStudio/ViewModels/Workspace/WorkspaceViewModel.cs",
+        "UotanStudio/Views/Editors/DeliveryView.axaml.cs",
+        "UotanStudio/ViewModels/Compare/CompareColumnViewModel.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-a9f2ff3f-381d-457f-b698-91ec60336fcf"
+      ],
+      "createdAt": "2026-11-18T19:58:59.567Z",
+      "updatedAt": "2026-11-18T19:58:59.567Z",
+      "lastAccessedAt": "2026-11-29T13:36:34.964Z",
+      "revision": 1,
+      "contentHash": "6f0633a81b7ba3b5234568c4e126ed4569e2f10df1488edc3a7b420eca84a51d",
+      "sizeBytes": 4448,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a493e1c1-a7e3-4ce3-ba72-c6e43aa8a5d9",
+      "title": "OPPO/OnePlus SPLASH!! LOGO.img 分区解码：表布局识别与交织 RGB RLE8 流（UotanStudio）",
+      "description": "固件 SPLASH!! 读取器把 OPPO/OnePlus LOGO.img 误判为 Qualcomm CAF 帧的根因、头部/帧表/负载差异、交织 RGB（非三平面）的判定证据、实现与边界校验、两笔提交、实测数字与未验证边界。",
+      "status": "active",
+      "filename": "oppo-oneplus-splash-logo-img-rgb-rle8-uotanstudi-a493e1c1.md",
+      "relativePath": "documents/active/oppo-oneplus-splash-logo-img-rgb-rle8-uotanstudi-a493e1c1.md",
+      "sourcePaths": [
+        "UotanStudio.Firmware/BootSecurity/LogoPartition/LogoPartitionFormat.cs",
+        "UotanStudio.Tests/Firmware/LogoPartitionFormatTests.cs",
+        "reference/MIO-KITCHEN-SOURCE/logo_gen_decoder.py",
+        "reference/MIO-KITCHEN-SOURCE/opsplash.py"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-29bf568a-8cf1-4af6-85c4-a30b58cfbc3d"
+      ],
+      "createdAt": "2026-11-18T21:41:39.845Z",
+      "updatedAt": "2026-11-18T21:41:39.845Z",
+      "lastAccessedAt": "2026-11-24T12:32:46.606Z",
+      "revision": 1,
+      "contentHash": "f9d1ad1da7f4469ce144a46f856b3099fdfca2ec0ce4e9c12d80653e7b1ae087",
+      "sizeBytes": 6119,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "51c8fb32-81b2-4e64-9900-18fdf123ebef",
+      "title": "UotanStudio 光驱烧录支持实现交接（DD 三平台扫描/写入）",
+      "description": "为磁盘镜像烧录加入光驱设备支持的实现交接：DD 模型/扫描器/写入器/编排与提权线路协议变更、宿主与双语本地化接线、实测验证数字，以及远程接口探测失败、真机烧录未验证与工作区并行改动边界。",
+      "status": "active",
+      "filename": "uotanstudio-dd-51c8fb32.md",
+      "relativePath": "documents/active/uotanstudio-dd-51c8fb32.md",
+      "sourcePaths": [
+        "UotanStudio.DD/AGENTS.md",
+        "UotanStudio.DD/Drives/DriveCompatibility.cs",
+        "UotanStudio.DD/Drives/DriveCompatibilityEvaluator.cs",
+        "UotanStudio.DD/Drives/FlashDrive.cs",
+        "UotanStudio.DD/Drives/IDriveScanner.cs",
+        "UotanStudio.DD/Drives/FlashMediaKind.cs",
+        "UotanStudio.DD/Drives/Windows/WindowsOpticalDriveScanner.cs",
+        "UotanStudio.DD/Drives/MacOS/MacOpticalDriveScanner.cs",
+        "UotanStudio.DD/Drives/Linux/LinuxOpticalDriveScanner.cs",
+        "UotanStudio.DD/Writing/DiskScanFormat.cs",
+        "UotanStudio.DD/Writing/OpticalDiscWriterBase.cs",
+        "UotanStudio.DD/Writing/Windows/WindowsOpticalDiscWriter.cs",
+        "UotanStudio.DD/Writing/MacOS/MacOpticalDiscWriter.cs",
+        "UotanStudio.DD/Writing/Linux/LinuxOpticalDiscWriter.cs",
+        "UotanStudio.DD/OpticalDiscBurner.cs",
+        "UotanStudio/Services/Flash/DiskFlashService.cs",
+        "UotanStudio/ViewModels/Shell/DiskFlashViewModel.cs",
+        "UotanStudio/ViewModels/Shell/DiskFlashDriveItem.cs",
+        "UotanStudio/Locale/Common.resx",
+        "UotanStudio/Locale/Common.zh-CN.resx",
+        "UotanStudio/Locale/LocaleKeySets.cs",
+        "UotanStudio.Tests/DD/OpticalCommandTests.cs",
+        "UotanStudio.Tests/DD/OpticalDiscTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-292fc4bf-f605-41bc-89f9-9e9d0d660f90"
+      ],
+      "createdAt": "2026-11-18T21:54:10.646Z",
+      "updatedAt": "2026-11-18T21:54:10.646Z",
+      "lastAccessedAt": "2026-11-26T13:53:28.102Z",
+      "revision": 1,
+      "contentHash": "395e73c0d7372cbc2e4e887a386b57b5d8884a0b588bd99077ceb899170cd391",
+      "sizeBytes": 7224,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "be6c228e-bc59-4cd0-85c3-4ee7d641942f",
+      "title": "MTK 串口回退：Windows COM 与 macOS IOKit 分支（真机证据与未解缺陷）",
+      "description": "为 MTK 增加串口回退（Windows Ports 类 COMn fail-closed 解析 + macOS IOKit IOSerialBSDClient 遍历），含 opener/会话工厂接入点、真机运行期证据（preloader 绑 wdm_usb 而非 WinUSB）、首次握手成功数据、重复握手失败的未解缺陷与两个竞争假设，以及无 macOS 设备可测的边界。",
+      "status": "active",
+      "filename": "mtk-windows-com-macos-iokit-be6c228e.md",
+      "relativePath": "documents/active/mtk-windows-com-macos-iokit-be6c228e.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Transports/Usb/Backend/Windows/MtkSerialPortFallback.cs",
+        "UotanStudio.Comm/Transports/Usb/Backend/MacOS/MacIoRegistryNative.Serial.cs",
+        "UotanStudio.Comm/Devices/Services/CommDeviceTransportOpener.cs",
+        "UotanStudio.Comm/Devices/Services/DefaultDeviceSessionFactories.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-c9036582-d17a-489a-84c6-cedacbaad365"
+      ],
+      "createdAt": "2026-11-19T03:12:11.291Z",
+      "updatedAt": "2026-11-19T03:12:11.291Z",
+      "lastAccessedAt": "2026-11-26T14:05:34.346Z",
+      "revision": 1,
+      "contentHash": "1774d05fb54141cc283071f7fcc6e3bc72fe77d50cc0519eeb662ec9cfa1a7fe",
+      "sizeBytes": 6039,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "dfd23d02-e99b-4958-8b22-9b95ef42b50e",
+      "title": "MTK 重复握手缺陷根因：串口分支丢失 USB 身份导致误走 strict 握手",
+      "description": "重复握手失败的代码级根因（串口会话未记录 USB 描述符身份 → UsesRelaxedBootHandshake 恒为 false → preloader 走无 0xA0 预热的 strict 路径）、NoteUsbIdentity 修复、路径切换的运行期证据，以及因设备异常回显/掉线而未闭环的真机验证边界。",
+      "status": "active",
+      "filename": "mtk-usb-strict-dfd23d02.md",
+      "relativePath": "documents/active/mtk-usb-strict-dfd23d02.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Protocols/Mtk/MtkSession.cs",
+        "UotanStudio.Comm/Devices/Services/DefaultDeviceSessionFactories.cs",
+        "UotanStudio.Comm/Contracts/UsbEndpointDetails.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-3a343ade-de01-497d-9ae9-37091d9b80ed"
+      ],
+      "createdAt": "2026-11-19T03:19:54.285Z",
+      "updatedAt": "2026-11-19T03:19:54.285Z",
+      "lastAccessedAt": "2026-11-24T10:28:46.971Z",
+      "revision": 1,
+      "contentHash": "6665ba20031f2568c73103cb81f7462ecf4b20fba49107a9736d5f1bd2edbede",
+      "sizeBytes": 4911,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2b62d358-9ad2-4295-887d-23cb88308311",
+      "title": "MTK 重复握手缺陷闭环：已握手识别 / READY 噪声 / 预热回显 + 串口句柄重试（含协议审计）",
+      "description": "重复握手缺陷的真正闭环：三处协议语义（已握手状态识别、READY 横幅有界吸收、裸 0xA0 预热回显消费）与串口独占句柄 4 次有界重试，3/3 轮真机握手成功证据、错误演进链、JUMP_DA 与校验和/XFlash/SLA 审计结论，以及全量构建被并行 DD 改动阻塞的边界说明。",
+      "status": "active",
+      "filename": "mtk-ready-2b62d358.md",
+      "relativePath": "documents/active/mtk-ready-2b62d358.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Protocols/Mtk/MtkSession.cs",
+        "UotanStudio.Comm/Protocols/Mtk/MtkSession.Preloader.cs",
+        "UotanStudio.Comm/Protocols/Mtk/MtkSession.XFlashTransfer.cs",
+        "UotanStudio.Comm/Protocols/Mtk/MtkSession.LegacyTransfer.cs",
+        "UotanStudio.Comm/Transports/Usb/Backend/Windows/MtkSerialPortFallback.cs",
+        "UotanStudio.Comm/Devices/Services/DefaultDeviceSessionFactories.cs",
+        "UotanStudio.Comm/Devices/Services/CommDeviceTransportOpener.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-b3c72e03-a1c3-4788-bc9c-d7ddbc1e739e"
+      ],
+      "createdAt": "2026-11-19T03:56:13.610Z",
+      "updatedAt": "2026-11-19T03:56:13.610Z",
+      "lastAccessedAt": "2026-11-26T14:45:42.976Z",
+      "revision": 1,
+      "contentHash": "085ccf491b206df11c60f2034cc854422d0ff789a09d968932520479c6b215e5",
+      "sizeBytes": 6490,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "4bbd31b9-44d4-4d46-ac09-7c9bd226ad64",
+      "title": "MTK 遗留 MBR 读取与 DA 子码通配对齐（GeekFlashCore 判据 + 真机阻塞边界）",
+      "description": "为 MTK 增加遗留 MBR/EBR 解析（MtkMbrSnapshot、MtkSession.LegacyMbr 的 fail-closed 扩展链遍历），并把 DA 身份匹配的子码 0x0000 通配语义在 SelectEntry 与 ValidateIdentity 两处对齐 GeekFlashCore 判据；含真机错误演进链、COM7 被 poll.cs 占用的排查过程与真机读表未完成的边界。",
+      "status": "active",
+      "filename": "mtk-mbr-da-geekflashcore-4bbd31b9.md",
+      "relativePath": "documents/active/mtk-mbr-da-geekflashcore-4bbd31b9.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Protocols/Mtk/MtkMbrSnapshot.cs",
+        "UotanStudio.Comm/Protocols/Mtk/MtkSession.LegacyMbr.cs",
+        "UotanStudio.Comm/Protocols/Mtk/Profile/MtkLoaderProfile.cs",
+        "UotanStudio.Comm/Protocols/Mtk/MtkBootstrap.cs",
+        "reference/GeekFlashCore/src/GeekFlashCore.Protocol.Mtk/Loaders/MtkDaParser.cs",
+        "reference/GeekFlashCore/src/GeekFlashCore.Protocol.Mtk/MtkProtocol.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-2aacdeda-6a98-4013-9d23-0d345a69e813"
+      ],
+      "createdAt": "2026-11-19T04:12:45.931Z",
+      "updatedAt": "2026-11-19T04:12:45.931Z",
+      "lastAccessedAt": "2026-11-21T21:56:26.552Z",
+      "revision": 1,
+      "contentHash": "93f1912dcb9433607af4f8a57e1dd42247a3491c5b09cddac2c5dc37f1a3ef15",
+      "sizeBytes": 7559,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "a1173c46-a257-429b-8e58-21a61107f61c",
+      "title": "UotanStudio loongarch64 真机 NativeAOT 发布与 GUI 冒烟验证（2026-11-20）",
+      "description": "在 Deepin 23.1 loongarch64 真机（192.168.89.14）本机编译 UotanStudio.Desktop NativeAOT 成功并完成 X11 GUI 冒烟验证：需手动补放 skiasharp.nativeassets.linux 4.157.0 的 linux-loongarch64 原生库，并安装 fonts-inter 解决 glyphTypeface 创建失败；附 CI 打包建议与未验证边界。",
+      "status": "active",
+      "filename": "uotanstudio-loongarch64-nativeaot-gui-2026-11-20-a1173c46.md",
+      "relativePath": "documents/active/uotanstudio-loongarch64-nativeaot-gui-2026-11-20-a1173c46.md",
+      "sourcePaths": [
+        ".github/workflows/loongarch-publish.yml",
+        "UotanStudio.Desktop/UotanStudio.Desktop.csproj",
+        "artifacts-loongarch64-smoke.png"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-bb24129f-ab42-451f-9a1c-d699d4895afb"
+      ],
+      "createdAt": "2026-11-19T18:40:29.514Z",
+      "updatedAt": "2026-11-19T18:40:29.514Z",
+      "lastAccessedAt": "2026-11-28T12:17:32.834Z",
+      "revision": 1,
+      "contentHash": "ca6acb8258b462ef6d5acf5ab5c56d9d4576789c563843dad991d82867d335d6",
+      "sizeBytes": 3699,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "10a6335c-bd40-40c9-ab7f-12ea0a3be688",
+      "title": "MTK 自动握手探测与 MtkConnectionCache 暂存租约设计（preloader/BROM 短握手窗口）",
+      "description": "扫描期自动对 MTK brom/preloader 端点后台握手并暂存租约的设计：MtkConnectionCache 的 park/reclaim/幂等语义、RunMtkAsync 优先消费暂存握手、MtkSession.InitializeAsync 幂等化、只在 Bootloader 阶段暂存的收紧理由与验证数字。",
+      "status": "active",
+      "filename": "mtk-mtkconnectioncache-preloader-brom-10a6335c.md",
+      "relativePath": "documents/active/mtk-mtkconnectioncache-preloader-brom-10a6335c.md",
+      "sourcePaths": [
+        "UotanStudio/Services/Devices/MtkConnectionCache.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Mtk.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Discovery.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Monitor.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Transactions.cs",
+        "UotanStudio.Comm/Protocols/Mtk/MtkSession.cs",
+        "UotanStudio/Workflow/Nodes/CardFlash/MtkDeviceOperationNodeViewModel.cs",
+        "UotanStudio/Workflow/Nodes/CardFlash/MtkNodeSupport.cs",
+        "UotanStudio.Tests/Services/MtkConnectionCacheTests.cs",
+        "UotanStudio.Tests/Protocols/MtkBootHandshakeTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-a1a38ec6-7a4c-4aec-b007-9de4fc3cb2ee"
+      ],
+      "createdAt": "2026-11-19T22:09:07.478Z",
+      "updatedAt": "2026-11-19T22:09:07.478Z",
+      "lastAccessedAt": "2026-11-24T10:24:58.772Z",
+      "revision": 1,
+      "contentHash": "2beecbadc23675e7cb4e9689a2cae4c438a7c4ffaf357a6af36d25fcb3155e55",
+      "sizeBytes": 4925,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3c39f000-ba06-4e14-bbca-573edcec1836",
+      "title": "MTK 3 秒握手窗口：COM 口毫秒级轮询方案与设备非 Ports 类的未决卡点",
+      "description": "为捕获 MTK preloader 的约 3 秒握手窗口新增 COM 口 100ms 轮询（MtkComPortProbe）与接线、扫描路径补 VCOM、串口回退子节点解析澄清；以及用户报告 MT65xx 出现在\"通用串行总线设备\"（Class=USB）导致的未决问题：可能无 COM 口需改走热插拔接口路径直开 USB，配套诊断脚本与验证状态。",
+      "status": "active",
+      "filename": "mtk-3-com-ports-3c39f000.md",
+      "relativePath": "documents/active/mtk-3-com-ports-3c39f000.md",
+      "sourcePaths": [
+        "UotanStudio/Services/Devices/MtkComPortProbe.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Mtk.cs",
+        "UotanStudio.Comm/Transports/Usb/Backend/Windows/MtkSerialPortFallback.cs",
+        "UotanStudio.Comm/Transports/Serial/SerialTransport.cs",
+        "tools/mtk-diagnose.ps1"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-6522e498-0340-4b24-9b90-dcbc7d79bc51"
+      ],
+      "createdAt": "2026-11-19T23:48:22.008Z",
+      "updatedAt": "2026-11-19T23:48:22.008Z",
+      "lastAccessedAt": "2026-11-26T14:57:13.126Z",
+      "revision": 1,
+      "contentHash": "43df7e9114d3f9d809db3117805af944bd7596a153303b8361e768ab7950fc9e",
+      "sizeBytes": 4732,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c3a791bf-76d2-4488-ae3e-654a09039298",
+      "title": "MTK 热插拔失败根因：全量枚举追不上 3 秒窗口，改走 Dbcc_name 最短信号路径",
+      "description": "从应用日志定位的热插拔失效根因链（WM_DEVICECHANGE 后先做 1-2 秒全量枚举，preloader 3 秒窗口内设备已消失，ComputeChanges 返回空、回调整体不触发），以及用 Dbcc_name 接口路径绕过枚举直接握手 MTK 的实现（UsbArrivalBroadcast、DeviceController.UsbArrivalPathObserved、HandshakeMtkArrivalPathAsync、宿主 OnUsbArrivalPath）与该轮验证状态、真机未验证边界和 100ms 轮询兜底方案。",
+      "status": "active",
+      "filename": "mtk-3-dbcc-name-c3a791bf.md",
+      "relativePath": "documents/active/mtk-3-dbcc-name-c3a791bf.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Transports/Usb/Backend/Windows/UsbWindowsHotplugMonitor.cs",
+        "UotanStudio.Comm/Transports/Usb/Core/UsbArrivalBroadcast.cs",
+        "UotanStudio.Comm/Devices/Services/DeviceController.Sessions.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Mtk.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-8c3a935a-5a35-421e-8088-35a9457d9f36"
+      ],
+      "createdAt": "2026-11-20T00:02:37.383Z",
+      "updatedAt": "2026-11-20T00:02:37.383Z",
+      "lastAccessedAt": "2026-11-26T00:21:02.539Z",
+      "revision": 1,
+      "contentHash": "fcadfe1315496ffe70265d737dadc4b69ada717e2cd55fbac8055cf38d87b4a9",
+      "sizeBytes": 6368,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c2c81523-5420-494a-8b9c-d0e04ad2e4d8",
+      "title": "MTK 握手最后一层根因：preloader 是 CDC-ACM 复合设备，命令接口需接受 Class 0x0A",
+      "description": "真机日志证据（接口 #00 0A/00/00 bulk 0x01/0x81、#01 02/02/01 中断 0x83）证明设备为 CDC-ACM 复合形态且无 0xFF 厂商类，导致 MtkCommandInterfacePolicy.Select 返回 NoCommandInterface、MtkModeClassifier 判 Unknown；记录策略与分类器接受 0x0A 的修复、失败日志提级为 Warn、新增 MtkCommandInterfaceShapeTests 回归、产物时间戳对齐教训与真机未验证边界。",
+      "status": "active",
+      "filename": "mtk-preloader-cdc-acm-class-0x0a-c2c81523.md",
+      "relativePath": "documents/active/mtk-preloader-cdc-acm-class-0x0a-c2c81523.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Devices/Protocols/Mtk/Discovery/MtkCommandInterfacePolicy.cs",
+        "UotanStudio.Comm/Devices/Services/DeviceController.Sessions.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Mtk.cs",
+        "UotanStudio.Tests/Protocols/MtkCommandInterfaceShapeTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-bed57502-499d-4752-88d2-c2b53f78047b"
+      ],
+      "createdAt": "2026-11-20T00:15:28.867Z",
+      "updatedAt": "2026-11-20T00:15:28.867Z",
+      "lastAccessedAt": "2026-11-26T14:57:13.126Z",
+      "revision": 1,
+      "contentHash": "9a709aa554dc812be875e93eab2ee1da2556d593e5b36a1d78388fcdcd701a5f",
+      "sizeBytes": 5943,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5a502933-2272-4fc6-8ba3-352c82143520",
+      "title": "MT6582 Legacy BC3 静默根因：EMI v12 载荷与速率协商统一到 SPFT 枚举",
+      "description": "定位并修复 MTK Legacy BC3 交换静默的根因（送入 EMI 版本/载荷错误：应为 MTK_BLOADER_INFO_v12、wire 0x0C、载荷 0x2F0）；并按用户要求把速率协商从 mtkclient 的 4 字节数值改为 SP Flash Tool 的单字节 UART_BAUDRATE 枚举码，含 SerialTransport.SetBaudRate 零调用方缺陷修复、构建/格式/697 测试结果与真机未复验边界。",
+      "status": "active",
+      "filename": "mt6582-legacy-bc3-emi-v12-spft-5a502933.md",
+      "relativePath": "documents/active/mt6582-legacy-bc3-emi-v12-spft-5a502933.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Protocols/Mtk/MtkSession.LegacyDram.cs",
+        "UotanStudio.Comm/Protocols/Mtk/MtkSession.LegacyTransfer.cs",
+        "UotanStudio.Comm/Protocols/Mtk/MtkLegacyBaudRate.cs",
+        "UotanStudio.Comm/Transports/Abstractions/ICommTransportBaudRateControl.cs",
+        "UotanStudio.Comm/Transports/Serial/SerialTransport.cs",
+        "reference/SP_Flash_Tool_v5.2228/BootRom/DOWNLOAD.H",
+        "reference/SP_Flash_Tool_v5.2228/BootRom/flashtool_api.h",
+        "reference/mtkclient-main/mtkclient/Library/DA/legacy/dalegacy_lib.py"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-72695c26-2c3a-4f04-b707-e7ff2f8581bd"
+      ],
+      "createdAt": "2026-11-21T20:08:06.659Z",
+      "updatedAt": "2026-11-21T20:08:06.659Z",
+      "lastAccessedAt": "2026-11-21T20:08:06.659Z",
+      "revision": 1,
+      "contentHash": "4318fe27599d1c9e76eb0685809c94bb5c496c902838679cef1854670cee298c",
+      "sizeBytes": 6482,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2b160d46-2ca3-4ccc-8163-6072ace48fd0",
+      "title": "UotanStudio 驱动包资源重构：coinstaller 去重、USB-UART 驱动移除、仅 Windows 嵌入（2026-11）",
+      "description": "驱动负载从 54/11.84 MiB 降到 41/11.18 MiB 的实施方案：WinUSB coinstaller 共享 bundle 与门控条件、删除 silabs-cp210x/ftdi-cdm、csproj RID 门控、MSBuild -getItem 验证法、测试覆盖与未验证边界。",
+      "status": "active",
+      "filename": "uotanstudio-coinstaller-usb-uart-windows-2026-11-2b160d46.md",
+      "relativePath": "documents/active/uotanstudio-coinstaller-usb-uart-windows-2026-11-2b160d46.md",
+      "sourcePaths": [
+        "UotanStudio.Assets/UotanStudio.Assets.csproj",
+        "UotanStudio.Comm/Transports/Usb/Drivers/DriverPackageAssets.cs",
+        "UotanStudio.Comm/Transports/Usb/Drivers/DriverPackageCatalog.cs",
+        "UotanStudio.Tests/Devices/DriverPackageCoinstallerTests.cs",
+        "UotanStudio.Assets/Assets/manifest.tsv",
+        "tools/compress-embedded-assets.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-5bdd913d-bec6-4ea6-ae5f-663fa5500b91"
+      ],
+      "createdAt": "2026-11-21T21:14:34.728Z",
+      "updatedAt": "2026-11-21T21:14:34.728Z",
+      "lastAccessedAt": "2026-11-29T17:03:57.824Z",
+      "revision": 1,
+      "contentHash": "1bf26b879161b4a290fcb923e4ecc3806090bae1dafc0259557cbb0f279b67cf",
+      "sizeBytes": 5394,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "d850e9e9-62b1-41c4-b910-6e9e6a5f51c4",
+      "title": "UotanStudio 发布体积归因与瘦身实测（NativeAOT win-x64，2026-11）",
+      "description": "发布目录 324.67 MiB 逐层归因（PDB 38.3%、EXE 50%、XML 4.7%）、ILCompiler map 的 EXE 内部组成与程序集来源、brotli 可压缩性，以及剔 PDB/XML 与 IlcGenerateStackTraceData 的实测收益和未验证边界。",
+      "status": "active",
+      "filename": "uotanstudio-nativeaot-win-x64-2026-11-d850e9e9.md",
+      "relativePath": "documents/active/uotanstudio-nativeaot-win-x64-2026-11-d850e9e9.md",
+      "sourcePaths": [
+        "UotanStudio.Desktop/UotanStudio.Desktop.csproj",
+        "UotanStudio.Desktop/AGENTS.md",
+        "AGENTS.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-89d6a3ff-9822-4154-a78d-7206d6bf9e8a"
+      ],
+      "createdAt": "2026-11-21T21:35:00.513Z",
+      "updatedAt": "2026-11-21T21:35:00.513Z",
+      "lastAccessedAt": "2026-11-29T17:03:57.824Z",
+      "revision": 1,
+      "contentHash": "5ffb5940243921b72fc22b14c30639ba4da96dec7ab3844b084ffa84f9b22be5",
+      "sizeBytes": 6597,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "1bc100f3-14af-49fb-ba1c-f3d1fc5afd3c",
+      "title": "UotanStudio LoongHong 烧录包整盘 GPT 镜像合成实现交接",
+      "description": "为龙芯 loonghong_flash_tool.zip 增加识别与整盘 GPT 镜像合成：LoongHongFlashPackage 解析 partition_config.json、EFI FAT32 卷保留与启动文件补入、-u 容量扩展语义、界面与双语本地化接线、真实包端到端验证数字（分区边界与官方日志一致）及未验证边界。",
+      "status": "active",
+      "filename": "uotanstudio-loonghong-gpt-1bc100f3.md",
+      "relativePath": "documents/active/uotanstudio-loonghong-gpt-1bc100f3.md",
+      "sourcePaths": [
+        "UotanStudio/Services/Flash/LoongHongFlashPackage.cs",
+        "UotanStudio/ViewModels/Shell/DiskFlashViewModel.cs",
+        "UotanStudio/Views/Shell/DiskFlashWindow.axaml",
+        "UotanStudio.Tests/Services/LoongHongFlashPackageTests.cs",
+        "UotanStudio.Tests/Services/NativeBinArchiveExtractorTests.cs",
+        "UotanStudio/Locale/LocaleKeySets.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-35c720a0-0afc-4e9a-a910-60867a0eb491"
+      ],
+      "createdAt": "2026-11-21T21:47:19.036Z",
+      "updatedAt": "2026-11-21T21:47:19.036Z",
+      "lastAccessedAt": "2026-11-24T13:47:25.363Z",
+      "revision": 1,
+      "contentHash": "e4ef91ff4ac8d81753f42641904cae6f7a1c64a8cfea504d1270e09cff0cba05",
+      "sizeBytes": 5633,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2ce38cb7-4ad3-45d3-b116-fe75d8440dee",
+      "title": "MTK DA 选择判据与在线自动拉取方案（设计提案）",
+      "description": "MTK DA 只能按硬件身份四元组 + 版本策略唯一匹配的判据清单、子码通配与 fail-closed 边界、仓库现有能力盘点与缺口，以及\"包内提取优先于联网下载\"的四阶段在线拉取编排、安全护栏与待决策开放点。",
+      "status": "active",
+      "filename": "mtk-da-2ce38cb7.md",
+      "relativePath": "documents/active/mtk-da-2ce38cb7.md",
+      "sourcePaths": [
+        "UotanStudio.Firmware/VendorFirmware/MediaTek/MtkDaFile.cs",
+        "UotanStudio.Comm/Protocols/Mtk/Profile/MtkLoaderProfile.cs",
+        "UotanStudio.Comm/Protocols/Mtk/Profile/MtkProfileSelection.cs",
+        "UotanStudio.Comm/Protocols/Mtk/MtkBootstrapOptions.cs",
+        "UotanStudio/Services/Flash/MtkScatterPackage.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-5eaa15c9-f199-400e-996e-745129329026"
+      ],
+      "createdAt": "2026-11-21T21:56:38.472Z",
+      "updatedAt": "2026-11-21T21:56:38.472Z",
+      "lastAccessedAt": "2026-11-26T15:20:01.264Z",
+      "revision": 1,
+      "contentHash": "94b71409a368d84c2e219734a1b3a7395983f657af340e0e0c4bcd2e2331bcde",
+      "sizeBytes": 5377,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "4bc456c4-d30d-43d6-814f-39ce5657c3b0",
+      "title": "全志（Sunxi）卡镜像组装器：材料（.fex 目录 / IMAGEWTY）→ GPT 卡镜像的布局与缺陷证据",
+      "description": "Sunxi 卡镜像组装层（MaterialReader/ImageWriter/Assembler）的设计、厂商 GPT 布局（条目数组 LBA 2048 而非 LBA 2，否则覆写 LBA 16 eGON）、磁盘烧录页与设备烧录两个接入点、7 条测试与 4421 条固件测试的验证结果、未验证边界与批量改文件路径陷阱。",
+      "status": "active",
+      "filename": "sunxi-fex-imagewty-gpt-4bc456c4.md",
+      "relativePath": "documents/active/sunxi-fex-imagewty-gpt-4bc456c4.md",
+      "sourcePaths": [
+        "UotanStudio.Firmware/VendorFirmware/Allwinner/CardImage/SunxiCardAssembler.cs",
+        "UotanStudio.Firmware/VendorFirmware/Allwinner/CardImage/SunxiCardImageWriter.cs",
+        "UotanStudio.Firmware/VendorFirmware/Allwinner/CardImage/SunxiCardMaterialReader.cs",
+        "UotanStudio/Services/Flash/SunxiCardPackage.cs",
+        "UotanStudio/ViewModels/Shell/DiskFlashViewModel.cs",
+        "UotanStudio/ViewModels/Flash/FlashViewModel.Sunxi.cs",
+        "UotanStudio.Tests/Firmware/SunxiCardAssemblerTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-63d76908-8c36-4f5f-8c2c-31180fd1125b"
+      ],
+      "createdAt": "2026-11-21T22:26:28.658Z",
+      "updatedAt": "2026-11-21T22:26:28.658Z",
+      "lastAccessedAt": "2026-11-26T15:20:01.264Z",
+      "revision": 1,
+      "contentHash": "5a084c862374221f466206ffd8dce67d401afbc61f2cc49233d0bae1025bf27e",
+      "sizeBytes": 5530,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "cafb9fb9-ac69-4f20-a411-f59ae0c7e4d8",
+      "title": "ci.yml cross 作业工具链缓存命中导致 SDK tarball 缺失：根因与修复（UotanStudio）",
+      "description": "cross 作业把 nuget-local/.toolchain-ready 当作整个 RUNNER_TEMP/cross 就绪而早退，导致缓存命中时 /work/sdk-x64.tar.gz 等 SDK tarball 从未下载、容器 tar 失败；修复方式（按消费者文件判定 feed 就绪、SDK tarball 独立于缓存、发布前前置检查）、不升缓存 key 的理由、6 个桩场景与 bash -n 验证结果，以及未触发真实 Actions 的边界。",
+      "status": "active",
+      "filename": "ci-yml-cross-sdk-tarball-uotanstudio-cafb9fb9.md",
+      "relativePath": "documents/active/ci-yml-cross-sdk-tarball-uotanstudio-cafb9fb9.md",
+      "sourcePaths": [
+        ".github/workflows/ci.yml"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-1a7e3858-5c50-4f4f-8725-3e90500b9501"
+      ],
+      "createdAt": "2026-11-22T02:00:56.130Z",
+      "updatedAt": "2026-11-22T02:00:56.130Z",
+      "lastAccessedAt": "2026-11-24T14:14:44.063Z",
+      "revision": 1,
+      "contentHash": "15a2cbb4c520352b0b004dc3a9c4328e2bd922445169da793a4b5df26b904626",
+      "sizeBytes": 5616,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "df359003-f4c4-4456-aa92-0fb425b36e31",
+      "title": "Unisoc/ums512 PAC 加密 XML 判读结论与加载器地址方案（2026-11-22）",
+      "description": "iPlay40 T1020S 两份真实 PAC：目录解析成功、ums512_1h10.xml 为厂商 AES 加密且密钥来源未找到的证据；UnisocFlashPlan 遇二进制 XML 时返回分区规划并手动补 FDL 地址的建议（未实施）。",
+      "status": "active",
+      "filename": "unisoc-ums512-pac-xml-2026-11-22-df359003.md",
+      "relativePath": "documents/active/unisoc-ums512-pac-xml-2026-11-22-df359003.md",
+      "sourcePaths": [
+        "reference/Spreadtrum Upgrade Tool/ResearchDownload"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-59a27474-5a33-4c39-b8e3-6196d1f96f53"
+      ],
+      "createdAt": "2026-11-22T03:11:29.903Z",
+      "updatedAt": "2026-11-22T03:11:29.903Z",
+      "lastAccessedAt": "2026-11-26T01:30:57.448Z",
+      "revision": 1,
+      "contentHash": "795006233a008b652132b20909c474a2ddd581c3d85806995f7767381bb97c07",
+      "sizeBytes": 4821,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "49e72eb1-1c77-4270-a44d-d425c943026e",
+      "title": "Unisoc BSL 帧编解码宿主定位：BMPlatform9.dll（IDA 反编译确认，2026-11-22）",
+      "description": "官方 ResearchDownload 工具链中 BSL/HDLC 帧封装与收帧解析位于 BMPlatform9.dll 的证据（sub_10005460 反转义状态机、sub_100055E0 解包/长度/校验）；与现有 UnisocFrames/UnisocFrameParser 逐项对照一致；小端开关未实现；含早期 RVA 误判的教训。",
+      "status": "active",
+      "filename": "unisoc-bsl-bmplatform9-dll-ida-2026-11-22-49e72eb1.md",
+      "relativePath": "documents/active/unisoc-bsl-bmplatform9-dll-ida-2026-11-22-49e72eb1.md",
+      "sourcePaths": [
+        "reference/Spreadtrum Upgrade Tool/ResearchDownload"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-958b0c4c-6a57-448d-9d6b-38a647a2558c"
+      ],
+      "createdAt": "2026-11-22T06:48:14.228Z",
+      "updatedAt": "2026-11-22T06:48:14.228Z",
+      "lastAccessedAt": "2026-11-26T00:35:28.760Z",
+      "revision": 1,
+      "contentHash": "d22a8685890e55b801e2d07bc4227eb127f51a6b5c12488436e14651fd3d0336",
+      "sizeBytes": 5348,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "1740b0a7-5dd0-413c-9559-220cf06bd73b",
+      "title": "官方 ResearchDownload 工具链逐 DLL 排除结论与 CBMPkg 字节序语义（2026-11-22）",
+      "description": "IDA 逐 DLL 排除官方 Spreadtrum 工具链中 BSL 帧编解码宿主的判据表（Config.dll/PortHound9d.dll/ResearchDownload.exe/DLFrame.dll 等）；CBMPkg this+65616 字节序开关与 this+65612 校验开关语义；大端字累加与 BSL 小端字累加的差异；后续抓包/可选开关建议。",
+      "status": "active",
+      "filename": "researchdownload-dll-cbmpkg-2026-11-22-1740b0a7.md",
+      "relativePath": "documents/active/researchdownload-dll-cbmpkg-2026-11-22-1740b0a7.md",
+      "sourcePaths": [
+        "reference/Spreadtrum Upgrade Tool/ResearchDownload"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-9eb9373a-9cf6-4eca-8a30-d56846f8c915"
+      ],
+      "createdAt": "2026-11-22T07:11:57.568Z",
+      "updatedAt": "2026-11-22T07:11:57.568Z",
+      "lastAccessedAt": "2026-11-22T22:01:40.098Z",
+      "revision": 1,
+      "contentHash": "415c0b2ff9c799d2602318a790b9c08627beff452733d9328cf361a9e40eeb05",
+      "sizeBytes": 5898,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "4d16bec4-620d-4ded-ba2a-e57ef8c68671",
+      "title": "Unisoc PAC 烧录计划：官方 DLoader scheme 语义与擦除步骤对齐（2026-11-23）",
+      "description": "官方 ResearchDownload 源码证据：Flag bit0、CheckFlag 默认勾选、Product 名选 scheme；30 分区 + 7 操作步骤的真实 PAC 核对；擦除行实现、三个真实缺陷修复与验证结果。",
+      "status": "active",
+      "filename": "unisoc-pac-dloader-scheme-2026-11-23-4d16bec4.md",
+      "relativePath": "documents/active/unisoc-pac-dloader-scheme-2026-11-23-4d16bec4.md",
+      "sourcePaths": [
+        "reference/SPD_Flash_Tool_Source_Code",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocFlashPlan.cs",
+        "UotanStudio/ViewModels/Flash/FlashViewModel.Unisoc.cs",
+        "VERIFICATION.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-193d7691-cf69-4c5c-b63f-0fcbde36e01f"
+      ],
+      "createdAt": "2026-11-22T22:01:56.544Z",
+      "updatedAt": "2026-11-22T22:01:56.544Z",
+      "lastAccessedAt": "2026-11-26T00:16:04.394Z",
+      "revision": 1,
+      "contentHash": "1fdcfd2a48433e90ac1bb57e70e00f57d168aa6caf04481772cc0258f545d6cf",
+      "sizeBytes": 5510,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c9e4678c-bf2f-4c0c-84a9-4d8e33267068",
+      "title": "Unisoc PAC 烧录网格五列与 scheme 布局元数据解析（2026-11-23）",
+      "description": "紫光 PAC 烧录网格五列的取值来源与真实包实测、官方 MainPage.cpp 对照、ResolveLayout 解析、externalImages 外部文件通道、三个真实缺陷修复与 6490 项无失败验证及未验证边界。",
+      "status": "active",
+      "filename": "unisoc-pac-scheme-2026-11-23-c9e4678c.md",
+      "relativePath": "documents/active/unisoc-pac-scheme-2026-11-23-c9e4678c.md",
+      "sourcePaths": [
+        "UotanStudio.Firmware/VendorFirmware/Pac/SprdPacLoaders.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocFlashPlan.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocFlasher.cs",
+        "UotanStudio/ViewModels/Flash/FlashViewModel.Unisoc.cs",
+        "UotanStudio/ViewModels/Flash/FlashViewModel.Operations.cs",
+        "UotanStudio.Tests/Protocols/UnisocFlashTests.cs",
+        "VERIFICATION.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-290a7754-465e-4232-ae97-cf66f4ed4950"
+      ],
+      "createdAt": "2026-11-22T23:09:33.111Z",
+      "updatedAt": "2026-11-22T23:09:33.111Z",
+      "lastAccessedAt": "2026-11-26T10:31:50.255Z",
+      "revision": 1,
+      "contentHash": "b977c19004c91b8c97795d42029aa58b8368abc36c2828abd6003179e6813641",
+      "sizeBytes": 6062,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "074323e3-8fc8-4828-851a-d8061cb71302",
+      "title": "Unisoc PAC 分区表重建机制与偏移量推导（2026-11-23）",
+      "description": "官方源码证据：PAC 仅含分区名与大小，SPPT 表现场生成并整表下发（BSL_CMD_REPARTITION），GPT 全毁仍可重建；偏移列按声明顺序累加推导的实现、测试与未验证边界。",
+      "status": "active",
+      "filename": "unisoc-pac-2026-11-23-074323e3.md",
+      "relativePath": "documents/active/unisoc-pac-2026-11-23-074323e3.md",
+      "sourcePaths": [
+        "reference/SPD_Flash_Tool_Source_Code",
+        "UotanStudio.Firmware/VendorFirmware/Pac/SprdPacLoaders.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocFlashPlan.cs",
+        "UotanStudio/ViewModels/Flash/FlashViewModel.Unisoc.cs",
+        "VERIFICATION.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-b57f8997-4053-4de7-9be0-ccb13fe85f7e"
+      ],
+      "createdAt": "2026-11-22T23:55:25.757Z",
+      "updatedAt": "2026-11-22T23:55:25.757Z",
+      "lastAccessedAt": "2026-11-26T05:00:15.417Z",
+      "revision": 1,
+      "contentHash": "aca7be6c3a2de4fab11af025d5ac40d7837d058eebc51f84616c4f11ee122d56",
+      "sizeBytes": 6240,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "59bde357-6bc5-4df9-aee7-f0393d7818ed",
+      "title": "UotanStudio 单实例文件转发与冷启动 4.5s→0.4s 实测（2026-11-23）",
+      "description": "文件关联/双击打开的根因与单实例管道转发、冷启动 4.15s 同步 USB 枚举的定位与惰性工厂改法、优化前后实测与 [cold-start] 分解、200ms 目标的下限分析，以及多进程验证与环境坑的边界。",
+      "status": "active",
+      "filename": "uotanstudio-4-5s-0-4s-2026-11-23-59bde357.md",
+      "relativePath": "documents/active/uotanstudio-4-5s-0-4s-2026-11-23-59bde357.md",
+      "sourcePaths": [
+        "UotanStudio/App.axaml.cs",
+        "UotanStudio/Services/Launch/LaunchFileTarget.cs",
+        "UotanStudio/Services/Launch/DesktopInstanceRelay.cs",
+        "UotanStudio/Services/Ui/Launch/LaunchRequestApplier.cs",
+        "UotanStudio/Services/FileAssociationService.cs",
+        "UotanStudio/Composition/ServiceRegistration.cs",
+        "UotanStudio/Composition/DesktopApplicationServices.cs",
+        "UotanStudio.Desktop/Program.cs",
+        "UotanStudio/AGENTS.md",
+        "VERIFICATION.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-1e6a7d0b-c141-4a75-8360-a3c531e3700b"
+      ],
+      "createdAt": "2026-11-23T02:36:47.656Z",
+      "updatedAt": "2026-11-23T02:36:47.656Z",
+      "lastAccessedAt": "2026-11-26T15:21:02.165Z",
+      "revision": 1,
+      "contentHash": "74ff35ae5152bd8c3d775ef3173572ad04009a1e404cec8b30b514b2d2a7f793",
+      "sizeBytes": 8327,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "341d7114-1212-447d-9988-f1f55ea01b4f",
+      "title": "UotanStudio 随包 MiSans 可变字体修复：字重全部渲染为粗体（2026-11-24）",
+      "description": "根因（usWeightClass 330/630 不在 Avalonia 的 50 步长字重网格）、改为单个 MiSansVF 可变字体并按 wght 轴映射、族名别名 MiSans VF→MiSans 的坑、端到端宽度递增验证与未验证边界。",
+      "status": "active",
+      "filename": "uotanstudio-misans-2026-11-24-341d7114.md",
+      "relativePath": "documents/active/uotanstudio-misans-2026-11-24-341d7114.md",
+      "sourcePaths": [
+        "UotanStudio/Fonts/ZstdEmbeddedFontCollection.cs",
+        "UotanStudio/Fonts/BundledFont.cs",
+        "UotanStudio.Assets/AssetNames.cs",
+        "UotanStudio.Assets/Assets/manifest.tsv",
+        "UotanStudio.Tests/Assets/AssetCatalogIntegrityTests.cs",
+        "tools/compress-embedded-assets.cs",
+        "UotanStudio/AGENTS.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-84dbadee-4552-4581-976a-07f2e28bccfa"
+      ],
+      "createdAt": "2026-11-23T21:39:07.042Z",
+      "updatedAt": "2026-11-23T21:39:07.042Z",
+      "lastAccessedAt": "2026-11-23T21:39:07.042Z",
+      "revision": 1,
+      "contentHash": "3d498b98ce6551fdfc71ee5e036e298210260d2d92127bf169d1420aaa7909da",
+      "sizeBytes": 5096,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "d1b170b5-641c-4205-a025-d7bee6bfe168",
+      "title": "设备到达流水线改造方案：统一 3 秒预算编排与多协议握手保活（设计提案，未实现）",
+      "description": "设备扫描后发现流程的详细改造方案：识别/握手保活/信息采集三级预算、统一去重抢占、各协议分派、消除同步阻塞、改动接缝与待用户确认点；仅方案，未改代码，真机 3s 未验证。",
+      "status": "active",
+      "filename": "3-d1b170b5.md",
+      "relativePath": "documents/active/3-d1b170b5.md",
+      "sourcePaths": [
+        "UotanStudio/Services/Devices/DeviceMonitorService.Mtk.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Discovery.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.ControlledSessions.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Edl.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Unisoc.cs",
+        "UotanStudio.Comm/Devices/Protocols/Mtk/Discovery/MtkCommandInterfacePolicy.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-6a310ab8-11fa-4271-a7e7-f2700dd0afb3"
+      ],
+      "createdAt": "2026-11-24T08:55:47.119Z",
+      "updatedAt": "2026-11-24T08:55:47.119Z",
+      "lastAccessedAt": "2026-11-29T13:36:34.964Z",
+      "revision": 1,
+      "contentHash": "f6b7db51163dc75d9be0efdc98c2d225e2ea9ad8da079a18b7cb594ed0274fbb",
+      "sizeBytes": 9038,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "766d13cd-c660-468c-b042-09f5f9daab12",
+      "title": "设备到达流水线实现交付与 MTK 真机探针（3s 预算）",
+      "description": "DeviceArrivalPipeline 已完成实现交接：稳定键去重/抢占、3s 端到端预算与握手工作片、按协议分派、四条到达入口改接、6 个定向单测；含 %TEMP% 下不入测试集的 MTK 真机探针位置与用法、验证结果及真机 3s 未验证边界。",
+      "status": "active",
+      "filename": "mtk-3s-766d13cd.md",
+      "relativePath": "documents/active/mtk-3s-766d13cd.md",
+      "sourcePaths": [
+        "UotanStudio/Services/Devices/DeviceArrivalPipeline.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Arrivals.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Mtk.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Discovery.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Monitor.cs",
+        "UotanStudio.Tests/Devices/DeviceArrivalPipelineTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-1c62dfef-3fe8-4e96-8a4a-fcf0c20f9ef1"
+      ],
+      "createdAt": "2026-11-24T09:19:37.934Z",
+      "updatedAt": "2026-11-24T09:19:37.934Z",
+      "lastAccessedAt": "2026-11-26T14:45:42.976Z",
+      "revision": 1,
+      "contentHash": "e306e3ae627da0a0ba6dcaeb55f6320847aef6260c604987c00e2ae50f1942b5",
+      "sizeBytes": 4675,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b569cb1a-fc05-48e6-9c86-a46fc40e2f87",
+      "title": "Unisoc 审查报告 F01–F29 官方源码核验与 8 项缺陷修复（2026-11-24）",
+      "description": "以官方 SPD Flash Tool 源码逐项核验审查报告：识别误报/第三方基线，修复并验证 8 项确证缺陷（F01/F02/F03/F04/F08/F09/F10/F28），含核验结论、构建与 116 项定向测试、未验证边界。",
+      "status": "active",
+      "filename": "unisoc-f01-f29-8-2026-11-24-b569cb1a.md",
+      "relativePath": "documents/active/unisoc-f01-f29-8-2026-11-24-b569cb1a.md",
+      "sourcePaths": [
+        ".workbuddy/unisoc-official-source-verification.md",
+        "reference/SPD_Flash_Tool_Source_Code",
+        "UotanStudio.Hash/Sums/SprdChecksum16.cs",
+        "UotanStudio.Firmware/VendorFirmware/Pac/PacImage.cs",
+        "UotanStudio.Firmware/VendorFirmware/Pac/SprdPacLoaders.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocFrames.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocStorageSession.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocFlasher.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocDeviceEngine.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-f20a295f-5c39-492d-9271-9c713fc16bd2"
+      ],
+      "createdAt": "2026-11-24T09:36:33.349Z",
+      "updatedAt": "2026-11-24T09:36:33.349Z",
+      "lastAccessedAt": "2026-11-26T01:30:57.448Z",
+      "revision": 1,
+      "contentHash": "f7a05986fc1285b9c6e6853dcc4d9b3915b8796b879945c0013a02a5e8cc6ea2",
+      "sizeBytes": 5854,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "5912e625-6382-462d-a969-d0d3e67c65a6",
+      "title": "紫光（Unisoc）握手失败修复：移植 MTK 串口回退 + CHECK_BAUD 官方语义",
+      "description": "针对 iPlay40 紫光设备握手失败，将 MTK 端点串口回退逻辑移植到紫光，并按官方语义修正 CHECK_BAUD 超时与重试；含根因、改动清单、验证结果与真机未闭环边界。",
+      "status": "active",
+      "filename": "unisoc-mtk-check-baud-5912e625.md",
+      "relativePath": "documents/active/unisoc-mtk-check-baud-5912e625.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Transports/Usb/Backend/Unisoc/UnisocSerial_portFallback.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-16b4cace-432d-4b0b-ad80-a7126fc8edb8"
+      ],
+      "createdAt": "2026-11-24T10:21:40.197Z",
+      "updatedAt": "2026-11-24T10:21:40.197Z",
+      "lastAccessedAt": "2026-11-30T07:45:19.175Z",
+      "revision": 1,
+      "contentHash": "b173acd3abe9e601a6ced4ff4119828c20b50b036b5a44ff42fab307e1abc695",
+      "sizeBytes": 4292,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "26949d9b-99c6-4784-ab3e-7568c9d5d4ff",
+      "title": "MTK 握手身份接入设备详情与端点打开逻辑（VCOM preloader 空描述符场景）",
+      "description": "设备详情展示链路已存在但对厂商 VCOM preloader 失效的根因、_mtkHandshakeIdentities/GetMtkHandshakeInfo 修复、真机身份数值，以及 MTK 端点打开的四信号→3s 流水线→VCOM/USB 直开→缓存复用的架构梳理。",
+      "status": "active",
+      "filename": "mtk-vcom-preloader-26949d9b.md",
+      "relativePath": "documents/active/mtk-vcom-preloader-26949d9b.md",
+      "sourcePaths": [
+        "UotanStudio/Services/Devices/MtkConnectionCache.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Mtk.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Arrivals.cs",
+        "UotanStudio/ViewModels/Devices/DeviceViewModel.Details.cs",
+        "UotanStudio.Comm/Devices/Services/DeviceController.Sessions.cs",
+        "UotanStudio.Comm/Transports/Usb/Backend/Windows/MtkBootPortEnumerator.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-777fd099-b4f7-43ff-949e-e7385db5da43"
+      ],
+      "createdAt": "2026-11-24T10:25:23.907Z",
+      "updatedAt": "2026-11-24T10:25:23.907Z",
+      "lastAccessedAt": "2026-11-26T15:20:01.264Z",
+      "revision": 1,
+      "contentHash": "0a66cd0a0e85ed366f751ac7e7bde007fbfcb4baeca7679086c5f8beb3c0603a",
+      "sizeBytes": 8316,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "3d69dc03-980f-41bf-b9be-cd2ac90cf774",
+      "title": "紫光 iPlay40 端口不稳定：串口优先 + ReadAsync 超时契约根因（2026-11-24）",
+      "description": "承接 unisoc-mtk-check-baud 文档：iPlay40 在 CDC 串口上无应答/掉线的进一步根因（原生接口先开导致重枚举、串口 ReadAsync 超时抛异常违反零字节契约），串口优先与超时返回零修复、稳定退避，以及仍未真机闭环的边界。",
+      "status": "active",
+      "filename": "iplay40-readasync-2026-11-24-3d69dc03.md",
+      "relativePath": "documents/active/iplay40-readasync-2026-11-24-3d69dc03.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Devices/Services/CommDeviceTransportOpener.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocFrames.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocDeviceEngine.cs",
+        "UotanStudio.Comm/Transports/Usb/Backend/Unisoc/UnisocSerialPortFallback.cs",
+        "tools/unisoc-probe/Program.cs",
+        "reference/flash/unisoc/SPD_Flash_Tool_Source_Code/Include/Global.h"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-36565da4-e25f-49ac-9065-724a6c2e10ab"
+      ],
+      "createdAt": "2026-11-24T10:29:11.914Z",
+      "updatedAt": "2026-11-24T10:29:11.914Z",
+      "lastAccessedAt": "2026-11-26T14:45:42.976Z",
+      "revision": 1,
+      "contentHash": "17d313ed66b22de61153a77399a123e9b22d87b2164a53fe3f39fe9f1e1ead02",
+      "sizeBytes": 5541,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "53216341-5c20-4443-8b96-14f2e3d0e672",
+      "title": "紫光握手根因再定位：真机帧证明解析器正确 + 写超时预算修复 + 探针回归诊断",
+      "description": "承接 iplay40-readasync / unisoc-mtk-check-baud 文档：用真机 SPRD3 帧 golden 测试排除解析器，定位写超时(信号灯超时)为根因，分离写/应答预算，并移除探针专用生产 API，仅保留 raw 诊断 + 现有发现路径。含构建/测试验证与真机未闭环边界。",
+      "status": "active",
+      "filename": "document-53216341.md",
+      "relativePath": "documents/active/document-53216341.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocDeviceEngine.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocDeviceSession.cs",
+        "UotanStudio.Tests/Protocols/UnisocProtocolTests.cs",
+        "tools/unisoc-probe/Program.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-37f94512-aa4a-4cc8-9adb-0872a4ff81e4"
+      ],
+      "createdAt": "2026-11-24T10:49:07.809Z",
+      "updatedAt": "2026-11-24T10:49:07.809Z",
+      "lastAccessedAt": "2026-11-26T05:00:15.417Z",
+      "revision": 1,
+      "contentHash": "17fe774c0f8cd10d223b20b959981acca5db279ca9197d1ee00bbf94a8e4b8eb",
+      "sizeBytes": 5596,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "975fd93b-3ece-40f0-92e2-817e48175f5b",
+      "title": "展锐下载口被 MTK 监视器抢占：假成功修复与到达驱动全量备份探针",
+      "description": "根因：MTK COM 口监视器无条件抢占展锐 COM18 导致展锐握手假成功；修复为端口归属过滤与失败上报；新增 --arrival 探针握手进 FDL2 后自动全量备份（含 NV），等待真机重插验证。",
+      "status": "active",
+      "filename": "mtk-975fd93b.md",
+      "relativePath": "documents/active/mtk-975fd93b.md",
+      "sourcePaths": [
+        "UotanStudio/Services/Devices/MtkComPortProbe.cs",
+        "UotanStudio.Comm/Transports/Usb/Backend/Windows/MtkBootPortEnumerator.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Arrivals.cs",
+        "tools/unisoc-probe/Program.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-a6dbe955-aab9-4401-8ac1-d995e5399a38"
+      ],
+      "createdAt": "2026-11-24T11:11:23.635Z",
+      "updatedAt": "2026-11-24T11:11:23.635Z",
+      "lastAccessedAt": "2026-11-26T00:58:36.195Z",
+      "revision": 1,
+      "contentHash": "4b912d2b94eaafff395bd160ccd1d51fa76d5c97559186b6c04bb49d7b6f40d7",
+      "sizeBytes": 3914,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2592f6ad-9a43-4d1b-b32c-3c292d8d23c8",
+      "title": "FastBootPortEnumerator 非 Windows 回退：跨平台 USB 清单派生快速端口",
+      "description": "为 Linux/macOS 补充快速到达端口回退：复用 EnumerateDevices + UsbProtocolClassifier + 平台串口节点解析，不新增 P/Invoke；含降级矩阵、协议感知握手接线、验证结果与真机未验证边界。",
+      "status": "active",
+      "filename": "fastbootportenumerator-windows-usb-2592f6ad.md",
+      "relativePath": "documents/active/fastbootportenumerator-windows-usb-2592f6ad.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Transports/Usb/Backend/Windows/FastBootPortEnumerator.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Arrivals.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-d543f811-b1f4-4ea4-bec8-4de49f97a2be"
+      ],
+      "createdAt": "2026-11-24T11:33:51.382Z",
+      "updatedAt": "2026-11-24T11:33:51.382Z",
+      "lastAccessedAt": "2026-11-26T00:21:02.539Z",
+      "revision": 1,
+      "contentHash": "6ec98f032adbb05f284ea2e038222591c8a9a232e8ca86a6f128e2368a8a61a4",
+      "sizeBytes": 5070,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "58ae70b2-0aab-47e0-8bc5-234c29bd07bf",
+      "title": "Fastboot 刷写占用重试与 sparse 分片流式上传修复（日志根因分析 2026-11-24）",
+      "description": "两份日志根因：启动详情读取持有 USB 租约导致秒级 Endpoint busy；/tmp tmpfs 配额被一次性切出的 super 分片撑爆。修复为 AcquireWithBusyRetry + ResparseImageStreaming 逐片写/传/删 + 精确字节规划；AVB boot 禁重打包属预期。含改动文件、验证数字与未验证边界。",
+      "status": "active",
+      "filename": "fastboot-sparse-2026-11-24-58ae70b2.md",
+      "relativePath": "documents/active/fastboot-sparse-2026-11-24-58ae70b2.md",
+      "sourcePaths": [
+        "UotanStudio/Services/Devices/DeviceMonitorService.ControlledSessions.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Transactions.cs",
+        "UotanStudio.Firmware/BlockImage/Sparse/SparseImageConverter.cs",
+        "UotanStudio/Services/Flash/FlashService.cs",
+        "UotanStudio.Tests/Firmware/SparseRoundTripTests.cs",
+        "UotanStudio.Firmware/BlockImage/Sparse/IO/ChunkHelper.cs",
+        "UotanStudio.Firmware/BlockImage/Sparse/SparseFormat.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-d6442cde-b8fc-4c03-98a0-2ad2934c8b01"
+      ],
+      "createdAt": "2026-11-24T11:34:39.581Z",
+      "updatedAt": "2026-11-24T11:34:39.581Z",
+      "lastAccessedAt": "2026-11-24T13:56:39.383Z",
+      "revision": 1,
+      "contentHash": "d34b2fdb0cd278c29d4c768f6ac25454e2dec431581dc85993ed802c82dde171",
+      "sizeBytes": 6692,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "7e020e9e-5014-470a-a6fb-29059665c6a9",
+      "title": "展锐到达路径握手时序修复：紧凑会话预算适配约 2 秒下载口窗口",
+      "description": "根因：默认 CHECK_BAUD 预算 10x1000ms 加串口重试远超设备约 2 秒窗口；修复：新增 options-aware 工厂方法，仅快速到达路径传入紧凑 UnisocSessionOptions，公共接口不变；含常量、改动清单、构建与定向测试结果、真机未验证边界。",
+      "status": "active",
+      "filename": "2-7e020e9e.md",
+      "relativePath": "documents/active/2-7e020e9e.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Devices/Services/DeviceController.Sessions.cs",
+        "UotanStudio.Comm/Devices/Services/Sessions/DefaultDeviceSessionFactories.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocSession.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocConstants.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-85c92d2d-c3df-4491-9522-2608bef48434"
+      ],
+      "createdAt": "2026-11-24T11:42:06.456Z",
+      "updatedAt": "2026-11-24T11:42:06.456Z",
+      "lastAccessedAt": "2026-11-26T00:35:28.760Z",
+      "revision": 1,
+      "contentHash": "312116669982eab69ac5226da13b8d54b50d5518134057dd0f903584adc33bcd",
+      "sizeBytes": 5297,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c0205fb9-fffd-4b3d-bac0-50ae63bceeea",
+      "title": "SpacemiT 分片与 super_empty 物理刷写零临时文件流式改造（2026-11-24）",
+      "description": "SpacemiT FlashResparseChunks 与 FlashSuperEmptyService.ApplyBootloader 改为纯内存稀疏模型流式推送，取消 %TEMP% 分片/整镜像落盘；含 BuildModel、SparseContainerReadStream 公开 Length、字节等价回归测试与验证数字。",
+      "status": "active",
+      "filename": "spacemit-super-empty-2026-11-24-c0205fb9.md",
+      "relativePath": "documents/active/spacemit-super-empty-2026-11-24-c0205fb9.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Protocols/SpacemiT/SpacemiTFlasher.cs",
+        "UotanStudio/Services/Flash/FlashSuperEmptyService.cs",
+        "UotanStudio/Services/Flash/FlashSuperEmptySparse.cs",
+        "UotanStudio.Firmware/BlockImage/Sparse/IO/SparseContainerReadStream.cs",
+        "UotanStudio.Firmware/BlockImage/Sparse/SparseImageConverter.cs",
+        "UotanStudio.Tests/Services/FlashSuperEmptySparseTests.cs",
+        "UotanStudio.Tests/Firmware/LpFormatHandlerTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-fe047596-74f4-45de-9982-e0a5d5711103"
+      ],
+      "createdAt": "2026-11-24T13:57:20.507Z",
+      "updatedAt": "2026-11-24T13:57:20.507Z",
+      "lastAccessedAt": "2026-11-26T14:05:34.346Z",
+      "revision": 1,
+      "contentHash": "b84ebd6bdf3d60cf204843972014815cb65631ac40aae935e207d5caf51965d1",
+      "sizeBytes": 5542,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "c5536ec9-7f7e-481c-9ca0-5dcfeffff436",
+      "title": "Dock 工具窗重新停靠变文档窗：根因（Tool 也实现 IDocument）、修复与回归守门（UotanStudio）",
+      "description": "Dock.Avalonia 12.2.0 中 Tool 同时实现 ITool/IDocument，导致 WorkspaceDockFactory.UseDocumentDock 对工具恒判为文档；修复为 ITool/IToolDock 优先判定，附模型级探针证据、回归测试、构建锁文件与 FINALNEWLINE 格式坑、未验证边界。",
+      "status": "active",
+      "filename": "dock-tool-idocument-uotanstudio-c5536ec9.md",
+      "relativePath": "documents/active/dock-tool-idocument-uotanstudio-c5536ec9.md",
+      "sourcePaths": [
+        "UotanStudio/Views/Workspace/WorkspaceDockFactory.cs",
+        "UotanStudio.Tests/Services/WorkspaceDockSplitPolicyTests.cs",
+        "UotanStudio/AGENTS.md",
+        ".editorconfig"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-8afadf7d-1d4d-482f-95ea-3673d8732d62"
+      ],
+      "createdAt": "2026-11-24T14:15:01.686Z",
+      "updatedAt": "2026-11-24T14:15:01.686Z",
+      "lastAccessedAt": "2026-11-30T07:45:19.175Z",
+      "revision": 1,
+      "contentHash": "26f0be161860c06af6433ef219a7e21c26bdad01105119ce7e3c98074f8ffb26",
+      "sizeBytes": 5159,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "d39182fb-c7f8-4c01-a474-f6a90b48927b",
+      "title": "浮动空窗口残留的上游解法：IsCollapsable 与 Dock 自动回收（UotanStudio）",
+      "description": "UotanStudio/Dock.Avalonia 12.2.0 中整面板拖回后残留空白浮动窗口的根因（宿主把面板锁成 IsCollapsable=false，挡住了上游 CollapseDock 回收）与解法：恢复上游默认可折叠、删除全部手动清理（净 −266 行），含探针证据、笔记者与未验证边界。",
+      "status": "active",
+      "filename": "iscollapsable-dock-uotanstudio-d39182fb.md",
+      "relativePath": "documents/active/iscollapsable-dock-uotanstudio-d39182fb.md",
+      "sourcePaths": [
+        "UotanStudio/Views/Workspace/WorkspaceDockFactory.cs",
+        "UotanStudio/Views/Nodes/NodeDockFactory.cs",
+        "UotanStudio/Services/Workspace/WorkspacePanelService.cs",
+        "UotanStudio.Tests/Services/WorkspaceDockWindowLifetimeTests.cs",
+        "UotanStudio/AGENTS.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-b0c8711c-aa65-4084-983f-c4217adb8008"
+      ],
+      "createdAt": "2026-11-25T00:24:15.836Z",
+      "updatedAt": "2026-11-25T00:24:15.836Z",
+      "lastAccessedAt": "2026-11-25T03:13:12.343Z",
+      "revision": 1,
+      "contentHash": "733d9b6fc32332e7ea42e37f6040a71d1a6eb8b17c0a1abf4930d9ecf11275a3",
+      "sizeBytes": 6067,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "42bfc02b-549e-4571-b59e-1fa78a49a511",
+      "title": "新建子项目：厂商容器与压缩包的解析与勾选提取（2026-11）",
+      "description": "新建子项目窗口解析厂商容器（PAC 等）与 tar/tar.gz/tgz 归档：ContainerKind.Vendor 经 FormatDetector 分派处理器枚举条目、ContainerEntryFormatProbe 有界探测成员真实类型、按 UnpackOptions.SelectedEntries 勾选提取，含宿主显示、本地化、验证数字、未做 GUI 目视验证的边界与三个提交的分组依据。",
+      "status": "active",
+      "filename": "2026-11-42bfc02b.md",
+      "relativePath": "documents/active/2026-11-42bfc02b.md",
+      "sourcePaths": [
+        "UotanStudio.Firmware/Application/Containers/ContainerStructure.cs",
+        "UotanStudio.Firmware/Application/Containers/ContainerStructureAnalyzer.cs",
+        "UotanStudio.Firmware/Application/Containers/ContainerEntryExtractor.cs",
+        "UotanStudio.Firmware/Application/Containers/ContainerEntryFormatProbe.cs",
+        "UotanStudio.Firmware/Archive/CpioFormatHandler.cs",
+        "UotanStudio.Firmware/Archive/CpioFormatHandler.Compressed.cs",
+        "UotanStudio.Firmware/VendorFirmware/Pac/PacFormatHandler.cs",
+        "UotanStudio/Views/Shell/NewProjectWindow.axaml.cs",
+        "UotanStudio.Tests/Firmware/ContainerStructureAnalyzerTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-389c800d-7e9f-4a66-b51a-d18399a716cd"
+      ],
+      "createdAt": "2026-11-25T02:37:51.523Z",
+      "updatedAt": "2026-11-25T02:37:51.523Z",
+      "lastAccessedAt": "2026-11-28T12:17:32.834Z",
+      "revision": 1,
+      "contentHash": "b646cfdd15794a56eb66e5cd24ef47a797597368af73328dc053c5ee4d55d91b",
+      "sizeBytes": 5582,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "dd2a4d53-26a7-441f-a5cd-33a091294600",
+      "title": "空文档区被 Dock 折叠：中间留白消失、底部工具组撑满（UotanStudio）",
+      "description": "Dock.Avalonia 12.2.0 比例布局把 IsCollapsable 且 IsEmpty 的文档区折叠，导致中央留白消失、底部工具组撑满并写入坏会话比例；修复为初始文档区 IsCollapsable=false + LeavesRoomForSiblings 丢弃退化比例，含回归测试与和既有 IsCollapsable 文档的分层关系。",
+      "status": "active",
+      "filename": "dock-uotanstudio-dd2a4d53.md",
+      "relativePath": "documents/active/dock-uotanstudio-dd2a4d53.md",
+      "sourcePaths": [
+        "UotanStudio/Views/Workspace/WorkspaceDockFactory.cs",
+        "UotanStudio/Services/Ui/Workspace/WorkspaceAutoSaveService.cs",
+        "UotanStudio.Tests/Services/WorkspaceDockEmptyDocumentPaneTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-1702690b-8ada-4914-af3d-00f10d2afc4f"
+      ],
+      "createdAt": "2026-11-25T03:13:28.965Z",
+      "updatedAt": "2026-11-25T03:13:28.965Z",
+      "lastAccessedAt": "2026-11-25T03:13:28.965Z",
+      "revision": 1,
+      "contentHash": "db25abcbd1572e5c4bbe878aef207f9e0b893394820ddb7144f020e9eb23a82c",
+      "sizeBytes": 3837,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "9ea494fd-28bb-486e-9f93-0716ffb91bf2",
+      "title": "UsbDeviceSession 方向门闩 Dispose 掩盖真实传输错误：根因、横查与回归测试（2026-11-26）",
+      "description": "UsbDeviceSession.Dispose 释放 SemaphoreSlim 门闩导致并发 I/O 抛 ObjectDisposedException 掩盖真实设备错误；含四处 Dispose 横查结论、四个回归用例与验证边界。",
+      "status": "active",
+      "filename": "usbdevicesession-dispose-2026-11-26-9ea494fd.md",
+      "relativePath": "documents/active/usbdevicesession-dispose-2026-11-26-9ea494fd.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Transports/Usb/Core/UsbDeviceSession.cs",
+        "UotanStudio.Tests/Usb/UsbDeviceSessionDisposalTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-bb224d0c-d2cf-4692-a9d0-943179adc2b1"
+      ],
+      "createdAt": "2026-11-25T22:45:30.246Z",
+      "updatedAt": "2026-11-25T22:45:30.246Z",
+      "lastAccessedAt": "2026-11-25T22:49:47.277Z",
+      "revision": 1,
+      "contentHash": "d1bbc033f30cf1e8f21446773b6e22b94029aa624e04ea772507aba321f9eb55",
+      "sizeBytes": 5644,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "10e808ab-b913-482d-8b23-547c2fe64178",
+      "title": "设备租约与会话串行机制优化建议（UotanStudio）",
+      "description": "一次只读架构核查的结论与优先级优化清单：独占租约而非全局命令队列、忙等与同步-over-异步、命令池定位、会话池锁与打开单飞。",
+      "status": "active",
+      "filename": "uotanstudio-10e808ab.md",
+      "relativePath": "documents/active/uotanstudio-10e808ab.md",
+      "sourcePaths": [
+        "UotanStudio/Services/Devices/DeviceMonitorService.ControlledSessions.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Ohscrcpy.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.SharedAdb.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Transactions.cs",
+        "UotanStudio/Services/Devices/HdcDirectConnection.cs",
+        "UotanStudio.Comm/Devices/Services/DeviceController.cs",
+        "UotanStudio.Comm/Devices/Services/DeviceCommandDispatcher.cs",
+        "UotanStudio.Comm/Devices/Services/CommDeviceTransportOpener.cs",
+        "UotanStudio.Comm/Devices/Contracts/DeviceLease.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-9f1aa80e-a1d3-4655-b8ec-320f24f7fc82"
+      ],
+      "createdAt": "2026-11-25T22:49:59.858Z",
+      "updatedAt": "2026-11-25T22:49:59.858Z",
+      "lastAccessedAt": "2026-11-25T22:49:59.858Z",
+      "revision": 1,
+      "contentHash": "0abbfcf1848619e4848dbef2a0ce40938d049e0d658aa3a6d7dce4234171f369",
+      "sizeBytes": 5941,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "1a07de29-fdfd-4bb5-885a-5b1202cf1042",
+      "title": "USB 发现机制与 Linux udev netlink bind 失败根因（SockaddrNetlink 字段顺序写反）",
+      "description": "评估\"启动全量枚举 + 后续事件增量\"结论的适用边界（仅原生热插拔层成立，主机扫描仍去抖全量、Linux 实际回退 2 秒全量轮询），并用日志与 Alpine C 复现确定 udev bind 失败根因：SockaddrNetlink 的 nl_pid/nl_groups 顺序写反导致显式占用 pid=1、errno 98 EADDRINUSE 且不订阅任何 uevent 组。含修复方向与验证证据。",
+      "status": "active",
+      "filename": "usb-linux-udev-netlink-bind-sockaddrnetlink-1a07de29.md",
+      "relativePath": "documents/active/usb-linux-udev-netlink-bind-sockaddrnetlink-1a07de29.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Transports/Usb/Backend/Linux/UdevHotplugMonitor.cs",
+        "UotanStudio.Comm/Transports/Usb/Core/UsbIncrementalEnumerator.cs",
+        "UotanStudio.Comm/Transports/Usb/Core/UsbEnumerationSnapshot.cs",
+        "UotanStudio.Comm/Transports/Usb/Core/UsbCommunicationLayer.cs",
+        "UotanStudio.Comm/Transports/Usb/Core/UsbDeviceMonitor.cs",
+        "UotanStudio.Comm/Devices/Services/DeviceController.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-e5b24eec-63cc-4dba-a91e-9054f3a0f4aa"
+      ],
+      "createdAt": "2026-11-25T23:25:33.730Z",
+      "updatedAt": "2026-11-25T23:25:33.730Z",
+      "lastAccessedAt": "2026-11-25T23:49:33.841Z",
+      "revision": 1,
+      "contentHash": "61dc03cc8c88303c4206ec285367ccbb7d1fe44dde5c296979b87eb9a264f6fd",
+      "sizeBytes": 6220,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "2b32205f-e07e-499d-b714-0a661d9a49d2",
+      "title": "SockaddrNetlink 字段顺序修复实现交接（udev netlink bind errno 98）",
+      "description": "承接调查文档 1a07de29：实际修复 SockaddrNetlink 的 Pid/Groups 顺序以匹配内核 sockaddr_nl ABI，FromGroups 设 Pid=0 自动分配端口，新增 2 条 ABI 布局回归测试；全量构建、定向测试、format 校验均通过，Windows 环境未做 Linux 真机端到端验证。",
+      "status": "active",
+      "filename": "sockaddrnetlink-udev-netlink-bind-errno-98-2b32205f.md",
+      "relativePath": "documents/active/sockaddrnetlink-udev-netlink-bind-errno-98-2b32205f.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Transports/Usb/Backend/Linux/UdevHotplugMonitor.cs",
+        "UotanStudio.Tests/Devices/LinuxUsbfsUrbAbiTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-7cb1e16a-cbf9-4807-a321-f04a1b6df7ed"
+      ],
+      "createdAt": "2026-11-25T23:32:27.909Z",
+      "updatedAt": "2026-11-25T23:32:27.909Z",
+      "lastAccessedAt": "2026-11-25T23:49:33.841Z",
+      "revision": 1,
+      "contentHash": "732bcaefdbe81c28367010350c1506a7c864950d11eb29996cdab7fa57db06e7",
+      "sizeBytes": 3591,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "777b7891-a9d6-431a-ad5a-c37f1da3e3c0",
+      "title": "udev 热插拔监听 Linux 真机端到端验证（errno 98 修复确认）",
+      "description": "在原报错主机 192.168.31.225（aarch64 Linux 6.18.44）上部署修复程序集，确认 UdevHotplugMonitor netlink bind 成功、真实 uevent 收到 22 条并全部解析为 specific hint；补齐文档 2b32205f/1a07de29 标记为未验证的 Linux 真机边界。另记录 HDC 直连 usbfs 权限/握手未完成的边界。",
+      "status": "active",
+      "filename": "udev-linux-errno-98-777b7891.md",
+      "relativePath": "documents/active/udev-linux-errno-98-777b7891.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Transports/Usb/Backend/Linux/UdevHotplugMonitor.cs",
+        "UotanStudio.Tests/Devices/LinuxUsbfsUrbAbiTests.cs",
+        "UotanStudio.Comm/Protocols/Hdc/HdcSession.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-b1a7b847-ba27-41d8-9dcb-94a06ebff537"
+      ],
+      "createdAt": "2026-11-25T23:49:42.574Z",
+      "updatedAt": "2026-11-25T23:49:42.574Z",
+      "lastAccessedAt": "2026-11-29T17:03:57.824Z",
+      "revision": 1,
+      "contentHash": "9425b1fc7377dbc87f8caa78b64e6b4e298ac7e03d4f946c543410e1aff374ba",
+      "sizeBytes": 4383,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fa3e0269-b8f9-43de-be46-4e4e3ce13544",
+      "title": "unisoc-probe 2 秒 U2S 窗口握手：残留节点陷阱、到达路径 resolver bug 与直开 COM 口生产接缝",
+      "description": "展锐 U2S 端口仅出现约 2 秒时探针无法握手的三处根因（残留注册表节点、到达路径把 COM 口名当 USB 路径解析、500ms 超时），以及 watch/pac-check 模式、直开 COM 口公开接缝、50ms 轮询与 PAC 离线验证结果；真机握手仍待重插验证。",
+      "status": "active",
+      "filename": "unisoc-probe-2-u2s-resolver-bug-com-fa3e0269.md",
+      "relativePath": "documents/active/unisoc-probe-2-u2s-resolver-bug-com-fa3e0269.md",
+      "sourcePaths": [
+        "tools/unisoc-probe/Program.cs",
+        "UotanStudio.Comm/Devices/Services/DeviceController.Sessions.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-e4442108-faf9-4863-a2a5-f918adb1f507"
+      ],
+      "createdAt": "2026-11-26T00:21:26.906Z",
+      "updatedAt": "2026-11-26T00:21:26.906Z",
+      "lastAccessedAt": "2026-11-26T00:58:36.195Z",
+      "revision": 1,
+      "contentHash": "3aaab99c89dd600fda5c744c3beca66765ca5828fb01c7350851c57a42705561",
+      "sizeBytes": 4980,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "65898945-67fb-4ec6-827e-411304686e7a",
+      "title": "展锐快速到达路径：串口打开即预发 0x7E 探测并由引擎消费应答（CheckBaudAlreadySent）",
+      "description": "BootROM CHECK_BAUD 一次性语义驱动的快速到达修复：COM 口打开瞬间发送 0x7E、引擎新增 CheckBaudAlreadySent 选项消费应答避免二次探测；含新增回归测试、29/29 与 741 测试结果、源码路径与真机重插待验证边界。",
+      "status": "active",
+      "filename": "0x7e-checkbaudalreadysent-65898945.md",
+      "relativePath": "documents/active/0x7e-checkbaudalreadysent-65898945.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Devices/Services/DeviceController.Sessions.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocSession.cs",
+        "tools/unisoc-probe/Program.cs",
+        "UotanStudio.Tests/Protocols/UnisocProtocolTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-8a76c917-813a-4da0-ac46-f9162d158027"
+      ],
+      "createdAt": "2026-11-26T00:35:38.134Z",
+      "updatedAt": "2026-11-26T00:35:38.134Z",
+      "lastAccessedAt": "2026-11-26T00:35:38.134Z",
+      "revision": 1,
+      "contentHash": "537d5f876ba726b58e2ac491fe3b7e63586d7ac4c68a04f4d0d942101ca3e3d0",
+      "sizeBytes": 4644,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f7ba115c-5954-4efc-9129-28fe5db4fa1f",
+      "title": "unisoc-probe 真机 FDL2 验证：输出目录 bug、跨进程 attach 失败与单进程 watch --backup 最终流程",
+      "description": "承接 fa3e0269 的真机后续：握手/FDL1/FDL2 实机成功；watch --backup 漏建输出目录已修下沉到 BackupWithLeaseAsync；跨进程 attach 实测超时故备份须单进程同会话完成；末次 pwsh-601d2c39 仍等待重插、备份结果待回读。",
+      "status": "active",
+      "filename": "unisoc-probe-fdl2-bug-attach-watch-backup-f7ba115c.md",
+      "relativePath": "documents/active/unisoc-probe-fdl2-bug-attach-watch-backup-f7ba115c.md",
+      "sourcePaths": [
+        "tools/unisoc-probe/Program.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocSession.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocDeviceEngine.cs",
+        "UotanStudio.Comm/Devices/Services/DeviceController.Sessions.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-0eecf7d5-89ea-407d-a561-7bd93c94f40f"
+      ],
+      "createdAt": "2026-11-26T00:58:49.949Z",
+      "updatedAt": "2026-11-26T00:58:49.949Z",
+      "lastAccessedAt": "2026-11-28T12:17:32.834Z",
+      "revision": 1,
+      "contentHash": "b048d52d9cedb5a5a07f68d73eead33ce3f29091f9ac07d49025d7bd403cc6ac",
+      "sizeBytes": 4943,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f2636fdc-a194-4a82-9e0e-e1a6bf12843b",
+      "title": "unisoc-probe FDL2 备份三处真机修复：DisableTranscode / 边写边哈希 / 32 位分块读",
+      "description": "承接 f7ba115c 的单进程 watch --backup 线程；从真机 manifest 暴露并修复 malformed frame、file in use、super 4.1GB 超 32 位三处问题，构建与测试通过，最终备份待回读。",
+      "status": "active",
+      "filename": "unisoc-probe-fdl2-disabletranscode-32-f2636fdc.md",
+      "relativePath": "documents/active/unisoc-probe-fdl2-disabletranscode-32-f2636fdc.md",
+      "sourcePaths": [
+        "tools/unisoc-probe/Program.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocDeviceEngine.cs",
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocStorageSession.cs",
+        "UotanStudio.Tests/Protocols/UnisocProtocolTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-07893912-363c-45e1-9e65-c98c57e8eb9e"
+      ],
+      "createdAt": "2026-11-26T01:31:16.162Z",
+      "updatedAt": "2026-11-26T01:31:16.162Z",
+      "lastAccessedAt": "2026-11-26T08:03:57.035Z",
+      "revision": 1,
+      "contentHash": "5c855aa131e0c958222c220b4cc2edb28310788a7388de63b886c55ce838bbd3",
+      "sizeBytes": 4177,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "8fd10019-cf3a-4a23-95ff-2292853e5cb6",
+      "title": "unisoc-probe 两段式提速顺序修正与 --exclude userdata 定点补备 super",
+      "description": "承接 f2636fdc：FDL1 CHANGE_BAUD 必须在版本探测与 CONNECT 之后；新增 --exclude 只补备剩余 super、跳过 userdata/NV/已完成分区；测试 30/30，最终备份仍待回读。",
+      "status": "active",
+      "filename": "unisoc-probe-exclude-userdata-super-8fd10019.md",
+      "relativePath": "documents/active/unisoc-probe-exclude-userdata-super-8fd10019.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocDeviceEngine.cs",
+        "UotanStudio.Tests/Protocols/UnisocProtocolTests.cs",
+        "tools/unisoc-probe/Program.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-e2c9ff22-94b2-467f-a4a6-ad2090e70f95"
+      ],
+      "createdAt": "2026-11-26T05:00:25.481Z",
+      "updatedAt": "2026-11-26T05:00:25.481Z",
+      "lastAccessedAt": "2026-11-26T08:03:57.035Z",
+      "revision": 1,
+      "contentHash": "97f15812bfb0c5115dde554cd07f8e75a5b4d2712b16c3c8e2c226c21b2e9e25",
+      "sizeBytes": 4924,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "aae35e99-0202-4492-bde9-55574f372b04",
+      "title": "unisoc-probe super 慢速根因诊断：串口非瓶颈、ACK 往返延迟，提速日志 + 32KiB 分块 + 断点续传",
+      "description": "承接 8fd10019：实测 super 仅 ~233KB/s，判定瓶颈是 4096 字节 READ_MIDST+ACK 往返而非 921600 波特率；新增 CHANGE_BAUD 日志、storageBlockSize=32768、临时文件断点续传；新探针 pwsh-b3bb4f2d 等待回读验证。",
+      "status": "active",
+      "filename": "unisoc-probe-super-ack-32kib-aae35e99.md",
+      "relativePath": "documents/active/unisoc-probe-super-ack-32kib-aae35e99.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Protocols/Unisoc/UnisocDeviceEngine.cs",
+        "UotanStudio.Comm/Devices/Services/DeviceController.Sessions.cs",
+        "tools/unisoc-probe/Program.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-0b0c153b-d19a-4ebe-ab21-fc117df4c80e"
+      ],
+      "createdAt": "2026-11-26T05:59:50.609Z",
+      "updatedAt": "2026-11-26T05:59:50.609Z",
+      "lastAccessedAt": "2026-11-26T08:03:57.035Z",
+      "revision": 1,
+      "contentHash": "41f952603331e0bcc5e9b180cac28c444670446843f1b755a503cbcdf2cd9d6b",
+      "sizeBytes": 6342,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ac452cac-7cc9-4286-96b2-60f6b5e08008",
+      "title": "UotanStudio 代码编辑器语法高亮补全（Tint 语法接线与自建 tmLanguage）",
+      "description": "Tint/TextMate 语法接线完成记录：启用内置语法、新增 dts/toml/asm-x86 三份自建语法及许可、生成器类名与命名空间事实、30 语言/49 扩展名/34 语法与 AOT 实测结果、.m/.mm 与 Kotlin 近似着色等剩余边界。",
+      "status": "active",
+      "filename": "uotanstudio-tint-tmlanguage-ac452cac.md",
+      "relativePath": "documents/active/uotanstudio-tint-tmlanguage-ac452cac.md",
+      "sourcePaths": [
+        "UotanStudio/UiAbstractions/SyntaxLanguageRegistry.cs",
+        "UotanStudio/Views/Controls/CodeEditor.cs",
+        "UotanStudio/Views/Controls/TintSyntaxColorizer.cs",
+        "UotanStudio/Views/Controls/Syntaxes/dts.tmLanguage.json",
+        "UotanStudio/Views/Controls/Syntaxes/toml.tmLanguage.json",
+        "UotanStudio/Views/Controls/Syntaxes/asm-x86.tmLanguage.json",
+        "UotanStudio/Views/Controls/Syntaxes/THIRD-PARTY-NOTICES.md",
+        "UotanStudio/UotanStudio.csproj",
+        "Directory.Packages.props"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-160cb80d-c8db-4538-b337-a29bf331cd35"
+      ],
+      "createdAt": "2026-11-26T10:30:32.954Z",
+      "updatedAt": "2026-11-26T10:30:32.954Z",
+      "lastAccessedAt": "2026-11-26T10:30:32.954Z",
+      "revision": 1,
+      "contentHash": "cbe9c9b33c84f3dadf14ede75477043278a094db0324d2a482f253076051aa46",
+      "sizeBytes": 5597,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "cefb53bb-d3f3-4969-a968-670d5e806d2b",
+      "title": "紫光展锐识别与读取门控修复：VID 0x1782 厂商错标、状态显示、FDL2 门控",
+      "description": "修复紫光设备被标为 MediaTek、状态列显示协议名，以及 InfoRead/PartitionTableRead 未按 FDL2 门控的问题；含根因、改动位置、测试与人工确认边界。",
+      "status": "active",
+      "filename": "vid-0x1782-fdl2-cefb53bb.md",
+      "relativePath": "documents/active/vid-0x1782-fdl2-cefb53bb.md",
+      "sourcePaths": [
+        "UotanStudio/Models/UsbVendorTable.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Discovery.cs",
+        "UotanStudio/Services/Devices/DeviceMonitorService.Unisoc.cs",
+        "UotanStudio/ViewModels/Devices/DeviceInfo.cs",
+        "UotanStudio/ViewModels/Devices/DeviceViewModel.Details.cs",
+        "UotanStudio/ViewModels/Flash/FlashControlGate.cs",
+        "UotanStudio/ViewModels/Flash/FlashViewModel.Unisoc.cs",
+        "UotanStudio.Tests/Devices/FlashControlGateUnisocTests.cs",
+        "UotanStudio.Tests/Devices/UnisocDiscoveryTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-1597ef43-f5c1-4302-b56e-d7b9a8ba1b2a"
+      ],
+      "createdAt": "2026-11-26T10:32:28.755Z",
+      "updatedAt": "2026-11-26T10:32:28.755Z",
+      "lastAccessedAt": "2026-11-26T10:32:28.755Z",
+      "revision": 1,
+      "contentHash": "7a262c0d3a77e69122fc3b649990609804424ad197721f69372c319f6b5e54b7",
+      "sizeBytes": 5286,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "12785db6-b815-41e6-b98d-e5c337ce7e52",
+      "title": "AGENTS.md 验证命令与测试类漂移修复（b795e0ca 之后）",
+      "description": "测试套件精简提交后 23 份文档中 20 条失效测试引用的核验方法与逐条修正映射，以及 Services 并行 flake、AirPlay SocketException 两个不可用作门禁的测试族的实测证据。",
+      "status": "active",
+      "filename": "agents-md-b795e0ca-12785db6.md",
+      "relativePath": "documents/active/agents-md-b795e0ca-12785db6.md",
+      "sourcePaths": [
+        "README.md",
+        "README-EN.md",
+        "UotanStudio/AGENTS.md",
+        "UotanStudio.Tests/AGENTS.md",
+        "UotanStudio.Comm/AGENTS.md",
+        "UotanStudio.Mcp/AGENTS.md",
+        "UotanStudio.Media/AGENTS.md",
+        "UotanStudio.Mirroring/AGENTS.md",
+        "UotanStudio.Pipeline/AGENTS.md",
+        "UotanStudio.RegexInfer/AGENTS.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-5cc51098-d934-4a94-b86a-0da1542f9b31"
+      ],
+      "createdAt": "2026-11-26T13:54:31.923Z",
+      "updatedAt": "2026-11-26T13:54:31.923Z",
+      "lastAccessedAt": "2026-11-26T13:54:31.923Z",
+      "revision": 1,
+      "contentHash": "9a21542f378d357aad6ec4362a1142264645ea3e4a34f3d53cce7a93a330e190",
+      "sizeBytes": 5988,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f0233a48-2cad-49a3-8809-f065d4ffb441",
+      "title": "UotanStudio 全量验证归零：不稳定测试根因与 MTK LK 测试镜像契约（2026-11-26）",
+      "description": "四类不稳定测试的真实根因（AirPlay 端口落在 Windows 保留段 7045–7144、WorkspacePanelService 静态污染与 ResetForTests 模式、缺失的 Workspace state 集合定义、MTK LK 测试镜像构造器与扩展头/FlagBlockTarget 约定不一致）、Hash 门面违规修复、格式门禁细节与可复用判据，附 6781/6781 全绿等实测数字与未验证边界。",
+      "status": "active",
+      "filename": "uotanstudio-mtk-lk-2026-11-26-f0233a48.md",
+      "relativePath": "documents/active/uotanstudio-mtk-lk-2026-11-26-f0233a48.md",
+      "sourcePaths": [
+        "UotanStudio/Services/Workspace/WorkspacePanelService.cs",
+        "UotanStudio.Firmware/VendorFirmware/MediaTek/Lk/LkImageReader.cs",
+        "UotanStudio.Firmware/VendorFirmware/MediaTek/Lk/LkPatchService.cs",
+        "UotanStudio.Tests/TestInfrastructure/WorkspaceStateCollection.cs",
+        "UotanStudio.Tests/TestInfrastructure/WorkspacePanelStateCollection.cs",
+        "UotanStudio.Tests/Mirroring/AirPlayLoopbackCollection.cs",
+        "UotanStudio.Tests/Services/WorkspaceRestoreFocusTests.cs",
+        "UotanStudio.Tests/Firmware/ContainerStructureAnalyzerTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-2396837e-9e1f-4afa-a78d-0f377940f610"
+      ],
+      "createdAt": "2026-11-26T14:46:54.187Z",
+      "updatedAt": "2026-11-26T14:46:54.187Z",
+      "lastAccessedAt": "2026-11-29T06:22:36.158Z",
+      "revision": 1,
+      "contentHash": "30d3cdf9d907a9614a80f96f285441f3d2cc787501c2d7e1b196d32d2ac2458f",
+      "sizeBytes": 6547,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "ad3b99ef-bb60-4f19-85a1-c5c3c38d7c9f",
+      "title": "UotanStudio 文件关联格式专属图标替换实现（2026-11）",
+      "description": "按扩展名区分的系统/应用内图标替换：9 张 PNG→ICO 资产、FileAssociationService 映射、ExplorerIconCatalog/AppIcon 视图加载、可空解析器的回退取舍，以及定向测试与未验证边界。",
+      "status": "active",
+      "filename": "uotanstudio-2026-11-ad3b99ef.md",
+      "relativePath": "documents/active/uotanstudio-2026-11-ad3b99ef.md",
+      "sourcePaths": [
+        "UotanStudio/Services/FileAssociationService.cs",
+        "UotanStudio/ViewModels/Workspace/ExplorerIconCatalog.cs",
+        "UotanStudio/Views/Controls/AppIcon.cs",
+        "UotanStudio.Tests/Services/FileAssociationServiceTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-2767edee-05f1-48e2-9734-087346a4f85a"
+      ],
+      "createdAt": "2026-11-26T15:21:16.423Z",
+      "updatedAt": "2026-11-26T15:21:16.423Z",
+      "lastAccessedAt": "2026-11-28T15:23:18.655Z",
+      "revision": 1,
+      "contentHash": "2e718c0d95e645aedb161d383ed905f6d1c8b5387334885b4cf3c5843d4faf74",
+      "sizeBytes": 4012,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "52264c5a-1d2a-4a35-94d4-b7ee36875b41",
+      "title": "MTK LK 条目链 alignment 推进与 Avalonia ItemsControl 子元素叠放",
+      "description": "真实 lk.img 条目链按头部 alignment 对齐推进的根因与规则、合成测试镜像须复刻对齐布局、Avalonia ItemsControl 直接子元素叠放的正确 ItemTemplate 模式、未验证主题资源的排查方式，以及并行会话打断全量构建时的分项目验证流程。",
+      "status": "active",
+      "filename": "mtk-lk-alignment-avalonia-itemscontrol-52264c5a.md",
+      "relativePath": "documents/active/mtk-lk-alignment-avalonia-itemscontrol-52264c5a.md",
+      "sourcePaths": [
+        "UotanStudio.Firmware/VendorFirmware/MediaTek/Lk/LkImageReader.cs",
+        "UotanStudio.Tests/Firmware/MtkTestImageBuilder.cs",
+        "UotanStudio.Tests/Firmware/MtkLkPreloaderTests.cs",
+        "UotanStudio/Views/Editors/MtkPreloaderView.axaml",
+        "UotanStudio/ViewModels/Editors/MtkPreloaderViewModel.cs",
+        "UotanStudio/Views/Editors/LkImageView.axaml",
+        "UotanStudio/Views/Editors/ElfInfoView.axaml"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-49cf586b-9f3d-4bb5-b2fa-74f18ce10da1"
+      ],
+      "createdAt": "2026-11-26T15:21:43.769Z",
+      "updatedAt": "2026-11-26T15:21:43.769Z",
+      "lastAccessedAt": "2026-11-26T15:38:48.428Z",
+      "revision": 1,
+      "contentHash": "5be7ea4e32bd1a433077d5720adc21c2466d64d65ecf332f6cbb6300f99d772b",
+      "sizeBytes": 5563,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "cb30998d-8c7a-49e5-92dd-f1cf6aabf21f",
+      "title": "硬件加速下拉框：可靠 SIMD 实现枚举与即时生效（UotanStudio）",
+      "description": "设置页硬件加速第 4 轮：为何用 SimdCapabilities.SupportedIsas 而非 SimdOps.IsIsaUsable 过滤后端、自动项与 SimdIsa.None 持久化、ProcessIsaCeiling 即时切换、重启提示的删除范围，以及构建/测试/NativeAOT 39 条基线警告与未验证边界。",
+      "status": "active",
+      "filename": "simd-uotanstudio-cb30998d.md",
+      "relativePath": "documents/active/simd-uotanstudio-cb30998d.md",
+      "sourcePaths": [
+        "UotanStudio/Services/HardwareAcceleration/HardwareAccelerationService.cs",
+        "UotanStudio/ViewModels/Shell/SettingsViewModel.Toolbox.cs",
+        "UotanStudio/Views/Shell/SettingsView.axaml",
+        "UotanStudio/Locale/LocaleKeySets.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-126c74f6-54e3-4f6e-bf68-bb74aaf3a39b"
+      ],
+      "createdAt": "2026-11-27T05:10:52.037Z",
+      "updatedAt": "2026-11-27T05:10:52.037Z",
+      "lastAccessedAt": "2026-11-29T15:53:56.562Z",
+      "revision": 1,
+      "contentHash": "8796ebf5a8f5df59c0b686ad3e6c710d4f2694b594726032dd1a23c7471f58da",
+      "sizeBytes": 5437,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "51661ebf-5726-4a90-8090-cfe069640436",
+      "title": "HTC RUU 固件格式读取与解压兼容实现（UotanStudio，2026-11）",
+      "description": "RUU ZIP 家族（普通/0x100 签名前缀/Htc@egi$ 加密/LaR@eZip 多段）的检测、元数据、AES-128-CBC 密钥搜索解密与有界解包；处理器注册、.ruu 文件关联到 img 图标、三份 GPL 参考仓 vendored、实测验证数字与三处未验证边界。",
+      "status": "active",
+      "filename": "htc-ruu-uotanstudio-2026-11-51661ebf.md",
+      "relativePath": "documents/active/htc-ruu-uotanstudio-2026-11-51661ebf.md",
+      "sourcePaths": [
+        "UotanStudio.Firmware/VendorFirmware/Htc/Ruu/RuuFormatHandler.cs",
+        "UotanStudio.Firmware/VendorFirmware/Htc/Ruu/RuuFormat.cs",
+        "UotanStudio.Firmware/Application/Formats/FirmwareFormatRegistry.cs",
+        "UotanStudio.Tests/Firmware/RuuFormatHandlerTests.cs",
+        "UotanStudio/Services/FileAssociationService.cs",
+        "UotanStudio.Tests/Services/FileAssociationServiceTests.cs",
+        "README.md",
+        "README-EN.md",
+        "reference/README.md",
+        "reference/_local-backup/pull-ruu.ps1"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-a5acc80d-a180-40fd-be68-b85e4a031352"
+      ],
+      "createdAt": "2026-11-27T09:23:26.169Z",
+      "updatedAt": "2026-11-27T09:23:26.169Z",
+      "lastAccessedAt": "2026-11-27T09:23:26.169Z",
+      "revision": 1,
+      "contentHash": "cd5c227dac4ab8a7eb170a186b7544df9180cbb7e8e9f3e5632db8d2bcadd8f0",
+      "sizeBytes": 5029,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b0eeb198-86a8-45fa-8c54-0ddf73d7a390",
+      "title": "Tegra RCM/APX 握手调查：帧格式、CMAC 签名与设备侧写入超时（macOS，2026-11-27）",
+      "description": "NVIDIA Tegra 4 / APX (0955:7835) RCM35 握手调查：端点、RCM35 帧结构、官方 CMAC 签名流程、各传输后端一致写 0/超时的诊断与待重进干净 APX 的下一步。",
+      "status": "active",
+      "filename": "tegra-rcm-apx-cmac-macos-2026-11-27-b0eeb198.md",
+      "relativePath": "documents/active/tegra-rcm-apx-cmac-macos-2026-11-27-b0eeb198.md",
+      "sourcePaths": [
+        "UotanStudio.Comm",
+        "UotanStudio.Comm/Protocols/Tegra",
+        "tools/tegrarcm/rcm.c",
+        "tools/tegrarcm/rcm.h",
+        "tools/tegrarcm/main.c"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-2faad8c5-e8dc-470b-9a85-49c9e5a65fd2"
+      ],
+      "createdAt": "2026-11-27T13:28:32.985Z",
+      "updatedAt": "2026-11-27T13:28:32.985Z",
+      "lastAccessedAt": "2026-11-30T06:55:35.907Z",
+      "revision": 1,
+      "contentHash": "a55b38134ba7afff7913ead6d3fc59163bd4c14fc4655a6667e480e9d9cfa676",
+      "sizeBytes": 6093,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f78eea9d-3071-4ee0-8ae7-f88227ddff7f",
+      "title": "单槽设备 A-only 槽位标签：bootslots/ab_update 判定与验证边界（UotanStudio）",
+      "description": "「当前槽位」字段的 A-only 判定：鸿蒙 ohos.boot.bootslots=1、Android ro.build.ab_update 显式 false、ParseSlot 识别 aonly 标记，含设计理由、本地化键、测试结果、无 A-only 真机可对照的未验证边界与三次提交拆分。",
+      "status": "active",
+      "filename": "a-only-bootslots-ab-update-uotanstudio-f78eea9d.md",
+      "relativePath": "documents/active/a-only-bootslots-ab-update-uotanstudio-f78eea9d.md",
+      "sourcePaths": [
+        "UotanStudio/Services/Devices/DevicePropertyReader.cs",
+        "UotanStudio.Tests/Devices/DevicePropertyReaderTests.cs",
+        "UotanStudio/Locale/Device.resx",
+        "UotanStudio/Locale/Device.zh-CN.resx",
+        "UotanStudio/Locale/LocaleKeySets.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-920e6146-b6de-453c-8c7f-47560b01f148"
+      ],
+      "createdAt": "2026-11-29T03:12:49.841Z",
+      "updatedAt": "2026-11-29T03:12:49.841Z",
+      "lastAccessedAt": "2026-11-29T03:12:49.841Z",
+      "revision": 1,
+      "contentHash": "eb7630b39224c7bbee40562cee314e53202ba48d9487c9f74462101622f0d7ee",
+      "sizeBytes": 4478,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "74d6ae20-3ccb-4e01-9f84-c681c70fc030",
+      "title": "Sony FTF 无法识别：u8 魔数字面量多转义与守卫测试盲区",
+      "description": "UotanStudio 中 .ftf 被当作损坏档案的根因链（u8 魔数字面量写成双反斜杠导致 CanHandle 恒 false、APK 抢占、CPIO 探测抛错）、修复、守卫测试加固与实测验证；含全量构建受阻的边界说明。",
+      "status": "active",
+      "filename": "sony-ftf-u8-74d6ae20.md",
+      "relativePath": "documents/active/sony-ftf-u8-74d6ae20.md",
+      "sourcePaths": [
+        "UotanStudio.Firmware/VendorFirmware/SonyFtf/SonyFtfFormatHandler.cs",
+        "UotanStudio.Tests/Firmware/Architecture/U8LiteralByteSemanticsTests.cs",
+        "UotanStudio/Services/FileManagement/ImageBrowserSession.Loading.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-a45b83e8-1353-42de-8d6f-d5fed10d0198"
+      ],
+      "createdAt": "2026-11-29T06:23:46.356Z",
+      "updatedAt": "2026-11-29T06:23:46.356Z",
+      "lastAccessedAt": "2026-11-29T07:58:38.184Z",
+      "revision": 1,
+      "contentHash": "de7491376997692b5e82fecfbc4f84eb2990c41d39c2cb28fa7b61aa918025a6",
+      "sizeBytes": 4539,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "4298a071-8549-42b9-8ca8-be7e74e948d3",
+      "title": "ZIP 固件容器（Sony FTF）路由到固件信息视图：规则顺序、范围收窄与门禁",
+      "description": "UotanStudio 中 .ftf 等 ZIP 固件容器双击后仍进文件管理器的修复：DocumentOpenRegistry 规则插入顺序与排除条件、IsZipFirmwareContainer 的扩展名路径、放宽到全部固件扩展名破坏 TAR 用例的教训、实测样本与全量门禁结果。",
+      "status": "active",
+      "filename": "zip-sony-ftf-4298a071.md",
+      "relativePath": "documents/active/zip-sony-ftf-4298a071.md",
+      "sourcePaths": [
+        "UotanStudio/Services/Ui/Workspace/Documents/DocumentOpenRegistry.cs",
+        "UotanStudio/Services/Workspace/Documents/DocumentFormatPolicy.cs",
+        "UotanStudio.Tests/Services/DocumentOpenRoutingTests.cs",
+        "UotanStudio.Firmware/VendorFirmware/SonyFtf/SonyFtfFormatHandler.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-8202c949-501b-4261-a6e4-e934049592ec"
+      ],
+      "createdAt": "2026-11-29T08:00:50.829Z",
+      "updatedAt": "2026-11-29T08:00:50.829Z",
+      "lastAccessedAt": "2026-11-29T08:00:50.829Z",
+      "revision": 1,
+      "contentHash": "a2402f12d2d75da8b295260185fdac0b7759c0b20aebadc9d86fdcbdbb408373",
+      "sizeBytes": 5063,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "862f0a5f-51f5-4d90-9920-fae360f2bb99",
+      "title": "UotanStudio 节点流应用计划实施交接：五批次节点语义、桥接节点、模板与向导（已实现并验证）",
+      "description": "五批次节点流改造的交付清单与设计口径（风险分级、错误分支、7 个模板）、验证数字，以及全量 format 失败与 NativeAOT 裁剪告警的归因边界；代码已实现。",
+      "status": "active",
+      "filename": "uotanstudio-862f0a5f.md",
+      "relativePath": "documents/active/uotanstudio-862f0a5f.md",
+      "sourcePaths": [
+        "UotanStudio/Workflow/Registry/NodeFactoryRegistrar.cs",
+        "UotanStudio/Workflow/Registry/NodeCatalogSeed.cs",
+        "UotanStudio/Workflow/Execution/NodeExecutionEngine.cs",
+        "UotanStudio/Workflow/Nodes/CardBase/NodeFlowRole.cs",
+        "UotanStudio/Workflow/Nodes/CardFlow/RetryNodeViewModel.cs",
+        "UotanStudio/Workflow/Nodes/CardData/RecordCollectNodeViewModel.cs",
+        "UotanStudio/Workflow/Nodes/CardData/DirectoryListNodeViewModel.cs",
+        "UotanStudio/Workflow/Nodes/CardFlash/DeviceMatchNodeViewModel.cs",
+        "UotanStudio/Workflow/Templates/WorkflowTemplates.cs",
+        "UotanStudio/Workflow/Templates/WorkflowTemplateCatalog.cs",
+        "UotanStudio/ViewModels/Nodes/NodeEditorViewModel.Toolbox.cs",
+        "UotanStudio/ViewModels/Nodes/NodeEditorViewModel.Templates.cs",
+        "UotanStudio/Views/Nodes/NodeEditorView.axaml",
+        "UotanStudio/Locale/Node.resx",
+        "UotanStudio/Locale/Node.zh-CN.resx",
+        "UotanStudio/Locale/LocaleKeySets.cs",
+        "UotanStudio.Tests/Workflow/NodeMetadataTests.cs",
+        "UotanStudio.Tests/Workflow/WorkflowTemplateCatalogTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-e0de587f-6580-4586-82fb-de7a834f13bc"
+      ],
+      "createdAt": "2026-11-29T13:37:05.811Z",
+      "updatedAt": "2026-11-29T13:37:05.811Z",
+      "lastAccessedAt": "2026-11-29T14:53:42.091Z",
+      "revision": 1,
+      "contentHash": "a39a6b26f9e80aa8c1d0e4083e676606e2c940cb2ae838ccd0d15bcd2d012777",
+      "sizeBytes": 6229,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "72d79d48-cb3c-4b1e-b2a5-25b605a81808",
+      "title": "UotanStudio 自动化流术语统一、本地重命名、设备修改门禁与设备节点合并（实现交接）",
+      "description": "术语改为「自动化流」的范围与不变量、本地显示名只持久化到本地 state、AllowDeviceModification 按 MutatesDevice 门禁工具箱、设备节点合并与 NodeTypeAlias 迁移别名及数据丢失边界；验证数字与共享 format/NativeAOT 归因引用 862f0a5f。",
+      "status": "active",
+      "filename": "uotanstudio-72d79d48.md",
+      "relativePath": "documents/active/uotanstudio-72d79d48.md",
+      "sourcePaths": [
+        "UotanStudio/Services/SettingsPersistenceService.cs",
+        "UotanStudio/Services/VisualPlugins/VisualPluginManager.cs",
+        "UotanStudio/ViewModels/Nodes/NodeEditorViewModel.Toolbox.cs",
+        "UotanStudio/Views/Shell/VisualPluginManagerWindow.axaml",
+        "UotanStudio/ViewModels/Shell/VisualPluginManagerViewModel.Flows.cs",
+        "UotanStudio/Views/Nodes/NodeEditorView.axaml",
+        "UotanStudio/Services/Projects/NodeTypeAlias.cs",
+        "UotanStudio/Locale/LocaleKeySets.cs",
+        "UotanStudio.Tests/Workflow/NodeConsolidationTests.cs",
+        "UotanStudio.Tests/Workflow/NodeMetadataTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-4e5dbaac-b5e9-4769-a726-8a2392a1c10a"
+      ],
+      "createdAt": "2026-11-29T14:54:18.481Z",
+      "updatedAt": "2026-11-29T14:54:18.481Z",
+      "lastAccessedAt": "2026-11-29T14:54:18.481Z",
+      "revision": 1,
+      "contentHash": "1f8968fde397992b503abc9c511f909bf67e7734ed0945d4b0065789991f9ae4",
+      "sizeBytes": 5669,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e585ad7e-a681-4e0a-aead-6847a7c1fbc4",
+      "title": "UotanStudio.Hash 显式 x86 SIMD intrinsic 内核：SSE2/SSE4.1/SSE4.2/AVX2 分派与检测",
+      "description": "新增四条显式 x86 intrinsic 内核、分派顺序与 pmovzxbd/vpmovzxbd 扩宽；Sse41/Sse42 枚举值追加兼容持久化设置；检测基于运行时 IsSupported 而非 lscpu；禁用 intrinsic 验证回退；构建/测试/NativeAOT 证据与未验证边界。",
+      "status": "active",
+      "filename": "uotanstudio-hash-x86-simd-intrinsic-sse2-sse4-1--e585ad7e.md",
+      "relativePath": "documents/active/uotanstudio-hash-x86-simd-intrinsic-sse2-sse4-1--e585ad7e.md",
+      "sourcePaths": [
+        "UotanStudio.Hash/Simd/SimdOps.cs",
+        "UotanStudio.Hash/Simd/SimdIsa.cs",
+        "UotanStudio.Hash/Simd/SimdCapabilities.cs",
+        "UotanStudio.Tests/Firmware/SimdOpsEquivalenceTests.cs",
+        "UotanStudio/Services/HardwareAcceleration/HardwareAccelerationService.cs",
+        "UotanStudio/Locale/LocaleKeySets.cs",
+        "UotanStudio/Locale/Settings.resx",
+        "UotanStudio/Locale/Settings.zh-CN.resx",
+        "UotanStudio.Hash/README.md",
+        "UotanStudio.Hash/AGENTS.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-d298bc7c-9ff2-4a19-b7f3-54b7d9126e73"
+      ],
+      "createdAt": "2026-11-29T15:54:29.201Z",
+      "updatedAt": "2026-11-29T15:54:29.201Z",
+      "lastAccessedAt": "2026-11-29T15:54:29.201Z",
+      "revision": 1,
+      "contentHash": "98290c0cce62d525e5891597f6151cbc5b925caa154e6520cb08b8fb9bde3132",
+      "sizeBytes": 5207,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "6ea7f6ed-f051-485e-993d-1f49edd2eb25",
+      "title": "Linux udev 规则单卡安装/移除与工具箱平台可见性（2026-11）",
+      "description": "用设置页工具箱的单一 51-uotan.rules 卡片替代 USB 树按设备 udev 配置；非 Windows 隐藏厂商驱动/coinstaller 行，Linux 生成唯一 udev 规则行。含设计理由、改动文件、验证证据与未验证边界。",
+      "status": "active",
+      "filename": "linux-udev-2026-11-6ea7f6ed.md",
+      "relativePath": "documents/active/linux-udev-2026-11-6ea7f6ed.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Transports/Usb/Backend/Linux/51-uotan.rules",
+        "UotanStudio.Comm/Transports/Usb/Backend/Linux/LinuxUdevDeviceAccess.cs",
+        "UotanStudio/Services/Toolbox/ToolboxContentService.cs",
+        "UotanStudio/ViewModels/Shell/UsbTreeViewModel.cs",
+        "UotanStudio.Tests/Devices/LinuxUdevRuleTests.cs",
+        "UotanStudio.Tests/Services/ToolboxPlatformVisibilityTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-6714a8a4-4b6c-4fd4-b26f-81f90a868d53"
+      ],
+      "createdAt": "2026-11-29T17:05:35.895Z",
+      "updatedAt": "2026-11-29T17:05:35.895Z",
+      "lastAccessedAt": "2026-11-29T17:05:35.895Z",
+      "revision": 1,
+      "contentHash": "5e77f295638ab27dcb928c004d614ae1702f47e8ef58df1a672a44ae61cbfacf",
+      "sizeBytes": 6019,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "8b00d55c-2f0e-489e-8ec9-c6b368e8861f",
+      "title": "Linux 直连 ADB 误绑 PTP 接口（accepted 0 of 24 bytes）根因与修复 + cix-linux 远端验证环境（2026-11-30）",
+      "description": "LinuxUsbFinder 首选非 ADB 接口 + 会话工厂不校验接口 + 握手重试复位已释放传输导致 ADB 直连失败；含修复、真机验证证据与 cix-linux /opt/uotan 源码同步注意事项。",
+      "status": "active",
+      "filename": "linux-adb-ptp-accepted-0-of-24-bytes-cix-linux-2-8b00d55c.md",
+      "relativePath": "documents/active/linux-adb-ptp-accepted-0-of-24-bytes-cix-linux-2-8b00d55c.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Transports/Usb/Backend/Linux/LinuxUsbFinder.cs",
+        "UotanStudio.Comm/Devices/Services/Sessions/DefaultDeviceSessionFactories.cs",
+        "UotanStudio.Comm/Protocols/Adb/AdbConnection.cs",
+        "UotanStudio.Tests/Workflow"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-2b358435-6610-49a6-8939-33dd5e882f7c"
+      ],
+      "createdAt": "2026-11-29T17:34:55.043Z",
+      "updatedAt": "2026-11-29T17:34:55.043Z",
+      "lastAccessedAt": "2026-11-29T17:34:55.043Z",
+      "revision": 1,
+      "contentHash": "9c17b5d6769cc0b4863f270308aac224d99a9e1776fb6192c4e3e71a4a56c63c",
+      "sizeBytes": 5102,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "feb52510-a7d3-463b-8785-0bbf10fae11b",
+      "title": "LibUsb UsbContext 终结器崩溃调查与修复（macOS 热插拔，2026-11-30）",
+      "description": "LibUsbDotNet 3.0.224 UsbContext 终结器虚调用 Dispose(false) 在构造失败后半构造对象上抛 NRE，逃出终结器线程导致 abort；根因证据、FinalizerSafeUsbContext 修复与验证边界。",
+      "status": "active",
+      "filename": "libusb-usbcontext-macos-2026-11-30-feb52510.md",
+      "relativePath": "documents/active/libusb-usbcontext-macos-2026-11-30-feb52510.md",
+      "sourcePaths": [
+        "UotanStudio.Comm/Transports/Usb/Backend/LibUsb/LibUsbContextFactory.cs",
+        "UotanStudio.Tests/Usb/LibUsbContextFinalizerTests.cs"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-e33e9d09-f494-43cc-bfe0-b0523846a9bc"
+      ],
+      "createdAt": "2026-11-30T06:56:05.423Z",
+      "updatedAt": "2026-11-30T06:56:05.423Z",
+      "lastAccessedAt": "2026-11-30T07:00:30.083Z",
+      "revision": 1,
+      "contentHash": "86cc3c069aac211ad3352f72e7a5effb4c625d1f72f9e9ac5b594cf569321828",
+      "sizeBytes": 4280,
       "memoryBodyIds": []
     }
   ]

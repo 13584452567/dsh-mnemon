@@ -110,42 +110,27 @@
       }
     },
     {
-      "content": "UotanStudio EROFS builder audit (2026-10-16): systematic audit of the rest of the ErofsBuilder for the same defect classes as the encoder-fidelity and shrink-gate bugs. Two fixes in UotanStudio.Firmware/FileSystem/Erofs/Builder/ErofsBuilder.Compression.cs: (1) the compression-shrink gate (plans.Sum(compressedBlocks) >= totalClusters -> return null) must be skipped when node.SourceInode is { SourceCompressed: true }, else a preserved-rebuild inode drops to flat blocks and VerifyPreservedStorageStrategies throws; (2) WriteExtentIndexes used an incremental physical cursor for ALL record sizes, but upstream lib/zmap.c and the managed parser treat recSz>=8 extent records as per-extent ABSOLUTE pstart_lo|pstart_hi<<32 and only chain for recSz<=4; pcluster frame reuse can hand back a non-contiguous block, so recSz>=8 records must write plan.BlockAddress*blockSize directly (chained flag = recordSize <= 4). New tests: ErofsExtentIntraFileDedupeTests.cs (file-level + repeated-frame reuse, reads extent physicals and asserts the reused absolute address) and ErofsZtailpackingTests.cs (inline tail placement verified: writer reserves tailSize inside GetInodeRecordSize so MetaOffset+recordSize-outLen == the parser's CompressedIndexEnd, matching upstream nextpackoff). Verified clean: PARTIAL_REF absence is self-consistent (planner never starts a pcluster mid-lcluster), dense planner has no whole-file gate, compression config records / BIG_PCLUSTER_1|2 / HEAD2 / extent fmt bits all match upstream compress.c, metabox body and chunk indexes store absolute addresses. Caveat: this workspace has a parallel session editing Compress/F2fs/Cpio/RegexInfer mid-build, which repeatedly deletes bin outputs and can silently revert in-flight edits in shared files; verification used a private copy of the test host under D:\\GkiErofsRun\\audit to escape lock contention.",
+      "content": "UotanStudio MTK 真机验证规则（用户明确要求）：每次代码修复完成后，必须重新构建并启动 tools/mtk-probe 探针做真机测试，不能只跑单元测试就收工。顺序固定为「先启动探针，再接设备」——Preloader 串口窗口只有约 3 秒。不要固定 --port：串口号每次可能不同（曾出现 COM7/COM10/COM11/COM12/COM13/COM15/COM19），探针按轮询自动挑选可打开端口。",
       "target": "memory",
-      "importance": "normal",
-      "created_at": "2026-10-16T09:38:47.233Z",
-      "updated_at": "2026-10-16T09:38:47.233Z",
-      "branches": [
-        "master"
-      ],
+      "importance": "critical",
+      "created_at": "2026-11-27T05:02:55.504Z",
+      "updated_at": "2026-11-27T05:02:55.504Z",
       "origin": {
         "machine": "4cb76af2-6331-41a5-ba4c-fa41f7b2d1f6",
         "label": "MetaBook01",
-        "at": "2026-10-16T09:38:47.233Z"
+        "at": "2026-11-27T05:02:55.504Z"
       }
     },
     {
-      "content": "UotanStudio RKDL references: reference/rkdeveloptool (rockchip-linux commit 304f073, GPL-2.0+) and reference/rkdevtool (hiifong commit 34257529, no license file) are cloned read-only protocol references with UPSTREAM.md provenance notes; /reference is gitignored. Comm Protocols/Bootrom now decodes the full STRUCT_FLASHINFO_CMD (block/page size in 512B sectors, ECC bits, access time, manufacturer code, flash CS bitmask, block count) plus the READ_CAPABILITY word (bit0 direct LBA, bit2 first-4M), issues WRITE_SECTOR 0x05 with 528-byte sectors (max 32), treats CSW status 1 on ERASE_NORMAL/ERASE_FORCE as a tolerated bad-block, and offers subcoded TEST_UNIT_READY and EraseAllFlash (ERASE_LBA for eMMC/direct-LBA, else per-CS ERASE_FORCE in 16-block chunks).",
+      "content": "UotanStudio MTK 真机（hwcode=0x6582 subcode=0x8A00 hwver=0xCA01）必须用探针的 --protocol legacy，不能用默认的 xflash。2026-11-27 实测：D5 跳到 0x00200000 后 DA2 起得来（RX C0），但发 XFlash 帧（EFEEEEFE…/SYNC）设备回 00000BC4，报 Invalid XFlash frame magic。0x0BC3/0x0BC4 是 Legacy DA2 的状态字族，是判定「该走 legacy」的决定性证据。",
       "target": "memory",
-      "importance": "normal",
-      "created_at": "2026-10-26T20:34:39.158Z",
-      "updated_at": "2026-10-26T20:34:39.158Z",
+      "importance": "critical",
+      "created_at": "2026-11-27T05:08:35.021Z",
+      "updated_at": "2026-11-27T05:08:35.021Z",
       "origin": {
         "machine": "4cb76af2-6331-41a5-ba4c-fa41f7b2d1f6",
         "label": "MetaBook01",
-        "at": "2026-10-26T20:34:39.158Z"
-      }
-    },
-    {
-      "content": "UotanStudio Rockchip partition-table work: an IDA Pro MCP endpoint at http://127.0.0.1:13337/mcp serves the official RKDevTool.exe v3.37 IDB (MFC x86, idb at D:\\EXE Installer\\RKDevTool_v3.37\\RKDevTool.exe.i64); its analyze_function tool takes `addr` (not `address`) and find_regex only matches function names — use find type=string for string searches. reference/rkdeveloptool is the open-source CLI equivalent; its `ppt` command = read 34 sectors at LBA 0 via RKU_ReadLBA + verify 'EFI PART' signature, parameter fallback = 512 sectors at LBA 0x2000 with 'PARA'+len+CMDLINE.",
-      "target": "memory",
-      "importance": "normal",
-      "created_at": "2026-11-01T22:36:39.722Z",
-      "updated_at": "2026-11-01T22:36:39.722Z",
-      "origin": {
-        "machine": "4cb76af2-6331-41a5-ba4c-fa41f7b2d1f6",
-        "label": "MetaBook01",
-        "at": "2026-11-01T22:36:39.722Z"
+        "at": "2026-11-27T05:08:35.021Z"
       }
     }
   ]

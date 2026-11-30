@@ -2,10 +2,10 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-11-09T12:30:25.334Z",
+  "exportedAt": "2026-11-30T07:45:20.163Z",
   "source": {
     "plugin": "dsh-mnemon",
-    "pluginVersion": "0.5.42"
+    "pluginVersion": "0.5.57"
   },
   "components": [
     "runtime",
@@ -16,14 +16,14 @@
     {
       "component": "runtime",
       "files": 3,
-      "bytes": 24020,
-      "items": 12
+      "bytes": 18904,
+      "items": 11
     },
     {
       "component": "documents",
-      "files": 85,
-      "bytes": 632391,
-      "items": 84
+      "files": 179,
+      "bytes": 1290185,
+      "items": 178
     },
     {
       "component": "memory-spaces",
@@ -36,12 +36,31 @@
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-11-09T12:30:25.334Z",
+    "pushedAt": "2026-11-30T07:45:20.163Z",
     "machine": {
       "id": "4cb76af2-6331-41a5-ba4c-fa41f7b2d1f6",
       "label": "MetaBook01",
       "createdAt": "2026-10-13T02:03:57.535Z"
     },
-    "tombstones": []
+    "tombstones": [
+      {
+        "target": "memory",
+        "contentHash": "9a0b4e1453f80e853c2623bb7693d1ea0a30fa40ace7ae277942849bfc15c4bb",
+        "deletedAt": "2026-11-28T14:52:25.340Z",
+        "machine": "4cb76af2-6331-41a5-ba4c-fa41f7b2d1f6"
+      },
+      {
+        "target": "memory",
+        "contentHash": "dea2f2d31237e6092c28e2872c7201b17fcc626b31a7afff45328ce1992b7e1b",
+        "deletedAt": "2026-11-28T14:52:25.340Z",
+        "machine": "4cb76af2-6331-41a5-ba4c-fa41f7b2d1f6"
+      },
+      {
+        "target": "memory",
+        "contentHash": "b5b0f139e3394e8eac15457c33b815085fa7f123a1badfd59858816529ca0552",
+        "deletedAt": "2026-11-28T14:52:25.340Z",
+        "machine": "4cb76af2-6331-41a5-ba4c-fa41f7b2d1f6"
+      }
+    ]
   }
 }
