@@ -2,6 +2,18 @@
   "version": 1,
   "entries": [
     {
+      "content": "提交代码时不要在改动中新增行内注释（用户明确要求）。",
+      "target": "memory",
+      "importance": "normal",
+      "created_at": "2026-10-29T05:27:14.654Z",
+      "updated_at": "2026-10-29T05:27:14.654Z",
+      "origin": {
+        "machine": "c57dea22-65c0-44c5-8dee-c86617fe61b6",
+        "label": "MetaBook01",
+        "at": "2026-10-29T05:27:14.654Z"
+      }
+    },
+    {
       "content": "UotanStudio EROFS: upstream erofs-utils C reference tree is vendored at reference/erofs-upstream/erofs-utils-master/; prior audit docs live in reference/local/out/ and reference/local/probe/ (erofs gap-analysis + upstream alignment matrix).",
       "target": "memory",
       "importance": "normal",

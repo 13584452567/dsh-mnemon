@@ -2,6 +2,379 @@
   "version": 1,
   "documents": [
     {
+      "id": "24236d6c-0bd4-42e3-b5dd-7706a2f056fb",
+      "title": "AtomGit HarmonyOS 客户端：分层结构与分组提交流程",
+      "description": "AtomGit HarmonyOS ArkTS 客户端的分层目录映射、按层分组提交的撰写约定，以及本机签名配置不入库的处理方式。",
+      "status": "active",
+      "filename": "atomgit-harmonyos-24236d6c.md",
+      "relativePath": "documents/active/atomgit-harmonyos-24236d6c.md",
+      "sourcePaths": [
+        "build-profile.json5",
+        ".dsh-commit-split.sh",
+        "entry/src/main/ets/common/ApiError.ets",
+        "entry/src/main/ets/network/HttpClient.ets",
+        "entry/src/main/ets/model/Dtos.ets",
+        "entry/src/main/ets/security/CredentialStore.ets",
+        "entry/src/main/ets/storage/CacheStore.ets",
+        "entry/src/main/ets/repository/AtomGitRepository.ets",
+        "entry/src/main/ets/viewmodel/SessionStore.ets",
+        "entry/src/main/ets/common/AppContainer.ets",
+        "entry/src/main/ets/components/DesignTokens.ets",
+        "entry/src/main/ets/pages/repo/RepoDetailPage.ets",
+        "entry/src/test/ApiContract.test.ets",
+        "entry/src/ohosTest/ets/testability/TestAbility.ets"
+      ],
+      "sessionIds": [
+        "302bd365-0628-4282-81cd-22ca0b81b292"
+      ],
+      "createdAt": "2026-10-23T17:12:03.856Z",
+      "updatedAt": "2026-10-23T17:12:03.856Z",
+      "lastAccessedAt": "2026-11-27T04:09:57.026Z",
+      "revision": 1,
+      "contentHash": "ef13a086e4ab9e3c7000c2601d799dc7390223d6cdc11a9b38bbe09b270cf186",
+      "sizeBytes": 4955,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "b799b3fc-257f-46c0-b722-0e8b48c37d60",
+      "title": "PR #3 审查结论与修复清单（AtomGit-mobile4Harmony 四 Tab 外壳）",
+      "description": "PR #3 CHANGES_REQUESTED 的 10 条行内缺陷根因（含文件行号）、3 条非代码要求、修复顺序，以及分支/提交风格冲突背景。",
+      "status": "active",
+      "filename": "pr-3-atomgit-mobile4harmony-tab-b799b3fc.md",
+      "relativePath": "documents/active/pr-3-atomgit-mobile4harmony-tab-b799b3fc.md",
+      "sourcePaths": [
+        "entry/src/main/ets/network/HttpClient.ets",
+        "entry/src/main/ets/viewmodel/SessionStore.ets",
+        "entry/src/main/ets/viewmodel/RepoBrowseStore.ets",
+        "entry/src/main/ets/model/Mappers.ets",
+        "entry/src/main/ets/entryability/EntryAbility.ets",
+        "entry/src/test/Repository.test.ets",
+        "build-profile.json5",
+        "README.md"
+      ],
+      "sessionIds": [
+        "daafc51d-89ce-4337-932e-49779077b3d1"
+      ],
+      "createdAt": "2026-10-29T05:04:17.454Z",
+      "updatedAt": "2026-10-29T05:04:17.454Z",
+      "lastAccessedAt": "2026-11-27T04:09:57.026Z",
+      "revision": 1,
+      "contentHash": "c72fe1d9896aaf77a9fee23eb3429aa3bcab05d61d30a4286acd3ec278726296",
+      "sizeBytes": 7368,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "1ec2a439-d10f-4d81-b693-194ab81a716c",
+      "title": "PR #18/#19/#21/#22/#23 审查结论与行内定位（AtomGit-mobile4Harmony 协作栈）",
+      "description": "Activity 适配器/UI、Issue 详情、PR 审批、Todo 工作台五个 PR 的审查结论、逐条 finding 的 file:line 定位与可贴的英文评论文本。",
+      "status": "active",
+      "filename": "pr-18-19-21-22-23-atomgit-mobile4harmony-1ec2a439.md",
+      "relativePath": "documents/active/pr-18-19-21-22-23-atomgit-mobile4harmony-1ec2a439.md",
+      "sourcePaths": [
+        "entry/src/main/ets/model/CollaborationDtos.ets",
+        "entry/src/main/ets/repository/ActivityRepository.ets",
+        "entry/src/main/ets/repository/IssueRepository.ets",
+        "entry/src/main/ets/repository/PullRequestRepository.ets",
+        "entry/src/main/ets/repository/TodoRepository.ets",
+        "entry/src/main/ets/viewmodel/IssueDetailStore.ets",
+        "entry/src/main/ets/viewmodel/PullRequestDetailStore.ets",
+        "entry/src/main/ets/viewmodel/TodoStore.ets",
+        "entry/src/main/ets/common/AppContainer.ets",
+        "entry/src/main/ets/pages/activity/ActivityPage.ets",
+        "entry/src/ohosTest/ets/test/LoginActivityE2E.test.ets",
+        "entry/src/ohosTest/ets/testrunner/OpenHarmonyTestRunner.ets"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-eab7e03f-81ff-45dd-ab26-2bff1ab0c742"
+      ],
+      "createdAt": "2026-11-18T20:00:00.964Z",
+      "updatedAt": "2026-11-18T20:00:00.964Z",
+      "lastAccessedAt": "2026-11-27T04:30:26.437Z",
+      "revision": 1,
+      "contentHash": "7a4ddbb1bafc34acafbf76fc4c90054fdde4efc9071300e352fa40f2a6dac27e",
+      "sizeBytes": 6503,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fed28b3d-1e46-48f7-9a8d-8d5ecdd7f819",
+      "title": "AtomGit 鸿蒙客户端：真机验证的可行边界与签名阻碍（实测）",
+      "description": "真机 API 26 与构建目标 API 24 的差异、p12 口令导致的签名阻塞、TRUSTED_HOSTS/isTrustedUrl 与真实 API 只返回 401 的约束、设备无 root/无 curl 的限制，以及应用内 302 探针方案。",
+      "status": "active",
+      "filename": "atomgit-fed28b3d.md",
+      "relativePath": "documents/active/atomgit-fed28b3d.md",
+      "sourcePaths": [
+        "entry/src/main/ets/network/NetworkPolicy.ets",
+        "entry/src/main/ets/network/HttpClient.ets",
+        "entry/src/main/ets/entryability/EntryAbility.ets",
+        "entry/src/main/ets/common/Probe.ets",
+        "build-profile.json5"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-c301e1d7-c4b3-4399-b75d-b4b4f6ef495d"
+      ],
+      "createdAt": "2026-11-19T03:32:39.032Z",
+      "updatedAt": "2026-11-19T03:32:39.032Z",
+      "lastAccessedAt": "2026-11-19T23:28:36.716Z",
+      "revision": 1,
+      "contentHash": "1c47afcbbaf8f0776d068d15f7db3509c0150f14d0da2399ccdd1fd8d9c8b414",
+      "sizeBytes": 4636,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "332fc0e6-8cc6-49bb-80f2-f95d02e85d17",
+      "title": "API 24 模拟器闭环：maxRedirects=0 与 2300047 的实测证据",
+      "description": "在 HarmonyOS 6.1.1(API 24) 本机模拟器上验证：可安装未签名 HAP、10.0.2.2 访问宿主机、锁屏阻塞与唤醒、SDK 抛出 2300047 而非发出跳转请求、explicit authenticated 标志接线与 ArkTS 探针约束。",
+      "status": "active",
+      "filename": "api-24-maxredirects-0-2300047-332fc0e6.md",
+      "relativePath": "documents/active/api-24-maxredirects-0-2300047-332fc0e6.md",
+      "sourcePaths": [
+        "entry/src/main/ets/network/HttpClient.ets",
+        "entry/src/main/ets/network/NetworkPolicy.ets",
+        "entry/src/main/ets/network/RequestSpec.ets",
+        "entry/src/test/Regression.test.ets"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-c9cf4336-0a90-4c0b-8c99-23eb77f58876"
+      ],
+      "createdAt": "2026-11-19T04:04:28.680Z",
+      "updatedAt": "2026-11-19T04:04:28.680Z",
+      "lastAccessedAt": "2026-11-19T20:28:20.679Z",
+      "revision": 1,
+      "contentHash": "7f086ff4dc6692e8c5cd9f2dc49c41cf20a18b67e152d8a442d4b7f51e7e4959",
+      "sizeBytes": 3926,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "f9c80206-9b0d-45bf-aad7-1acfc162aec9",
+      "title": "PR #24 拆分与上游 main 自带的 addIssueComment 编译破损",
+      "description": "PR #24 重基拆分为仅 Index.ets 的证据链、origin/upstream 同指 fork 的远端陷阱，以及 club main 452b6d9 上已存在的 Ports.ets/IssueDetailStore.ets 签名不匹配（干净构建复现）。",
+      "status": "active",
+      "filename": "pr-24-main-addissuecomment-f9c80206.md",
+      "relativePath": "documents/active/pr-24-main-addissuecomment-f9c80206.md",
+      "sourcePaths": [
+        "entry/src/main/ets/repository/Ports.ets",
+        "entry/src/main/ets/viewmodel/IssueDetailStore.ets",
+        "entry/src/main/ets/pages/Index.ets"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-c1f34ad1-0a80-4657-8f84-97f9cf1a5d47"
+      ],
+      "createdAt": "2026-11-19T20:28:42.114Z",
+      "updatedAt": "2026-11-19T20:28:42.114Z",
+      "lastAccessedAt": "2026-11-19T20:28:42.114Z",
+      "revision": 1,
+      "contentHash": "df51f3218eef6d2fbe64673fe23ba0576099690a3e02bfa077e9761efa5c2d49",
+      "sizeBytes": 4238,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "74b1842f-2b3d-4b99-bf7c-49fb8dc32b9e",
+      "title": "HAP 账号密码登录窗口：实现交付与真机验证清单",
+      "description": "AtomGit 鸿蒙客户端账密/短信/PAT 登录的接口实测结论、新增模块清单、239/239 单测验证，以及待真机验证项。",
+      "status": "active",
+      "filename": "hap-74b1842f.md",
+      "relativePath": "documents/active/hap-74b1842f.md",
+      "sourcePaths": [
+        "entry/src/main/ets/network/PassportClient.ets",
+        "entry/src/main/ets/security/PasswordCipher.ets",
+        "entry/src/main/ets/security/TokenPairStore.ets",
+        "entry/src/main/ets/viewmodel/PassportLoginStore.ets",
+        "entry/src/main/ets/viewmodel/SessionStore.ets",
+        "entry/src/main/ets/pages/login/LoginPage.ets",
+        "entry/src/main/ets/common/AppContainer.ets",
+        "entry/src/test/Passport.test.ets",
+        "docs/plans/2026-11-20-password-login-window.md"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-2ecf1cc0-d54d-4052-a185-6d00269a9cfa"
+      ],
+      "createdAt": "2026-11-19T20:34:29.844Z",
+      "updatedAt": "2026-11-19T20:34:29.844Z",
+      "lastAccessedAt": "2026-11-23T20:22:46.993Z",
+      "revision": 1,
+      "contentHash": "67ead24aea045e370b0795af6ce5d684550ee3d3a21888e5b610e41483c7ca08",
+      "sizeBytes": 4168,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "fbcd9725-e11b-4caf-bb71-be8de4bc322e",
+      "title": "AtomGit 鸿蒙客户端：模拟器登录链路实测与验证码边界",
+      "description": "本地回环模拟器 127.0.0.1:6641 上账密/短信登录的端到端验证结论、sendSmsCode 500→CAPTCHA_REQUIRED 错误分类修复、命令行构建需 DevEco JBR 入 PATH 的要求，及易盾 ArkWeb 验证码为唯一未闭环项。",
+      "status": "active",
+      "filename": "atomgit-fbcd9725.md",
+      "relativePath": "documents/active/atomgit-fbcd9725.md",
+      "sourcePaths": [
+        "entry/src/main/ets",
+        "entry/build/default/outputs/default",
+        "build-profile.json5"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-b6c0e78c-8a19-479c-ae7c-264790400604"
+      ],
+      "createdAt": "2026-11-19T21:31:01.620Z",
+      "updatedAt": "2026-11-19T21:31:01.620Z",
+      "lastAccessedAt": "2026-11-27T03:37:21.867Z",
+      "revision": 1,
+      "contentHash": "dfcfce61df916d8bc4e7adb495c27a2cc2e55efe735abfa7744710a405d2be71",
+      "sizeBytes": 3616,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "718cb751-bb8b-410e-871d-337c9befb9b4",
+      "title": "HarmonyOS 真机 hdc 看不到 USB 设备：火绒 hrdevmon 上过滤器拦截（实测排除链）",
+      "description": "hdc 3.2.0 仅列 UART、libusb 报 [5] 拒绝访问的完整排查：设备侧正常、排除权限/MuMu adb/版本冲突后定位到火绒 hrdevmon.sys 作为 USB 类上过滤器，附处置方案与可复用诊断顺序。",
+      "status": "active",
+      "filename": "harmonyos-hdc-usb-hrdevmon-718cb751.md",
+      "relativePath": "documents/active/harmonyos-hdc-usb-hrdevmon-718cb751.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-96682d12-f7ac-46d0-befe-ac308ff93530"
+      ],
+      "createdAt": "2026-11-19T23:14:59.021Z",
+      "updatedAt": "2026-11-19T23:14:59.021Z",
+      "lastAccessedAt": "2026-11-19T23:14:59.021Z",
+      "revision": 1,
+      "contentHash": "a46b9a28515fc12e6823b04c1740d0786c0d46d8b92459c48f14b073746f9875",
+      "sizeBytes": 5056,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "51ae5317-5337-456b-ab3a-86b135731dab",
+      "title": "AtomGit HarmonyOS 客户端：账号密码登录失败排查与修复交接",
+      "description": "账号密码登录只报 400010 的排查证据、人机验证白屏与响应解析两处修复、加密自检机制与待设备验证项。",
+      "status": "active",
+      "filename": "atomgit-harmonyos-51ae5317.md",
+      "relativePath": "documents/active/atomgit-harmonyos-51ae5317.md",
+      "sourcePaths": [],
+      "sessionIds": [
+        "mnemon-review-v1-0fb686e4-1149-4508-bbeb-593e18bfa16c"
+      ],
+      "createdAt": "2026-11-19T23:28:51.760Z",
+      "updatedAt": "2026-11-19T23:28:51.760Z",
+      "lastAccessedAt": "2026-11-23T07:03:31.379Z",
+      "revision": 1,
+      "contentHash": "00ad709de2a8def5c90c873ff2fcdd51eb1d33d9e483f90beed08ed27fadb519",
+      "sizeBytes": 5209,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "9c151a02-9f78-4407-9058-39fa2df4e984",
+      "title": "AtomGit HarmonyOS 客户端：Passport 登录、会话令牌与通知中心实现",
+      "description": "登录模块还原清单、令牌刷新策略、通知接口实测契约与页面行为、构建测试基线及已知坑。",
+      "status": "active",
+      "filename": "atomgit-harmonyos-passport-9c151a02.md",
+      "relativePath": "documents/active/atomgit-harmonyos-passport-9c151a02.md",
+      "sourcePaths": [
+        "entry/src/main/ets/network/PassportClient.ets",
+        "entry/src/main/ets/security/PasswordCipher.ets",
+        "entry/src/main/ets/security/TokenPairStore.ets",
+        "entry/src/main/ets/security/TokenPairRepository.ets",
+        "entry/src/main/ets/viewmodel/PassportLoginStore.ets",
+        "entry/src/main/ets/viewmodel/SessionStore.ets",
+        "entry/src/main/ets/viewmodel/NotificationStore.ets",
+        "entry/src/main/ets/repository/NotificationRepository.ets",
+        "entry/src/main/ets/pages/notification/NotificationPage.ets",
+        "entry/src/main/ets/pages/login/LoginPage.ets",
+        "entry/src/main/ets/common/AppContainer.ets",
+        "entry/src/main/ets/pages/Index.ets"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-aa6a4038-a76f-4a50-97ee-3d0fe9b64493"
+      ],
+      "createdAt": "2026-11-23T07:03:39.555Z",
+      "updatedAt": "2026-11-23T07:03:39.555Z",
+      "lastAccessedAt": "2026-11-27T04:30:26.437Z",
+      "revision": 1,
+      "contentHash": "8d5c7676cd5a44d73af46aadac64b8a73b6dba75685236c5f1ba91f9a8c3e0a5",
+      "sizeBytes": 5340,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "e0a8bd96-cdf9-40cc-8800-59f9ee2509be",
+      "title": "AtomGit HarmonyOS 图标：官方素材重建、三处资源同步与打包验证",
+      "description": "用 AtomGit 官方 PWA 素材重建应用/商店图标的处理细节、layered_image 三处资源同步点、构建中间产物导致旧图标的根因、DevEco 自带 hvigor 的命令行打包验证方法，以及同期登录改造暴露的安全与上架风险。",
+      "status": "active",
+      "filename": "atomgit-harmonyos-e0a8bd96.md",
+      "relativePath": "documents/active/atomgit-harmonyos-e0a8bd96.md",
+      "sourcePaths": [
+        "docs/appgallery/store-assets",
+        "docs/appgallery/05-素材与截图.md",
+        "docs/appgallery/08-备案资质与开源合规.md",
+        "docs/appgallery/README.md",
+        "entry/src/main/resources/base/media/background.png",
+        "entry/src/main/resources/base/media/foreground.png",
+        "entry/src/main/resources/base/media/startIcon.png",
+        "entry/src/ohosTest/resources/base/media",
+        "AppScope/resources/base/media",
+        "AppScope/resources/base/media/layered_image.json",
+        "entry/src/main/ets/security/PasswordCipher.ets",
+        "entry/src/main/ets/security/TokenPairStore.ets",
+        "entry/src/main/ets/viewmodel/PassportLoginStore.ets",
+        "entry/src/main/ets/entryability/EntryAbility.ets"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-4c409979-c65b-4d16-99e3-54acd5cf5b55"
+      ],
+      "createdAt": "2026-11-23T20:23:00.404Z",
+      "updatedAt": "2026-11-23T20:23:00.404Z",
+      "lastAccessedAt": "2026-11-27T04:09:57.026Z",
+      "revision": 1,
+      "contentHash": "896ddc26fa76658032281d5a1b51e63d6016efa76b7c9317b4ea33cec26fc56a",
+      "sizeBytes": 7969,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "91b83825-a3ca-4ceb-89ee-95df3a9e8d9f",
+      "title": "AtomGit 认证链路实测契约：短信验证码登录、Passport JWT 换 PAT 与 v5 鉴权差异",
+      "description": "线上实测的短信登录端点、impersonation_tokens 换 PAT 契约、v5 鉴权头差异与排错顺序；不含任何凭据值。",
+      "status": "active",
+      "filename": "atomgit-passport-jwt-pat-v5-91b83825.md",
+      "relativePath": "documents/active/atomgit-passport-jwt-pat-v5-91b83825.md",
+      "sourcePaths": [
+        "entry/src/main/ets/network/PassportClient.ets",
+        "entry/src/main/ets/viewmodel/SessionStore.ets",
+        "entry/src/main/ets/common/AppContainer.ets"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-d266b2e5-8124-4395-b180-755dcb3d9674"
+      ],
+      "createdAt": "2026-11-27T03:38:52.950Z",
+      "updatedAt": "2026-11-27T03:38:52.950Z",
+      "lastAccessedAt": "2026-11-27T03:38:52.950Z",
+      "revision": 1,
+      "contentHash": "c12ed1efc5691bdc2d3c2b53553536bfc50c4291ea4a9483dac44e174415caca",
+      "sizeBytes": 4597,
+      "memoryBodyIds": []
+    },
+    {
+      "id": "37ff0e0d-1f99-4e34-96c1-e36bbb5998c4",
+      "title": "8 个待推送主题分支拆分交接（AtomGit-mobile4Harmony）",
+      "description": "把主工作区改动拆成 8 个单一职责分支的最终提交哈希、各分支内容、注释为 0 与登录代码排除的核验约束、测试文件取舍依据，以及未能编译验证的限制。",
+      "status": "active",
+      "filename": "8-atomgit-mobile4harmony-37ff0e0d.md",
+      "relativePath": "documents/active/8-atomgit-mobile4harmony-37ff0e0d.md",
+      "sourcePaths": [
+        "entry/src/test/List.test.ets",
+        "entry/src/test/ViewModel.test.ets",
+        "entry/src/test/Repository.test.ets",
+        "entry/src/main/ets/viewmodel/RepoBrowseStore.ets",
+        "entry/src/main/ets/common/AppContainer.ets",
+        "entry/src/main/ets/security/TokenCipher.ets",
+        "entry/src/main/ets/components/AppTopBar.ets",
+        "build-profile.json5"
+      ],
+      "sessionIds": [
+        "mnemon-review-v1-b7c0209e-6cfd-4eb7-9584-37bc0f3e766e"
+      ],
+      "createdAt": "2026-11-27T04:11:20.365Z",
+      "updatedAt": "2026-11-27T04:11:20.365Z",
+      "lastAccessedAt": "2026-11-27T04:11:20.365Z",
+      "revision": 1,
+      "contentHash": "83b86f309837b07cfa35bd699b8d37c0beec85b22646b7fc296c87c247c31d2f",
+      "sizeBytes": 4959,
+      "memoryBodyIds": []
+    },
+    {
       "id": "34836e58-8171-4896-8965-ee504e29271f",
       "title": "F2FS 真实镜像重打包容量账目缺陷与 GKI 往返验证结论",
       "description": "F2FS 托管重打包时 checkpoint overprovision 未计入主区段数导致 GKI 拒绝挂载的根因、修复点、回归测试与三内核往返验证边界。",
