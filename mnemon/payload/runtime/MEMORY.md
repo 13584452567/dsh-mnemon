@@ -1,5 +1,3 @@
-提交代码时不要在改动中新增行内注释（用户明确要求）。
-§
 UotanStudio EROFS: upstream erofs-utils C reference tree is vendored at reference/erofs-upstream/erofs-utils-master/; prior audit docs live in reference/local/out/ and reference/local/probe/ (erofs gap-analysis + upstream alignment matrix).
 §
 UotanStudio EROFS QEMU harness (reference/local/probe) runs in WSL distro **Alpine**, not Debian: the GKI 5.10.107 x86_64 kernel lives at /opt/uotan-erofs-gki/prebuilts/gki-5.10-x86_64/kernel-5.10 only in Alpine (Debian's /opt is empty). Alpine has qemu-system-x86_64 11.1.1, gcc 15.2.0, erofs-utils 1.9.4, cpio, gzip. Repo path maps to /mnt/e/UotanStudio/reference/local/probe (the checked-in qemu-erofs.sh still references the stale /mnt/e/UotanStudio/local/probe).
@@ -21,3 +19,7 @@ UotanStudio perf optimizations applied (2026-10-16, 7 files, +322/-96): (1) Erof
 UotanStudio MTK 真机验证规则（用户明确要求）：每次代码修复完成后，必须重新构建并启动 tools/mtk-probe 探针做真机测试，不能只跑单元测试就收工。顺序固定为「先启动探针，再接设备」——Preloader 串口窗口只有约 3 秒。不要固定 --port：串口号每次可能不同（曾出现 COM7/COM10/COM11/COM12/COM13/COM15/COM19），探针按轮询自动挑选可打开端口。
 §
 UotanStudio MTK 真机（hwcode=0x6582 subcode=0x8A00 hwver=0xCA01）必须用探针的 --protocol legacy，不能用默认的 xflash。2026-11-27 实测：D5 跳到 0x00200000 后 DA2 起得来（RX C0），但发 XFlash 帧（EFEEEEFE…/SYNC）设备回 00000BC4，报 Invalid XFlash frame magic。0x0BC3/0x0BC4 是 Legacy DA2 的状态字族，是判定「该走 legacy」的决定性证据。
+§
+提交代码时不要包含行内注释（//）；XML 文档注释与字符串中的 // 不算行内注释。
+§
+提交代码时不要在改动中新增行内注释（用户明确要求）。

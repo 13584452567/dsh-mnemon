@@ -2,10 +2,10 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-12-06T09:29:21.770Z",
+  "exportedAt": "2026-12-09T00:52:57.886Z",
   "source": {
     "plugin": "dsh-mnemon",
-    "pluginVersion": "0.5.60"
+    "pluginVersion": "0.5.63"
   },
   "components": [
     "runtime",
@@ -16,14 +16,14 @@
     {
       "component": "runtime",
       "files": 3,
-      "bytes": 19407,
-      "items": 12
+      "bytes": 19969,
+      "items": 13
     },
     {
       "component": "documents",
-      "files": 193,
-      "bytes": 1381254,
-      "items": 192
+      "files": 235,
+      "bytes": 1695753,
+      "items": 234
     },
     {
       "component": "memory-spaces",
@@ -36,11 +36,11 @@
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-12-06T09:29:21.770Z",
+    "pushedAt": "2026-12-09T00:52:57.886Z",
     "machine": {
-      "id": "c57dea22-65c0-44c5-8dee-c86617fe61b6",
+      "id": "4cb76af2-6331-41a5-ba4c-fa41f7b2d1f6",
       "label": "MetaBook01",
-      "createdAt": "2026-10-23T11:01:02.652Z"
+      "createdAt": "2026-10-13T02:03:57.535Z"
     },
     "tombstones": [
       {
