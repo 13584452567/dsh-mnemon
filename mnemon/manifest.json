@@ -2,10 +2,10 @@
   "format": "mnemonpack",
   "version": 1,
   "scope": "full",
-  "exportedAt": "2026-12-09T00:52:57.886Z",
+  "exportedAt": "2026-12-12T17:10:43.538Z",
   "source": {
     "plugin": "dsh-mnemon",
-    "pluginVersion": "0.5.63"
+    "pluginVersion": "0.5.66"
   },
   "components": [
     "runtime",
@@ -21,9 +21,9 @@
     },
     {
       "component": "documents",
-      "files": 235,
-      "bytes": 1695753,
-      "items": 234
+      "files": 257,
+      "bytes": 1870252,
+      "items": 256
     },
     {
       "component": "memory-spaces",
@@ -36,7 +36,7 @@
     "channel": "git",
     "branch": "mnemon-sync",
     "subdir": "mnemon/",
-    "pushedAt": "2026-12-09T00:52:57.886Z",
+    "pushedAt": "2026-12-12T17:10:43.538Z",
     "machine": {
       "id": "4cb76af2-6331-41a5-ba4c-fa41f7b2d1f6",
       "label": "MetaBook01",
